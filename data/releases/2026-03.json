@@ -1,0 +1,954 @@
+[
+  {
+    "id": "2026-03-31-mistral-ai-mistral-medium-3-5-128b",
+    "date": "2026-03-31",
+    "publishedAt": "2026-03-31T18:50:20+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral-Medium-3.5-128B 오픈소스 모델 공개",
+    "summary": "Mistral AI가 128B 파라미터 규모의 Mistral-Medium-3.5 모델 가중치를 Hugging Face에 공개했습니다.",
+    "highlights": [
+      "128B 규모 중대형 오픈웨이트 모델을 Hugging Face를 통해 직접 다운로드·배포 가능",
+      "공개 후 커뮤니티에서 480건 이상의 좋아요를 받으며 높은 관심 확보"
+    ],
+    "category": "model",
+    "tags": [
+      "Mistral-Medium-3.5",
+      "Mistral AI",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 오픈웨이트",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-31-open-source-universal-claude-md",
+    "date": "2026-03-31",
+    "publishedAt": "2026-03-31T10:23:34+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "Universal Claude.md — Claude 출력 토큰 절감 범용 규칙",
+    "summary": "Claude의 불필요하게 긴 응답을 줄여 출력 토큰 소비와 대기 시간을 아껴주는 오픈소스 규칙 모음입니다.",
+    "highlights": [
+      "간결한 출력 지침을 CLAUDE.md에 적용해 코딩 세션의 토큰 효율 개선",
+      "별도 도구 설치 없이 프로젝트에 바로 복사해 쓰는 GitHub 오픈소스"
+    ],
+    "category": "coding",
+    "tags": [
+      "CLAUDE.md",
+      "Claude Code",
+      "토큰 절약"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/drona23/claude-token-efficient",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47581701",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-24-show-hn-sentrysearch",
+    "date": "2026-03-24",
+    "publishedAt": "2026-03-24T23:58:27+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "SentrySearch — Gemini 임베딩 기반 1초 미만 비디오 검색",
+    "summary": "Gemini의 네이티브 비디오 임베딩을 활용해 영상 속 장면을 1초 미만으로 찾아내는 오픈소스 검색 도구입니다.",
+    "highlights": [
+      "별도 자막 변환 없이 영상 자체를 임베딩해 시각적 장면과 내용 검색 구현",
+      "Gemini 네이티브 비디오 임베딩 활용 파이프라인을 GitHub에 오픈소스 공개"
+    ],
+    "category": "media",
+    "tags": [
+      "SentrySearch",
+      "Gemini",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ssrajadh/sentrysearch",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47503617",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-24-show-hn-proofshot",
+    "date": "2026-03-24",
+    "publishedAt": "2026-03-24T16:46:46+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "ProofShot — 코딩 에이전트가 구현한 UI를 눈으로 검증하는 도구",
+    "summary": "AI 코딩 에이전트가 만든 UI 결과물을 실제 화면 캡처로 확인하며 시각적 오류를 직접 검증하도록 돕습니다.",
+    "highlights": [
+      "코드 작성 후 실제 렌더링 화면을 에이전트에게 전달해 스스로 UI 결함 수정 유도",
+      "GitHub에 공개된 오픈소스 에이전트 UI 검증 유틸리티"
+    ],
+    "category": "coding",
+    "tags": [
+      "ProofShot",
+      "UI 검증",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AmElmo/proofshot",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47499672",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-24-open-source-claude-code-cheat-sheet",
+    "date": "2026-03-24",
+    "publishedAt": "2026-03-24T06:44:20+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "Claude Code Cheat Sheet — 단축키·명령어 한눈에 보기",
+    "summary": "Claude Code의 키보드 단축키, 슬래시 명령어, CLI 플래그, MCP 설정을 한 페이지에 정리한 레퍼런스입니다.",
+    "highlights": [
+      "CLAUDE.md 메모리 규칙과 워크플로우 핵심 옵션을 빠르게 검색·인쇄할 수 있는 단일 페이지 구성",
+      "최신 체인지로그를 반영해 새로 추가된 기능과 명령어를 지속적으로 업데이트"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "치트시트",
+      "개발자 도구"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 웹 레퍼런스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://cc.storyfox.cz/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47495527",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-24-show-hn-cq",
+    "date": "2026-03-24",
+    "publishedAt": "2026-03-24T01:11:03+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Cq — Mozilla AI의 코딩 에이전트용 지식 Q&A 플랫폼",
+    "summary": "AI 코딩 에이전트들이 개발 중 얻은 문제 해결 노하우를 공유·검색할 수 있는 Stack Overflow형 도구입니다.",
+    "highlights": [
+      "에이전트들이 검증한 트러블슈팅 지식을 축적해 반복적인 시행착오 감소",
+      "Mozilla AI 블로그와 Show HN을 통해 공개된 오픈 프로젝트"
+    ],
+    "category": "coding",
+    "tags": [
+      "Cq",
+      "Mozilla AI",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.mozilla.ai/cq-stack-overflow-for-agents",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47491466",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-21-opencode-ai-coding-agent",
+    "date": "2026-03-21",
+    "publishedAt": "2026-03-21T06:03:52+09:00",
+    "vendor": "OpenCode",
+    "vendorSlug": "opencode",
+    "title": "OpenCode 출시 — 75+ 모델 지원하는 오픈소스 코딩 에이전트",
+    "summary": "특정 벤더에 묶이지 않고 75개 이상의 LLM과 로컬 모델을 연결해 쓰는 MIT 오픈소스 코딩 에이전트입니다.",
+    "highlights": [
+      "빠른 터미널 TUI와 데스크톱 앱·IDE 확장을 모두 지원하며 파일 탐색·수정·테스트 루프 자율 수행",
+      "OpenAI·Claude·Gemini·Ollama 등 75+ 프로바이더 연동 및 코드가 외부로 새지 않는 로컬 우선 설계"
+    ],
+    "category": "coding",
+    "tags": [
+      "OpenCode",
+      "오픈소스",
+      "코딩 에이전트"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스 · BYOK",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://opencode.ai/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47460525",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-20-show-hn-kittentts",
+    "date": "2026-03-20",
+    "publishedAt": "2026-03-20T00:56:06+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "KittenTTS — 최소 25MB 미만 초경량 오픈소스 TTS 모델 3종",
+    "summary": "가장 작은 모델이 25MB 미만으로 로컬·엣지 기기에서도 가볍게 돌아가는 오픈소스 음성 합성 모델군입니다.",
+    "highlights": [
+      "세 가지 체급의 신규 TTS 모델을 공개해 리소스 제약 환경에서도 음성 생성 가능",
+      "GitHub에 공개돼 클라우드 의존 없이 앱에 직접 탑재 가능"
+    ],
+    "category": "media",
+    "tags": [
+      "KittenTTS",
+      "TTS",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/KittenML/KittenTTS",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47441546",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-19-open-source-cook-cli",
+    "date": "2026-03-19",
+    "publishedAt": "2026-03-19T11:20:34+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "Cook — Claude Code 작업 오케스트레이션을 위한 경량 CLI",
+    "summary": "여러 Claude Code 작업을 터미널에서 간단하게 조합하고 순차 실행할 수 있도록 돕는 경량 CLI 도구입니다.",
+    "highlights": [
+      "복잡한 설정 없이 반복적인 Claude Code 실행 파이프라인을 CLI로 조율",
+      "로컬 개발 환경에 맞춰 에이전트 코딩 루프를 손쉽게 자동화"
+    ],
+    "category": "coding",
+    "tags": [
+      "Cook",
+      "Claude Code",
+      "CLI"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · 오픈소스 CLI",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://rjcorwin.github.io/cook",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47434024",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-19-show-hn-llm-circuit-finder",
+    "date": "2026-03-19",
+    "publishedAt": "2026-03-19T06:31:12+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "llm-circuit-finder — 학습 없이 레이어 복제로 추론 성능 개선",
+    "summary": "24B LLM의 특정 3개 레이어를 찾아 복제함으로써 추가 학습 없이 논리 추론 성능을 끌어올린 오픈소스 도구입니다.",
+    "highlights": [
+      "추가 파인튜닝 없이 레이어 복제만으로 논리 추론 벤치마크 0.22→0.76 향상 사례 공개",
+      "모델 내부 추론 회로를 탐색·실험하는 오픈소스 코드를 GitHub에 배포"
+    ],
+    "category": "tool",
+    "tags": [
+      "llm-circuit-finder",
+      "LLM 추론",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/alainnothere/llm-circuit-finder",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47431671",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-18-mistral-ai-forge",
+    "date": "2026-03-18",
+    "publishedAt": "2026-03-18T06:04:26+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral AI, 기업 맞춤형 모델 구축 플랫폼 'Forge' 공개",
+    "summary": "기업이 자체 데이터와 코드베이스로 프론티어 AI 모델을 직접 학습·정렬·평가할 수 있는 Forge를 출시했습니다.",
+    "highlights": [
+      "데이터 합성·사전학습·SFT/DPO·강화학습·성능 회귀 평가까지 모델 전 주기 파이프라인 제공",
+      "사내 IP와 보안 주권을 유지하며 ASML·에릭슨·유럽우주국(ESA) 등 초기 엔터프라이즈 도입"
+    ],
+    "category": "tool",
+    "tags": [
+      "Mistral AI",
+      "Forge",
+      "엔터프라이즈 AI"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "엔터프라이즈 플랫폼",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://mistral.ai/news/forge",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47418295",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-17-mistral-ai-leanstral",
+    "date": "2026-03-17",
+    "publishedAt": "2026-03-17T05:59:40+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral AI Leanstral 공개 — 형식 검증·신뢰 코딩 에이전트",
+    "summary": "형식 증명(Formal Proof) 엔지니어링과 검증 가능한 고신뢰 코드 작성을 위해 공개한 오픈소스 에이전트입니다.",
+    "highlights": [
+      "코드 무결성을 수학적 증명으로 검증하는 형식 공학 워크플로우 특화",
+      "Mistral AI가 오픈소스로 공개한 신뢰 코딩 전용 에이전트"
+    ],
+    "category": "coding",
+    "tags": [
+      "Leanstral",
+      "Mistral AI",
+      "형식 검증"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "무료 · 오픈소스 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://mistral.ai/news/leanstral",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47404796",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-17-show-hn-godogen",
+    "date": "2026-03-17",
+    "publishedAt": "2026-03-17T01:07:29+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Godogen — 완성형 Godot 게임을 만드는 Claude Code 스킬",
+    "summary": "Claude Code가 Godot 엔진용 프로젝트 구조와 게임 로직을 구성해 완성된 게임을 빌드하도록 돕는 스킬입니다.",
+    "highlights": [
+      "Godot 게임 제작 워크플로우를 Claude Code용 스킬 세트로 체계화",
+      "단편 코드 생성이 아닌 실행 가능한 게임 완성에 초점을 맞춘 GitHub 오픈소스"
+    ],
+    "category": "coding",
+    "tags": [
+      "Godogen",
+      "Godot",
+      "Claude Code"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/htdt/godogen",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47400868",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-16-google-chrome-devtools-mcp",
+    "date": "2026-03-16",
+    "publishedAt": "2026-03-16T04:12:53+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google Chrome DevTools MCP — AI 에이전트용 브라우저 디버깅",
+    "summary": "AI 코딩 에이전트가 실제 Chrome 브라우저 세션에 붙어 콘솔·네트워크·DOM을 직접 디버깅하는 공식 MCP입니다.",
+    "highlights": [
+      "콘솔 에러 스택, HTTP 요청, 스크린샷, 성능 트레이스(LCP 등)를 MCP 도구로 에이전트에 전달",
+      "로그인된 기존 Chrome 창에 바로 연결하는 원격 디버깅 및 npx 기반 원커맨드 설정 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "Chrome DevTools",
+      "MCP",
+      "Google"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · 공식 오픈소스 MCP",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47390817",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-16-sebastian-raschka-llm-architecture-gallery",
+    "date": "2026-03-16",
+    "publishedAt": "2026-03-16T01:01:09+09:00",
+    "vendor": "Sebastian Raschka",
+    "vendorSlug": "sebastian-raschka",
+    "title": "LLM Architecture Gallery — 오픈 모델 아키텍처 비교 도구",
+    "summary": "DeepSeek, Qwen, GPT 계열 등 최신 LLM의 내부 구조와 어텐션 메커니즘을 나란히 비교하는 시각적 갤러리입니다.",
+    "highlights": [
+      "GQA·MLA·희소 어텐션 등 모델별 핵심 블록 다이어그램과 스펙 시트를 한눈에 대조 가능",
+      "각 모델의 구현 코드와 기술 논문 링크를 함께 제공해 연구·엔지니어링 참고용으로 최적화"
+    ],
+    "category": "tool",
+    "tags": [
+      "LLM 아키텍처",
+      "시각화",
+      "레퍼런스"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 웹 갤러리",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://sebastianraschka.com/llm-architecture-gallery",
+        "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47388676",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-14-show-hn-gitagent",
+    "date": "2026-03-14",
+    "publishedAt": "2026-03-14T22:41:25+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "GitAgent — 모든 Git 저장소를 AI 에이전트로 바꾸는 오픈 표준",
+    "summary": "Git 저장소 안에 에이전트 정의를 담아 어떤 리포지토리든 실행 가능한 AI 에이전트로 전환하는 오픈 표준입니다.",
+    "highlights": [
+      "Git 버전 관리와 호환되는 표준 구조로 에이전트 역할·규칙·도구 패키징",
+      "특정 런타임에 묶이지 않는 개방형 에이전트 공유 규격 제안"
+    ],
+    "category": "agent",
+    "tags": [
+      "GitAgent",
+      "Git",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈 표준 · 무료",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.gitagent.sh/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47376584",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-13-canirun-ai-local-checker",
+    "date": "2026-03-13",
+    "publishedAt": "2026-03-13T21:46:10+09:00",
+    "vendor": "CanIRun.ai",
+    "vendorSlug": "canirun-ai",
+    "title": "CanIRun.ai — 내 기기에서 로컬 AI가 돌아갈까? 자동 진단 도구",
+    "summary": "설치 없이 브라우저에서 GPU·VRAM·RAM을 감지해 로컬 LLM 실행 가능 여부와 양자화 등급을 판정해 줍니다.",
+    "highlights": [
+      "WebGL·WebGPU 기반으로 사양을 자동 측정해 Llama·Qwen·DeepSeek 모델별 S~F 등급 제시",
+      "Q2~F16 양자화별 메모리 점유율과 예상 초당 토큰 속도를 계산하고 Mac 다중 연결 시뮬레이션도 지원"
+    ],
+    "category": "tool",
+    "tags": [
+      "CanIRun.ai",
+      "로컬 LLM",
+      "하드웨어 진단"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 · 설치 없는 웹 도구",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.canirun.ai/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47363754",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-13-show-hn-understudy",
+    "date": "2026-03-13",
+    "publishedAt": "2026-03-13T02:04:35+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Understudy — 한 번의 시연으로 데스크톱 에이전트 학습시키기",
+    "summary": "사용자가 데스크톱 작업을 한 번 시연하면 AI 에이전트가 이를 학습해 반복 수행하는 오픈소스 도구입니다.",
+    "highlights": [
+      "복잡한 스크립트 작성 대신 실제 작업 시연 한 번으로 에이전트 워크플로우 등록",
+      "GitHub에 공개된 오픈소스 데스크톱 자동화 프로젝트"
+    ],
+    "category": "agent",
+    "tags": [
+      "Understudy",
+      "데스크톱 에이전트",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/understudy-ai/understudy",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47353957",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-13-show-hn-onecli",
+    "date": "2026-03-13",
+    "publishedAt": "2026-03-13T01:41:06+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "OneCLI — Rust로 만든 AI 에이전트 전용 자격 증명 금고",
+    "summary": "AI 에이전트에게 API 키나 비밀 값을 직접 노출하지 않고 안전하게 인증을 중계하는 Rust 기반 볼트입니다.",
+    "highlights": [
+      "에이전트 컨텍스트와 실제 크리덴셜을 분리해 비밀 키 유출 사고 예방",
+      "Rust 기반의 가볍고 빠른 오픈소스 에이전트 보안 도구"
+    ],
+    "category": "security",
+    "tags": [
+      "OneCLI",
+      "에이전트 보안",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/onecli/onecli",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47353558",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-12-show-hn-axe",
+    "date": "2026-03-12",
+    "publishedAt": "2026-03-12T22:49:12+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Axe — AI 프레임워크를 대체하는 12MB 초경량 단일 바이너리",
+    "summary": "무거운 런타임이나 의존성 없이 12MB 크기 단일 바이너리만으로 AI 에이전트 작업을 돌리는 도구입니다.",
+    "highlights": [
+      "복잡한 AI 프레임워크 스택을 12MB 바이너리 하나로 대체하는 간결한 설계",
+      "GitHub에 공개된 오픈소스 경량 실행기"
+    ],
+    "category": "agent",
+    "tags": [
+      "Axe",
+      "경량 바이너리",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jrswab/axe",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47350516",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-12-show-hn-nah",
+    "date": "2026-03-12",
+    "publishedAt": "2026-03-12T08:26:25+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "nah — Claude Code용 컨텍스트 인식 권한 가드",
+    "summary": "Claude Code가 실행하려는 명령의 맥락을 살펴 위험한 작업을 막아주는 컨텍스트 인식 보안 가드입니다.",
+    "highlights": [
+      "단순 키워드 차단을 넘어 작업 맥락에 따라 명령 허용·차단을 정교하게 판단",
+      "GitHub에 공개된 Claude Code 보안 가드 오픈소스"
+    ],
+    "category": "security",
+    "tags": [
+      "nah",
+      "Claude Code",
+      "권한 가드"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/manuelschipper/nah",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47343927",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-11-show-hn-agent-browser-protocol",
+    "date": "2026-03-11",
+    "publishedAt": "2026-03-11T23:39:30+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Agent Browser Protocol — AI 에이전트 전용 오픈소스 브라우저",
+    "summary": "사람 중심 브라우저 대신 AI 에이전트가 웹 페이지를 안정적으로 인식하고 제어할 수 있게 만든 브라우저입니다.",
+    "highlights": [
+      "에이전트의 웹 탐색·상호작용을 위한 전용 브라우저 프로토콜 구현",
+      "GitHub에 소스 코드가 공개된 오픈소스 프로젝트"
+    ],
+    "category": "agent",
+    "tags": [
+      "브라우저 에이전트",
+      "오픈소스",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/theredsix/agent-browser-protocol",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47336171",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-09-show-hn-mcp2cli",
+    "date": "2026-03-09",
+    "publishedAt": "2026-03-09T14:18:46+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "mcp2cli — 네이티브 MCP 대비 토큰 96~99% 절감 통합 CLI",
+    "summary": "다양한 API와 MCP 도구를 단일 CLI로 연결해 에이전트 컨텍스트의 스키마 토큰 소모를 대폭 줄여줍니다.",
+    "highlights": [
+      "네이티브 MCP 대비 도구 정의 오버헤드를 줄여 96~99% 토큰 절감 효과 달성",
+      "GitHub에 공개된 오픈소스 AI 에이전트 CLI 브리지"
+    ],
+    "category": "tool",
+    "tags": [
+      "mcp2cli",
+      "MCP",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/knowsuchagency/mcp2cli",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47305149",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-09-open-source-agent-safehouse",
+    "date": "2026-03-09",
+    "publishedAt": "2026-03-09T05:30:18+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "Agent Safehouse — 로컬 AI 에이전트용 macOS 샌드박스",
+    "summary": "macOS 네이티브 샌드박싱을 활용해 로컬 AI 에이전트의 파일 접근과 시스템 권한을 안전하게 격리합니다.",
+    "highlights": [
+      "별도 가상머신 없이 macOS 기본 샌드박스로 에이전트 실행 권한 통제",
+      "로컬 코딩·자동화 에이전트의 의도치 않은 시스템 변경 방지"
+    ],
+    "category": "security",
+    "tags": [
+      "Agent Safehouse",
+      "macOS",
+      "샌드박스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · macOS 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://agent-safehouse.dev/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47301085",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-06-show-hn-pageagent",
+    "date": "2026-03-06",
+    "publishedAt": "2026-03-06T02:01:47+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "PageAgent — 웹 앱 내부에 상주하는 알리바바 GUI 에이전트",
+    "summary": "외부 확장 프로그램 없이 웹 애플리케이션 내부에 직접 내장돼 화면 UI를 조작하는 오픈소스 GUI 에이전트입니다.",
+    "highlights": [
+      "웹 앱 내부 컨텍스트를 바탕으로 자연어 명령에 따라 화면 조작 수행",
+      "Alibaba 오픈소스 프로젝트로 공개돼 기존 웹 서비스에 손쉽게 통합 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "PageAgent",
+      "GUI 에이전트",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://alibaba.github.io/page-agent",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47264138",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-05-openai-gpt-5-4",
+    "date": "2026-03-05",
+    "publishedAt": "2026-03-05T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.4 출시 — GPT-5 시리즈 첫 100만+ 토큰 컨텍스트",
+    "summary": "GPT-5 계열 최초로 100만 토큰 이상의 초대형 컨텍스트를 지원하며 긴 코드·문서 분석 역량이 크게 확장됐습니다.",
+    "highlights": [
+      "방대한 코드베이스와 장기 프로젝트 문서를 한 번에 입력해 분석 가능",
+      "긴 문맥에서도 앞뒤 사실관계를 놓치지 않는 회수 정확도 개선"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-5.4",
+      "OpenAI",
+      "1M 컨텍스트"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "ChatGPT 유료 · API",
+    "links": [
+      {
+        "label": "OpenAI 뉴스",
+        "url": "https://openai.com/news/",
+        "type": "official"
+      },
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/introducing-gpt-5-4",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47265045",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-04-openai-gpt-5-3-instant",
+    "date": "2026-03-04",
+    "publishedAt": "2026-03-04T02:57:33+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.3 Instant 출시 — 일상 대화·즉각 응답 최적화",
+    "summary": "일상적인 질문과 실시간 대화에서 더 빠르고 자연스러운 응답을 제공하도록 다듬은 GPT-5.3 Instant 모델입니다.",
+    "highlights": [
+      "GPT-5.3 세대의 저지연·고속 응답 전용 라인업으로 일상 활용성 강화",
+      "OpenAI 공식 발표를 통해 ChatGPT 및 API 제공 안내"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-5.3 Instant",
+      "OpenAI",
+      "고속 추론"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/gpt-5-3-instant",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47236169",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-01-anthropic-claude-import-memory",
+    "date": "2026-03-01",
+    "publishedAt": "2026-03-01T16:36:52+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude 메모리 가져오기 출시 — 타 AI 설정·맥락 그대로 이식",
+    "summary": "ChatGPT나 Gemini에 쌓아둔 사용자 맞춤 지침과 작업 맥락을 복사·붙여넣기로 Claude에 옮기는 기능입니다.",
+    "highlights": [
+      "전용 추출 프롬프트로 기존 AI의 기억과 선호 스타일을 정리해 Claude 메모리에 즉시 반영",
+      "선호 포맷·프로젝트 맥락·업무 규칙을 유지해 AI 전환 시 초기 세팅 번거로움을 크게 줄임"
+    ],
+    "category": "tool",
+    "tags": [
+      "Claude",
+      "메모리 이식",
+      "Anthropic"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Claude 계정 기본 제공",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://claude.com/import-memory",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47204571",
+        "type": "community"
+      }
+    ]
+  }
+]

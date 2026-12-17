@@ -1,0 +1,208 @@
+{
+  "defaults": {
+    "max_items_per_source": 3,
+    "max_total_candidates": 20,
+    "lookback_days": 7
+  },
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI",
+      "vendor": "OpenAI",
+      "tier": 1,
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "default_category": "model"
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "vendor": "Google",
+      "tier": 1,
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "default_category": "model"
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "vendor": "Google DeepMind",
+      "tier": 1,
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "default_category": "model"
+    },
+    {
+      "id": "hf-deepseek",
+      "name": "DeepSeek",
+      "vendor": "DeepSeek",
+      "tier": 1,
+      "type": "huggingface_org",
+      "org": "deepseek-ai",
+      "min_likes": 50,
+      "default_category": "model"
+    },
+    {
+      "id": "hf-qwen",
+      "name": "Qwen",
+      "vendor": "Qwen",
+      "tier": 1,
+      "type": "huggingface_org",
+      "org": "Qwen",
+      "min_likes": 50,
+      "default_category": "model"
+    },
+    {
+      "id": "qwen-blog",
+      "name": "Qwen Blog",
+      "vendor": "Qwen",
+      "tier": 1,
+      "type": "rss",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "default_category": "model"
+    },
+    {
+      "id": "hf-kimi",
+      "name": "Kimi (Moonshot AI)",
+      "vendor": "Kimi",
+      "tier": 1,
+      "type": "huggingface_org",
+      "org": "moonshotai",
+      "min_likes": 50,
+      "default_category": "model"
+    },
+    {
+      "id": "orca-releases",
+      "name": "Orca",
+      "vendor": "Orca",
+      "tier": 1,
+      "type": "github_releases",
+      "repo": "stablyai/orca",
+      "default_category": "agent"
+    },
+    {
+      "id": "herdr-releases",
+      "name": "Herdr",
+      "vendor": "Herdr",
+      "tier": 1,
+      "type": "github_releases",
+      "repo": "herdrdev/herdr",
+      "default_category": "agent"
+    },
+    {
+      "id": "antigravity-changelog",
+      "name": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "tier": 1,
+      "type": "markdown_changelog",
+      "url": "https://antigravity.google/docs/changelog.md",
+      "base_url": "https://antigravity.google",
+      "default_category": "coding"
+    },
+    {
+      "id": "claude-code-releases",
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "tier": 1,
+      "type": "github_releases",
+      "repo": "anthropics/claude-code",
+      "default_category": "coding"
+    },
+    {
+      "id": "openai-codex-releases",
+      "name": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "tier": 1,
+      "type": "github_releases",
+      "repo": "openai/codex",
+      "default_category": "coding"
+    },
+    {
+      "id": "gemini-cli-releases",
+      "name": "Gemini CLI",
+      "vendor": "Google",
+      "tier": 1,
+      "type": "github_releases",
+      "repo": "google-gemini/gemini-cli",
+      "default_category": "coding"
+    },
+    {
+      "id": "hn-ai-launches",
+      "name": "Hacker News (AI Top)",
+      "vendor": "Community",
+      "tier": 2,
+      "type": "hn_algolia",
+      "min_points": 150,
+      "queries": ["AI", "LLM", "Claude", "Gemini", "OpenAI", "DeepSeek", "Qwen", "Kimi", "Orca", "Herdr", "MCP"],
+      "default_category": "tool"
+    },
+    {
+      "id": "hn-show-ai",
+      "name": "Show HN (AI New Tools)",
+      "vendor": "Community",
+      "tier": 2,
+      "type": "hn_algolia",
+      "tags": "show_hn",
+      "min_points": 100,
+      "queries": ["AI", "LLM", "agent", "ADE", "design"],
+      "default_category": "tool"
+    },
+    {
+      "id": "github-weekly-trending-ai",
+      "name": "GitHub Weekly Trending (AI & Skills)",
+      "vendor": "GitHub Trending",
+      "tier": 2,
+      "type": "github_trending",
+      "since": "weekly",
+      "min_weekly_stars": 500,
+      "keywords": [
+        "ai",
+        "llm",
+        "agent",
+        "agentic",
+        "skill",
+        "skills",
+        "mcp",
+        "claude",
+        "codex",
+        "gemini",
+        "openai",
+        "inference",
+        "plugin",
+        "plugins",
+        "coding",
+        "context",
+        "memory"
+      ],
+      "default_category": "agent"
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "vendor": "Media",
+      "tier": 2,
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "default_category": "tool"
+    },
+    {
+      "id": "aitimes-kr",
+      "name": "AI타임스",
+      "vendor": "Media",
+      "tier": 2,
+      "type": "rss",
+      "url": "https://www.aitimes.com/rss/allArticle.xml",
+      "default_category": "tool"
+    },
+    {
+      "id": "producthunt-ai",
+      "name": "Product Hunt AI",
+      "vendor": "Product Hunt",
+      "tier": 2,
+      "type": "rss",
+      "url": "https://www.producthunt.com/feed",
+      "keywords": ["ai", "agent", "llm", "claude", "gemini", "gpt", "design", "ui", "video", "voice", "mcp", "coding"],
+      "default_category": "tool"
+    }
+  ]
+}

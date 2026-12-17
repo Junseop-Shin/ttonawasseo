@@ -1,0 +1,968 @@
+[
+  {
+    "id": "2025-11-30-show-hn-nano-pdf",
+    "date": "2025-11-30",
+    "publishedAt": "2025-11-30T05:44:24+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Nano PDF — Gemini 기반 PDF 편집 CLI",
+    "summary": "Google Gemini의 이미지 생성·편집 모델 Nano Banana를 활용해 터미널에서 PDF 페이지를 자연어로 수정하는 CLI 도구입니다.",
+    "highlights": [
+      "복잡한 PDF 편집기 없이 CLI 명령과 자연어 프롬프트로 페이지 수정·재생성 지원",
+      "오픈소스 파이프라인으로 공개되어 로컬 문서 자동화 스크립트에 손쉽게 연동"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "Nano PDF",
+      "CLI",
+      "Gemini"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/gavrielc/Nano-PDF",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46090619",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-29-mistral-large-3-675b",
+    "date": "2025-11-29",
+    "publishedAt": "2025-11-29T03:05:12+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral Large 3 (675B) 오픈소스 공개",
+    "summary": "Mistral AI가 675B 파라미터 규모의 차세대 플래그십 인스트럭트 모델 Mistral Large 3를 오픈소스로 공개했습니다.",
+    "highlights": [
+      "675B 파라미터 급의 대형 Instruct 모델 가중치를 Hugging Face에 직접 배포",
+      "프론티어급 범용 추론과 기업용 자체 호스팅 수요를 모두 겨냥한 오픈 모델"
+    ],
+    "category": "model",
+    "tags": [
+      "Mistral AI",
+      "Mistral Large 3",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-29-mistral-devstral-2-123b",
+    "date": "2025-11-29",
+    "publishedAt": "2025-11-29T02:32:09+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Devstral 2 (123B) 코딩 모델 오픈소스 공개",
+    "summary": "Mistral AI가 소프트웨어 엔지니어링과 에이전트 코딩 워크플로우에 맞춘 123B 모델 Devstral 2를 공개했습니다.",
+    "highlights": [
+      "대형 123B 파라미터의 코딩 특화 Instruct 모델로 Hugging Face에 공개",
+      "코드베이스 탐색, 패치 작성 등 자율형 코딩 에이전트 백엔드로 활용 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "Mistral AI",
+      "Devstral 2",
+      "코딩 모델",
+      "오픈소스"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-28-mistral-devstral-small-2-24b",
+    "date": "2025-11-28",
+    "publishedAt": "2025-11-28T20:27:11+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Devstral Small 2 (24B) 경량 코딩 모델 공개",
+    "summary": "로컬·워크스테이션 환경에서도 돌릴 수 있는 Mistral AI의 24B 경량 코딩 모델 Devstral Small 2가 공개됐습니다.",
+    "highlights": [
+      "24B 파라미터 크기로 로컬 GPU 및 사내 서버에서 실용적으로 구동 가능한 코딩 모델",
+      "대형 Devstral 2와 함께 공개되어 개발 환경 규모에 맞춘 모델 선택지 제공"
+    ],
+    "category": "coding",
+    "tags": [
+      "Mistral AI",
+      "Devstral Small 2",
+      "로컬 LLM",
+      "코딩"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-28-deepseek-v3-2-speciale",
+    "date": "2025-11-28",
+    "publishedAt": "2025-11-28T12:00:02+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek-V3.2-Speciale 오픈소스 공개",
+    "summary": "DeepSeek가 고난도 추론과 연산에 특화된 DeepSeek-V3.2-Speciale 오픈소스 모델을 공개했습니다.",
+    "highlights": [
+      "DeepSeek-V3.2 기반의 특화 파생 모델로 Hugging Face에 오픈웨이트로 공개",
+      "공개 직후 Hugging Face 커뮤니티에서 높은 관심을 받으며 오픈 추론 생태계 확장"
+    ],
+    "category": "model",
+    "tags": [
+      "DeepSeek",
+      "V3.2-Speciale",
+      "오픈소스 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-27-show-hn-runprompt",
+    "date": "2025-11-27",
+    "publishedAt": "2025-11-27T23:26:35+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Runprompt — .prompt 파일 즉시 실행 CLI",
+    "summary": "선언형 `.prompt` 파일을 커맨드라인에서 바로 실행하고 유닉스 파이프라인과 조합할 수 있는 경량 CLI 러너입니다.",
+    "highlights": [
+      "모델 설정과 프롬프트 템플릿을 `.prompt` 단일 파일로 관리하고 CLI에서 즉시 호출",
+      "표준 입출력(stdin/stdout) 파이핑을 지원해 셸 스크립트 내 LLM 단계 자동화에 적합"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "Runprompt",
+      "프롬프트",
+      "CLI"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/chr15m/runprompt",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46069556",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-27-deepseek-math-v2",
+    "date": "2025-11-27",
+    "publishedAt": "2025-11-27T18:54:23+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek-Math-V2 수학 추론 모델 공개",
+    "summary": "DeepSeek가 수학적 증명과 고난도 수리 추론에 초점을 맞춘 오픈소스 모델 DeepSeek-Math-V2를 공개했습니다.",
+    "highlights": [
+      "수학 문제 해결과 형식적·비형식적 추론 역량을 겨냥한 2세대 특화 오픈웨이트 모델",
+      "Hugging Face를 통해 연구자와 개발자가 직접 내려받아 검증·파인튜닝 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "DeepSeek",
+      "수학 추론",
+      "오픈소스 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-27-show-hn-era-sandbox",
+    "date": "2025-11-27",
+    "publishedAt": "2025-11-27T14:28:50+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Era — AI 에이전트용 오픈소스 로컬 샌드박스",
+    "summary": "AI 에이전트가 호스트 시스템을 건드리지 않고 안전하게 코드와 셸 명령을 실행할 수 있게 해주는 로컬 샌드박스입니다.",
+    "highlights": [
+      "자율 에이전트의 파일 시스템 훼손이나 위험한 명령 실행을 막는 격리 실행 환경 제공",
+      "오픈소스 로컬 우선 구조로 개발 PC에서도 가볍게 에이전트 샌드박싱 구축 가능"
+    ],
+    "category": "security",
+    "tags": [
+      "Show HN",
+      "Era",
+      "샌드박스",
+      "에이전트 보안"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/BinSquare/ERA",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46065997",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-25-anthropic-claude-advanced-tool-use",
+    "date": "2025-11-25",
+    "publishedAt": "2025-11-25T04:21:35+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Advanced Tool Use 공개 — 대규모 도구 호출 최적화",
+    "summary": "Anthropic이 수백 개의 MCP·API 도구를 컨텍스트 낭비 없이 탐색하고 실행하는 고급 도구 호출 기능을 공개했습니다.",
+    "highlights": [
+      "Tool Search Tool로 필요한 도구 정의만 온디맨드로 불러와 컨텍스트 점유율 대폭 절감",
+      "Programmatic Tool Calling과 사용 예시(Examples) 기능으로 반복·복합 호출 정확도 향상"
+    ],
+    "category": "agent",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Tool Use",
+      "MCP"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Claude API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.anthropic.com/engineering/advanced-tool-use",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46038047",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-25-show-hn-hn-simulator",
+    "date": "2025-11-25",
+    "publishedAt": "2025-11-25T02:52:43+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: HN Simulator — AI가 달아주는 해커뉴스 댓글",
+    "summary": "글이나 링크를 올리면 여러 페르소나의 LLM이 즉시 해커뉴스 특유의 댓글 스레드를 생성해 주는 인터랙티브 시뮬레이터입니다.",
+    "highlights": [
+      "회원가입 없이 게시물을 올리면 다양한 성향과 말투의 AI 댓글러들이 실시간 토론을 시뮬레이션",
+      "프롬프트 구성과 댓글 생성 아키텍처까지 공개해 LLM 페르소나 설계 참고용으로도 활용 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "LLM",
+      "시뮬레이터"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 무료 체험",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://news.ysimulator.run/news",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46036908",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-24-anthropic-claude-opus-4-5",
+    "date": "2025-11-24",
+    "publishedAt": "2025-11-24T22:00:00+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Opus 4.5 출시 — 가격 대폭 인하 & 코딩·에이전트 최강자",
+    "summary": "기존 Opus 가격의 3분의 1 수준($5/$25)으로 내려오면서 실전 코딩과 복합 추론 성능이 크게 뛰어, AI 코딩 실사용의 분기점이 된 모델입니다.",
+    "highlights": [
+      "API 가격을 백만 토큰당 입력 $5 / 출력 $25로 대폭 낮춰 일상 개발 투입 가능",
+      "긴 코드베이스 이해, 툴 호출 정확도, 멀티스텝 에이전트 작업 완성도 대폭 향상"
+    ],
+    "category": "model",
+    "tags": [
+      "Claude Opus 4.5",
+      "Anthropic",
+      "코딩 모델"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · API",
+    "links": [
+      {
+        "label": "Anthropic 뉴스",
+        "url": "https://www.anthropic.com/news/claude-opus-4-5",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-23-mcp-apps",
+    "date": "2025-11-23",
+    "publishedAt": "2025-11-23T12:27:04+09:00",
+    "vendor": "MCP",
+    "vendorSlug": "mcp",
+    "title": "MCP Apps 공개 — 에이전트 도구에 대화형 UI 확장",
+    "summary": "Model Context Protocol(MCP) 서버가 텍스트 응답을 넘어 인터랙티브 웹 UI를 직접 반환할 수 있는 MCP Apps 사양이 공개됐습니다.",
+    "highlights": [
+      "AI 클라이언트 대화창 안에서 MCP 도구가 제공하는 대시보드·폼·미리보기 UI 렌더링 지원",
+      "텍스트 중심 도구 호출의 한계를 넘어 풍부한 에이전트-사용자 상호작용 표준화"
+    ],
+    "category": "agent",
+    "tags": [
+      "MCP",
+      "MCP Apps",
+      "UI",
+      "프로토콜"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈 표준 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "http://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46020502",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-22-show-hn-ocr-arena",
+    "date": "2025-11-22",
+    "publishedAt": "2025-11-22T01:44:45+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: OCR Arena — OCR 모델 블라인드 비교",
+    "summary": "다양한 비전·OCR 모델의 문서 인식 결과를 블라인드 배틀 방식으로 직접 비교해 볼 수 있는 웹 플레이그라운드입니다.",
+    "highlights": [
+      "동일한 문서 이미지를 여러 OCR 모델에 입력해 추출 정확도와 서식 보존력 대조",
+      "커뮤니티 투표 기반으로 실전 문서에 강한 OCR 모델을 직관적으로 탐색 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "OCR",
+      "벤치마크",
+      "플레이그라운드"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 무료 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.ocrarena.ai/battle",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46006104",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-21-ai2-olmo-3",
+    "date": "2025-11-21",
+    "publishedAt": "2025-11-21T15:50:14+09:00",
+    "vendor": "Ai2",
+    "vendorSlug": "ai2",
+    "title": "Ai2 Olmo 3 출시 — 학습 파이프라인 완전 공개 LLM",
+    "summary": "Allen Institute for AI(Ai2)가 모델 가중치뿐 아니라 전체 학습 흐름과 데이터를 공개하는 Olmo 3를 발표했습니다.",
+    "highlights": [
+      "사전학습·중간학습·사후학습 전 과정을 투명하게 설계·공개하는 완전 오픈소스 모델군",
+      "폐쇄형·가중치만 공개하는 모델과 차별화된 연구·재현 중심 오픈 AI 표준 제시"
+    ],
+    "category": "model",
+    "tags": [
+      "Olmo 3",
+      "Ai2",
+      "완전 오픈소스",
+      "LLM"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "가중치·데이터 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://allenai.org/blog/olmo3",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46001889",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-20-openai-gpt-5-1-codex-max",
+    "date": "2025-11-20",
+    "publishedAt": "2025-11-20T03:01:59+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.1-Codex-Max 출시 — 장기 자율 코딩 특화 모델",
+    "summary": "컨텍스트 컴팩션을 도입해 대규모 코드베이스 리팩터링과 장시간 자율 개발 작업을 안정적으로 처리하는 코딩 특화 모델입니다.",
+    "highlights": [
+      "여러 컨텍스트 윈도우를 넘나들며 문맥을 압축 유지하는 컴팩션(Compaction) 메커니즘 적용",
+      "단발성 코드 생성을 넘어 자율 디버깅·PR 생성·코드 리뷰 등 프로젝트 단위 작업에 최적화"
+    ],
+    "category": "coding",
+    "tags": [
+      "GPT-5.1-Codex-Max",
+      "OpenAI",
+      "Codex",
+      "코딩 모델"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "ChatGPT 유료 · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/gpt-5-1-codex-max",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45982649",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-19-show-hn-rowboatx",
+    "date": "2025-11-19",
+    "publishedAt": "2025-11-19T03:50:00+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: RowboatX — 일상 업무용 오픈소스 자동화 에이전트",
+    "summary": "코딩 에이전트 방식의 자율 실행 경험을 이메일·문서·반복 업무 자동화로 확장한 오픈소스 에이전트 도구입니다.",
+    "highlights": [
+      "개발자 전용 도구를 넘어 일상적인 지식노동 워크플로우를 로컬·오픈소스로 자동화",
+      "GitHub에 소스를 공개해 사용자가 직접 도구 연동과 자동화 레시피 확장 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "RowboatX",
+      "업무 자동화",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/rowboatlabs/rowboat",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45970338",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-18-google-gemini-3-pro",
+    "date": "2025-11-18",
+    "publishedAt": "2025-11-18T23:00:00+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Gemini 3 Pro 공개 — 3세대 프론티어 멀티모달 모델 시작",
+    "summary": "복잡한 추론과 멀티모달 이해, 코딩·UI 생성 성능을 한 단계 끌어올린 Google의 3세대 주력 모델입니다.",
+    "highlights": [
+      "텍스트·이미지·영상·코드 전반의 통합 추론과 프론트엔드 UI 생성 품질 대폭 개선",
+      "Gemini 3 Pro Image와 함께 공개되어 고품질 이미지 생성·편집까지 확장"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini 3 Pro",
+      "Google DeepMind",
+      "멀티모달"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Gemini 앱 · API",
+    "links": [
+      {
+        "label": "DeepMind Gemini",
+        "url": "https://deepmind.google/models/gemini/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45967211",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-18-mistral-voxtral-4b-tts",
+    "date": "2025-11-18",
+    "publishedAt": "2025-11-18T02:06:57+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Voxtral-4B-TTS 음성 합성 오픈소스 공개",
+    "summary": "Mistral AI가 4B 파라미터 규모의 오픈소스 텍스트 음성 변환(TTS) 모델 Voxtral-4B-TTS를 공개했습니다.",
+    "highlights": [
+      "4B 경량 아키텍처로 자연스러운 음성 합성을 지원하는 Mistral의 오픈웨이트 TTS",
+      "Hugging Face에 모델이 공개되며 음성 AI 개발자 커뮤니티에서 높은 주목 기록"
+    ],
+    "category": "media",
+    "tags": [
+      "Mistral AI",
+      "Voxtral",
+      "TTS",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-16-show-hn-continuous-claude",
+    "date": "2025-11-16",
+    "publishedAt": "2025-11-16T01:27:49+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Continuous Claude — 무인 반복 코딩 루프",
+    "summary": "Claude Code를 반복 루프로 실행해 PR 생성과 CI 검증, 수정 작업을 자율적으로 이어가게 만드는 오픈소스 도구입니다.",
+    "highlights": [
+      "단발성 세션 대신 목표가 완료될 때까지 Claude Code 실행 사이클을 자동으로 반복",
+      "장기 리팩터링이나 테스트 보강 같은 반복 개발 업무의 무인 자동화 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "Claude Code",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AnandChowdhary/continuous-claude",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45938517",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-15-brian-moore-ai-world-clocks",
+    "date": "2025-11-15",
+    "publishedAt": "2025-11-15T03:35:22+09:00",
+    "vendor": "Brian Moore",
+    "vendorSlug": "brian-moore",
+    "title": "AI World Clocks — 9개 AI 모델의 실시간 시계 코딩 비교",
+    "summary": "9개 주요 AI 모델에게 매분 같은 프롬프트로 HTML/CSS 아날로그 시계 코드를 짜게 해 공간·수리 감각을 비교하는 프로젝트입니다.",
+    "highlights": [
+      "매분 동일한 프롬프트로 생성한 9개 모델의 실시간 아날로그 시계 렌더링 결과를 한 화면에서 비교",
+      "텍스트 추론과 달리 시계 바늘 각도·숫자 배치 같은 정밀 공간·시각 구현에서의 모델별 차이를 직관적으로 노출"
+    ],
+    "category": "tool",
+    "tags": [
+      "AI 벤치마크",
+      "시각화",
+      "HTML/CSS"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 무료 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://clocks.brianmoore.com/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45930151",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-14-kagi-slopstop",
+    "date": "2025-11-14",
+    "publishedAt": "2025-11-14T04:03:26+09:00",
+    "vendor": "Kagi",
+    "vendorSlug": "kagi",
+    "title": "Kagi SlopStop — 저품질 AI 슬롭 자동 탐지·차단 기능",
+    "summary": "Kagi 검색이 커뮤니티 신고와 자동 검증을 결합해 검색 결과에서 양산형 AI 슬롭 페이지·이미지·영상을 걸러주는 기능을 도입했습니다.",
+    "highlights": [
+      "사용자 신고에 더해 텍스트·이미지·영상 업로드 이력을 자동 검증해 AI 콘텐츠 팜 도메인 강등",
+      "혼합 콘텐츠 사이트는 페이지 단위로 판별하며 검색 탭에서 AI 생성 미디어 필터링 지원"
+    ],
+    "category": "tool",
+    "tags": [
+      "Kagi",
+      "AI 슬롭",
+      "검색",
+      "콘텐츠 필터"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Kagi 검색 내장",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.kagi.com/slopstop",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45919067",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-14-google-deepmind-sima-2",
+    "date": "2025-11-14",
+    "publishedAt": "2025-11-14T00:29:38+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google DeepMind SIMA 2 — 3D 가상세계 학습 에이전트",
+    "summary": "3D 가상 환경에서 사용자와 상호작용하며 추론하고 스스로 행동 기술을 학습하는 범용 에이전트 SIMA 2가 공개됐습니다.",
+    "highlights": [
+      "단순 지시 수행을 넘어 3D 게임·가상 공간에서 추론과 시행착오 학습까지 결합",
+      "시각 관찰과 언어 지시를 연결하는 체화 에이전트(Embodied Agent) 연구 진전"
+    ],
+    "category": "agent",
+    "tags": [
+      "SIMA 2",
+      "Google DeepMind",
+      "3D 에이전트"
+    ],
+    "importance": "major",
+    "pricing": "free",
+    "pricingNote": "연구 블로그 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45916037",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-13-openai-gpt-5-1",
+    "date": "2025-11-13",
+    "publishedAt": "2025-11-13T04:05:41+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.1 출시 — 더 자연스러운 Instant · Thinking",
+    "summary": "일상 대화용 Instant와 작업 난이도에 맞춰 사고 시간을 조절하는 Thinking 모델로 구성된 GPT-5.1이 공개됐습니다.",
+    "highlights": [
+      "말투·성격 커스터마이징과 지시 이행력을 높이고 Thinking 모델에 적응형 추론 시간 제어 적용",
+      "API에 코드 편집용 apply_patch 툴, shell 툴, 최대 24시간 확장 프롬프트 캐싱 추가"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-5.1",
+      "OpenAI",
+      "ChatGPT",
+      "추론 모델"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/gpt-5-1",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45904551",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-07-show-hn-tabpfn-2-5",
+    "date": "2025-11-07",
+    "publishedAt": "2025-11-07T03:26:53+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: TabPFN-2.5 — 정형 데이터 파운데이션 모델",
+    "summary": "Prior Labs가 별도 학습 없이 표(Tabular) 데이터 예측에서 높은 정확도를 내는 파운데이션 모델 TabPFN-2.5를 공개했습니다.",
+    "highlights": [
+      "기존 트리 기반 GBDT 모델이 주름잡던 정형 데이터 분류·회귀 영역을 겨냥한 파운데이션 모델",
+      "기술 리포트와 함께 공개되어 소규모·중규모 테이블 데이터의 인컨텍스트 예측 성능 개선"
+    ],
+    "category": "model",
+    "tags": [
+      "Show HN",
+      "TabPFN",
+      "정형 데이터",
+      "파운데이션 모델"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "리포트 · 모델 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://priorlabs.ai/technical-reports/tabpfn-2-5-model-report",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45838540",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-06-show-hn-qqqa",
+    "date": "2025-11-06",
+    "publishedAt": "2025-11-06T19:59:42+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: qqqa — 초경량 무상태 터미널 LLM 어시스턴트",
+    "summary": "무거운 세션 관리 없이 터미널에서 셸 명령을 즉시 질의하고 실행 제안을 받는 고속 무상태(Stateless) LLM CLI 도구입니다.",
+    "highlights": [
+      "대화 맥락 누적에 따른 지연 없이 매 질의마다 빠르게 셸 명령어·답변 생성",
+      "작은 바이너리와 단순한 CLI 인터페이스로 일상 터미널 워크플로우에 부담 없이 통합"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "CLI",
+      "터미널",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/matisojka/qqqa",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45833811",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-06-show-hn-book-sv",
+    "date": "2025-11-06",
+    "publishedAt": "2025-11-06T02:50:45+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: book.sv — 30억 리뷰 기반 도서 추천",
+    "summary": "30억 건의 Goodreads 리뷰 데이터를 수집·학습해 개인 취향에 맞는 책을 찾아주는 AI 추천 서비스입니다.",
+    "highlights": [
+      "방대한 독자 리뷰 코퍼스로 기존 협업 필터링보다 정교한 도서 추천 모델 구축",
+      "웹사이트에서 바로 도서를 검색하고 유사 취향 기반 추천 결과를 탐색 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Show HN",
+      "추천 모델",
+      "도서"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 무료 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://book.sv/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45825733",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-04-kimi-k2-thinking",
+    "date": "2025-11-04",
+    "publishedAt": "2025-11-04T18:00:00+09:00",
+    "vendor": "Kimi",
+    "vendorSlug": "kimi",
+    "title": "Kimi-K2-Thinking 오픈소스 공개 — 장시간 추론·툴 호출 특화",
+    "summary": "Moonshot AI가 수백 단계의 툴 호출과 심층 추론을 스스로 이어가는 오픈웨이트 사고형 모델을 공개했습니다.",
+    "highlights": [
+      "복잡한 리서치·코딩 문제를 단계별 사고와 도구 호출로 끝까지 해결하는 에이전트형 추론",
+      "Hugging Face에 오픈웨이트로 공개되어 오픈소스 진영의 에이전트 기준점을 끌어올림"
+    ],
+    "category": "model",
+    "tags": [
+      "Kimi",
+      "Moonshot AI",
+      "오픈소스 모델",
+      "추론"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-03-show-hn-hephaestus",
+    "date": "2025-11-03",
+    "publishedAt": "2025-11-03T17:14:34+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Hephaestus — 자율 멀티 에이전트 오케스트레이션",
+    "summary": "여러 AI 에이전트를 동적으로 생성·조율해 복잡한 소프트웨어 개발과 장기 작업을 분담 처리하는 오픈소스 프레임워크입니다.",
+    "highlights": [
+      "고정된 워크플로우 대신 작업 진행 상황에 따라 하위 에이전트를 자율적으로 조율",
+      "다중 에이전트 간 태스크 분배와 결과 통합 구조를 오픈소스로 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "멀티 에이전트",
+      "오케스트레이션",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Ido-Levi/Hephaestus",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45796897",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-02-alibaba-tongyi-deepresearch",
+    "date": "2025-11-02",
+    "publishedAt": "2025-11-02T20:43:26+09:00",
+    "vendor": "Tongyi",
+    "vendorSlug": "tongyi",
+    "title": "Tongyi DeepResearch — 30B MoE 오픈 리서치 에이전트",
+    "summary": "30B MoE 아키텍처로 장시간 웹 조사와 복합 리서치 과제를 수행하는 오픈소스 DeepResearch 모델이 공개됐습니다.",
+    "highlights": [
+      "30B 전문가 혼합(MoE) 구조로 효율적인 연산 비용과 높은 심층 리서치 성능 양립",
+      "자체 호스팅 가능한 오픈소스 에이전트 모델로 상용 DeepResearch 대안 제시"
+    ],
+    "category": "agent",
+    "tags": [
+      "Tongyi",
+      "DeepResearch",
+      "MoE",
+      "오픈소스"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=45789602",
+        "type": "community"
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ReleaseCard from '../../components/ReleaseCard.astro';
+import {
+  SITE,
+  formatShortKoreanDate,
+  getVendorList,
+  groupByDate,
+  loadAllReleases,
+} from '../../lib/releases';
+
+export function getStaticPaths() {
+  const all = loadAllReleases();
+  const vendors = getVendorList(all);
+  return vendors.map((v) => ({
+    params: { slug: v.slug },
+    props: {
+      vendorName: v.name,
+      slug: v.slug,
+      items: all.filter((r) => r.vendorSlug === v.slug),
+    },
+  }));
+}
+
+interface Props {
+  vendorName: string;
+  slug: string;
+  items: ReturnType<typeof loadAllReleases>;
+}
+
+const { vendorName, slug, items } = Astro.props;
+const grouped = groupByDate(items);
+const canonicalPath = `/vendor/${slug}/`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${vendorName} AI 출시 이력 — ${SITE.name}`,
+  description: `${vendorName}의 최신 AI 모델, 기능, 툴 출시 타임라인`,
+  url: `${SITE.url}${canonicalPath}`,
+  inLanguage: 'ko-KR',
+};
+---
+
+<Layout
+  title={`${vendorName} 출시 이력 — ${SITE.name}`}
+  description={`${vendorName}의 최신 AI 신기능과 출시 내역을 시간순으로 모아봅니다.`}
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+>
+  <nav class="mb-5 text-xs font-medium text-stone-500 dark:text-zinc-400">
+    <a href="/" class="hover:text-orange-600 dark:hover:text-orange-400">← 전체 타임라인으로</a>
+  </nav>
+
+  <header class="mb-8">
+    <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-3xl">
+      {vendorName}
+    </h1>
+    <p class="mt-1.5 text-sm text-zinc-600 dark:text-zinc-400">
+      {vendorName}의 AI 신기능·업데이트 이력 · 총 {items.length}건
+    </p>
+  </header>
+
+  <div class="space-y-9">
+    {grouped.map((group) => (
+      <section>
+        <div class="mb-3.5 flex items-center gap-2.5">
+          <h2 class="text-sm font-bold text-zinc-800 dark:text-zinc-200">
+            {formatShortKoreanDate(group.date)}
+          </h2>
+          <span class="text-xs text-stone-400 dark:text-zinc-500">{group.items.length}건</span>
+          <div class="h-px flex-1 bg-stone-200/80 dark:bg-zinc-800/80" />
+        </div>
+        <div class="space-y-3.5">
+          {group.items.map((item) => (
+            <ReleaseCard item={item} />
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Layout>

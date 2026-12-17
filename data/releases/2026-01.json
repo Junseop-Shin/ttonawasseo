@@ -1,0 +1,978 @@
+[
+  {
+    "id": "2026-01-31-show-hn-mandarin-speech-ctc",
+    "date": "2026-01-31",
+    "publishedAt": "2026-01-31T09:51:27+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: 9M 경량 음성 모델로 만든 중국어 성조 교정기",
+    "summary": "중국어 성조 발음을 정밀하게 교정하기 위해 CTC 손실 함수 기반 9M 파라미터 소형 음성 모델을 직접 학습시킨 프로젝트입니다.",
+    "highlights": [
+      "대형 범용 모델 대신 특정 언어 학습 과제에 딱 맞춘 9M 초소형 특화 모델 설계",
+      "학습 과정과 CTC 기반 발음·성조 판별 접근법을 상세히 공개해 실용적 소형 AI 사례 제시"
+    ],
+    "category": "media",
+    "tags": [
+      "Show HN",
+      "음성 AI",
+      "경량 모델",
+      "언어 학습"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 아티클 · 데모 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://simedw.com/2026/01/31/ear-pronunication-via-ctc",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46832074",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-30-show-hn-amla-sandbox",
+    "date": "2026-01-30",
+    "publishedAt": "2026-01-30T23:34:32+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Amla Sandbox — AI 에이전트용 WASM Bash 샌드박스",
+    "summary": "WebAssembly 기반으로 동작해 컨테이너나 VM 오버헤드 없이 AI 에이전트에게 안전한 Bash 셸을 제공하는 샌드박스입니다.",
+    "highlights": [
+      "WASM 격리 계층 안에서 셸 명령을 실행해 호스트 파일·네트워크 탈취 위험 차단",
+      "가볍고 빠른 기동 속도로 다수의 에이전트 세션을 동시에 샌드박싱하기에 적합"
+    ],
+    "category": "security",
+    "tags": [
+      "Show HN",
+      "Amla Sandbox",
+      "WASM",
+      "에이전트 보안"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/amlalabs/amla-sandbox",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46824877",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-30-zai-glm-ocr",
+    "date": "2026-01-30",
+    "publishedAt": "2026-01-30T13:24:21+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-OCR 오픈소스 문서 인식 모델 공개",
+    "summary": "Z.ai가 복잡한 문서와 표, 텍스트 추출을 위한 전용 오픈소스 모델 GLM-OCR을 Hugging Face에 공개했습니다.",
+    "highlights": [
+      "문서 파싱과 OCR 워크플로우에 집중한 오픈웨이트 모델로 HF 2,200+ 추천 기록",
+      "사내 문서 자동화와 RAG 전처리 파이프라인에 오픈소스로 바로 도입 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "Z.ai",
+      "GLM-OCR",
+      "OCR",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-OCR",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-29-marginlab-claude-code-tracker",
+    "date": "2026-01-29",
+    "publishedAt": "2026-01-29T22:59:07+09:00",
+    "vendor": "MarginLab",
+    "vendorSlug": "marginlab",
+    "title": "Claude Code 일일 성능 추적기 — 코딩 품질 저하 실시간 벤치마크",
+    "summary": "MarginLab이 SWE-Bench-Pro 서브셋으로 Claude Code의 일일 통과율과 성능 저하 여부를 통계적으로 추적하는 대시보드를 공개했습니다.",
+    "highlights": [
+      "매일 자동 벤치마크를 돌려 일일 통과율과 7일·30일 이동 평균 및 95% 신뢰구간 제공",
+      "체감 논란 대신 통계적 유의성 검정으로 실제 모델 성능 회귀 여부를 객관적으로 판별"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "벤치마크",
+      "MarginLab",
+      "성능 모니터링"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 대시보드 무료 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://marginlab.ai/trackers/claude-code",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46810282",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-29-show-hn-sherlock-llm-proxy",
+    "date": "2026-01-29",
+    "publishedAt": "2026-01-29T03:52:24+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Sherlock — LLM 도구 송수신 패킷 감시 프록시",
+    "summary": "로컬 AI 코딩·에이전트 도구가 외부 LLM API로 어떤 프롬프트와 파일 내용을 전송하는지 실시간 확인하는 MitM 프록시입니다.",
+    "highlights": [
+      "에이전트의 숨겨진 컨텍스트·도구 호출 페이로드를 중간에서 가로채 투명하게 시각화",
+      "민감 정보 유출 점검과 프롬프트 엔지니어링 디버깅에 유용한 오픈소스 보안 유틸리티"
+    ],
+    "category": "security",
+    "tags": [
+      "Show HN",
+      "Sherlock",
+      "LLM 보안",
+      "프록시"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jmuncor/sherlock",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46799898",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-28-openai-prism",
+    "date": "2026-01-28",
+    "publishedAt": "2026-01-28T03:03:10+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI Prism 출시 — GPT-5.2 통합 무료 LaTeX 연구 워크스페이스",
+    "summary": "클라우드 LaTeX 편집기에 GPT-5.2를 깊이 통합해 논문 작성, 수식 검증, 참고문헌 협업을 지원하는 무료 과학 연구 워크스페이스입니다.",
+    "highlights": [
+      "논문 전체 구조와 수식·문헌 맥락을 이해하는 GPT-5.2 기반 인라인 편집 및 화이트보드 LaTeX 변환",
+      "무제한 프로젝트·공동 작업자를 지원하며 ChatGPT 개인 계정 보유자 누구나 무료 이용 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "Prism",
+      "OpenAI",
+      "LaTeX",
+      "논문 작성"
+    ],
+    "importance": "major",
+    "pricing": "free",
+    "pricingNote": "ChatGPT 계정 무료",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/introducing-prism",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46783752",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-27-deepseek-ocr-2",
+    "date": "2026-01-27",
+    "publishedAt": "2026-01-27T18:00:00+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek-OCR-2 공개 — 복잡한 문서·표·수식 인식 오픈소스 모델",
+    "summary": "스캔 문서, 다단 레이아웃, 수식과 표를 구조화된 텍스트로 정교하게 추출하는 차세대 오픈소스 OCR 모델입니다.",
+    "highlights": [
+      "PDF·논문·영수증 등 실무 문서의 레이아웃과 표 구조를 높은 정확도로 복원",
+      "Hugging Face에 오픈웨이트로 공개되어 사내 문서 파이프라인에 바로 도입 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "DeepSeek",
+      "OCR",
+      "문서 인식",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-26-show-hn-snapbench",
+    "date": "2026-01-26",
+    "publishedAt": "2026-01-26T20:00:44+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: SnapBench — 드론 비행 제어 LLM 벤치마크",
+    "summary": "시뮬레이션 환경에서 LLM 에이전트에게 실제 드론 비행과 공간 기동 임무를 맡겨 공간 추론·제어 능력을 평가하는 벤치마크입니다.",
+    "highlights": [
+      "정적인 텍스트 시험을 넘어 실시간 물리·공간 제어가 필요한 에이전트 한계 측정",
+      "오픈소스 벤치마크 코드가 공개되어 다양한 모델의 3D 공간 제어 성능 직접 테스트 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "SnapBench",
+      "벤치마크",
+      "로보틱스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/kxzk/snapbench",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46764170",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-26-open-source-clawdbot",
+    "date": "2026-01-26",
+    "publishedAt": "2026-01-26T09:27:41+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "Clawdbot — 오픈소스 개인용 자율 AI 어시스턴트",
+    "summary": "메신저·로컬 환경과 연결해 일정 관리, 자동화, 리서치 등을 수행하는 오픈소스 개인용 AI 어시스턴트 Clawdbot이 큰 화제를 모았습니다.",
+    "highlights": [
+      "사용자 PC·서버에 직접 호스팅해 상시 가동하며 다양한 도구와 메신저 채널 연동",
+      "확장 가능한 스킬·메모리 구조를 갖춘 오픈소스 개인 비서 에이전트로 급부상"
+    ],
+    "category": "agent",
+    "tags": [
+      "Clawdbot",
+      "개인용 AI",
+      "오픈소스 에이전트"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/clawdbot/clawdbot",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46760237",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-23-mistral-small-4-119b",
+    "date": "2026-01-23",
+    "publishedAt": "2026-01-23T22:14:14+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral Small 4 (119B) 오픈소스 모델 공개",
+    "summary": "Mistral AI가 중·대형 엔터프라이즈 추론과 자체 호스팅에 최적화된 119B 오픈소스 모델 Mistral Small 4를 공개했습니다.",
+    "highlights": [
+      "119B 파라미터 규모로 고성능과 효율적 서빙 사이의 균형을 맞춘 4세대 Small 모델",
+      "Hugging Face를 통해 오픈웨이트로 공개되어 온프레미스·프라이빗 클라우드 배포 용이"
+    ],
+    "category": "model",
+    "tags": [
+      "Mistral AI",
+      "Mistral Small 4",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-23-show-hn-isometric-nyc",
+    "date": "2026-01-23",
+    "publishedAt": "2026-01-23T01:52:35+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: isometric.nyc — AI로 만든 거대 뉴욕 아이소메트릭 픽셀 맵",
+    "summary": "Google Maps 3D 타일과 이미지 생성 AI, 코딩 에이전트만을 결합해 뉴욕 전역을 고전 심시티풍 픽셀 아트로 재구성한 인터랙티브 지도입니다.",
+    "highlights": [
+      "Claude Code·Gemini CLI·Cursor로 인프라를 구축하고 Nano Banana·Qwen-Image-Edit로 픽셀 아트 변환",
+      "실제 지리 데이터 위에 고전 도시 경영 게임 감성의 초고해상도 뉴욕 전경을 브라우저에서 자유롭게 탐색"
+    ],
+    "category": "design",
+    "tags": [
+      "Show HN",
+      "픽셀 아트",
+      "바이브 코딩",
+      "이미지 생성"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 무료 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://cannoneyed.com/isometric-nyc",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46721802",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-23-show-hn-linum-v2-2b",
+    "date": "2026-01-23",
+    "publishedAt": "2026-01-23T01:31:47+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Linum-v2-2B — 처음부터 학습한 2B 영상 생성 모델",
+    "summary": "소규모 팀이 2년간 처음부터 직접 학습시켜 공개한 2B 파라미터 규모의 오픈웨이트 텍스트-투-비디오 생성 모델입니다.",
+    "highlights": [
+      "대형 빅테크의 기존 가중치를 미세조정하지 않고 바닥부터 구축한 2B 영상 생성 모델",
+      "Hugging Face 컬렉션으로 공개되어 소규모 연구·개발자도 활용 가능한 오픈 비디오 AI"
+    ],
+    "category": "media",
+    "tags": [
+      "Show HN",
+      "Linum-v2",
+      "영상 생성",
+      "오픈웨이트"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/collections/Linum-AI/linum-v2-2b-text-to-video",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46721488",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-22-qwen-qwen3-tts",
+    "date": "2026-01-22",
+    "publishedAt": "2026-01-22T22:51:25+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen3-TTS 오픈소스 공개 — 보이스 디자인·클로닝·초저지연 음성 생성",
+    "summary": "자연어 설명 기반 음성 디자인과 제로샷 복제, 10개 언어 스트리밍 합성을 지원하는 Qwen3-TTS 모델군이 오픈소스로 공개됐습니다.",
+    "highlights": [
+      "1.7B·0.6B 두 가지 크기와 12Hz 멀티 코드북 토크나이저로 단일 글자 입력 직후 초고속 스트리밍 출력",
+      "한국어·영어·중국어·일본어 등 10개 언어와 방언, 문맥에 따른 감정·억양 제어를 오픈웨이트로 제공"
+    ],
+    "category": "media",
+    "tags": [
+      "Qwen3-TTS",
+      "음성 합성",
+      "보이스 클로닝",
+      "오픈소스"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "GitHub · Hugging Face 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen3tts-0115",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46719229",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-22-show-hn-sweep-next-edit-1-5b",
+    "date": "2026-01-22",
+    "publishedAt": "2026-01-22T08:22:40+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Sweep — 1.5B 차기 편집(Next-Edit) 자동완성 모델",
+    "summary": "IDE에서 개발자의 다음 코드 수정 위치와 변경 내용을 초저지연으로 예측하는 1.5B 오픈웨이트 Next-Edit 모델입니다.",
+    "highlights": [
+      "1.5B 경량 모델로 로컬·전용 GPU에서 실시간 탭 자동완성 및 연속 편집 예측 구현",
+      "Hugging Face에 가중치가 공개되어 에디터 확장이나 사내 코딩 보조 도구에 통합 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "Sweep",
+      "코드 자동완성",
+      "오픈웨이트"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/sweepai/sweep-next-edit-1.5B",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46713106",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-22-mistral-voxtral-mini-4b-realtime",
+    "date": "2026-01-22",
+    "publishedAt": "2026-01-22T02:22:02+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Voxtral-Mini-4B-Realtime 실시간 음성 모델 공개",
+    "summary": "Mistral AI가 실시간 음성 스트리밍 처리에 특화된 4B 경량 오픈소스 모델 Voxtral-Mini-4B-Realtime을 공개했습니다.",
+    "highlights": [
+      "4B 크기로 지연 시간을 최소화해 실시간 음성 인터페이스와 대화형 에이전트에 최적화",
+      "Hugging Face 공개 후 1,000건 이상의 추천을 기록하며 온디바이스 음성 AI 주목"
+    ],
+    "category": "media",
+    "tags": [
+      "Mistral AI",
+      "Voxtral",
+      "실시간 음성",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-21-show-hn-skills-sh",
+    "date": "2026-01-21",
+    "publishedAt": "2026-01-21T06:22:19+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: skills.sh — AI 에이전트 스킬 리더보드",
+    "summary": "코딩·업무용 AI 에이전트에서 인기 있게 쓰이는 Agent Skills 패키지를 한곳에 모아 순위와 검색을 제공하는 디렉토리입니다.",
+    "highlights": [
+      "커뮤니티가 제작·공유한 다양한 Agent Skills의 활용도와 트렌드를 한눈에 탐색",
+      "에이전트 생태계 표준화된 스킬 파일을 빠르게 찾아 프로젝트에 도입 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "Agent Skills",
+      "리더보드",
+      "디렉토리"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 무료 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://skills.sh/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46697908",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-21-show-hn-mastra-1-0",
+    "date": "2026-01-21",
+    "publishedAt": "2026-01-21T01:38:56+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Mastra 1.0 — Gatsby 팀의 JS 에이전트 프레임워크",
+    "summary": "Gatsby 개발진이 만든 TypeScript/JavaScript 기반 오픈소스 AI 에이전트 프레임워크 Mastra가 1.0 정식 버전을 공개했습니다.",
+    "highlights": [
+      "에이전트 워크플로우, RAG, 메모리, 도구 호출, 평가 파이프라인을 웹 표준 JS 스택으로 통합",
+      "프론트엔드·풀스택 개발자가 기존 Node/TS 환경에서 즉시 프로덕션 에이전트 구축 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "Mastra",
+      "TypeScript",
+      "에이전트 프레임워크"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mastra-ai/mastra",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46693959",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-19-zai-glm-4-7-flash",
+    "date": "2026-01-19",
+    "publishedAt": "2026-01-19T15:28:10+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-4.7-Flash 고속 경량 오픈소스 공개",
+    "summary": "Z.ai가 GLM-4.7의 성능을 바탕으로 응답 속도와 추론 효율을 극대화한 경량 모델 GLM-4.7-Flash를 공개했습니다.",
+    "highlights": [
+      "로컬 GPU 및 저비용 API 서빙에 맞춘 GLM-4.7 패밀리의 Flash 경량 변형",
+      "Hugging Face에서 1,800+ 추천을 받으며 에이전트 루프용 고속 오픈 모델로 인기"
+    ],
+    "category": "model",
+    "tags": [
+      "Z.ai",
+      "GLM-4.7-Flash",
+      "경량 모델",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-18-show-hn-figma-use",
+    "date": "2026-01-18",
+    "publishedAt": "2026-01-18T14:55:48+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: figma-use — AI 에이전트용 Figma 제어 CLI",
+    "summary": "AI 에이전트가 커맨드라인 명령을 통해 Figma 문서를 읽고 디자인 요소를 조작할 수 있게 해주는 오픈소스 CLI 브리지입니다.",
+    "highlights": [
+      "코드 에이전트와 디자인 툴 Figma 사이를 CLI 인터페이스로 직접 연결",
+      "반복 UI 컴포넌트 수정이나 디자인 토큰 동기화 작업을 에이전트 자동화 파이프라인에 통합"
+    ],
+    "category": "design",
+    "tags": [
+      "Show HN",
+      "Figma",
+      "CLI",
+      "디자인 자동화"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/dannote/figma-use",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46665169",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-14-show-hn-webctl",
+    "date": "2026-01-14",
+    "publishedAt": "2026-01-14T23:34:40+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Webctl — MCP 대신 CLI로 쓰는 브라우저 자동화",
+    "summary": "무거운 MCP 서버 설정 없이 단순한 CLI 명령만으로 AI 에이전트가 웹 브라우저를 제어할 수 있게 해주는 오픈소스 도구입니다.",
+    "highlights": [
+      "코딩 에이전트가 가장 잘 다루는 유닉스 CLI 인터페이스로 브라우저 조작 토큰 절감",
+      "GitHub 오픈소스로 공개되어 Claude Code·Codex CLI 등과 즉각 조합 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "Webctl",
+      "CLI",
+      "브라우저 자동화"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/cosinusalpha/webctl",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46616481",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-14-show-hn-openwork",
+    "date": "2026-01-14",
+    "publishedAt": "2026-01-14T13:55:04+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: OpenWork — Claude Cowork 오픈소스 대안",
+    "summary": "Anthropic의 Claude Cowork처럼 로컬 파일과 업무 워크플로우를 자율 처리하는 오픈소스 데스크톱 에이전트 OpenWork입니다.",
+    "highlights": [
+      "특정 벤더 종속 없이 원하는 모델·API를 연결해 로컬 폴더 기반 지식노동 자동화",
+      "GitHub 오픈소스로 공개되어 비개발자용 에이전트 UI와 실행 루프를 투명하게 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "OpenWork",
+      "데스크톱 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/different-ai/openwork",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46612494",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-13-anthropic-claude-cowork",
+    "date": "2026-01-13",
+    "publishedAt": "2026-01-13T04:27:19+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Cowork 공개 — 비개발자 지식노동을 위한 자율 실행 에이전트",
+    "summary": "로컬 폴더를 지정해 목표를 맡기면 파일 정리부터 리서치 종합, 보고서 작성까지 스스로 수행하는 Claude Desktop 에이전트 기능입니다.",
+    "highlights": [
+      "대화창 복사·붙여넣기 대신 샌드박스 환경에서 로컬 파일을 직접 읽고 수정하며 다단계 업무 완수",
+      "macOS Claude Desktop 리서치 프리뷰로 시작해 진행 계획과 도구 사용 내역을 실시간 투명하게 공개"
+    ],
+    "category": "agent",
+    "tags": [
+      "Claude Cowork",
+      "Anthropic",
+      "자율 에이전트",
+      "데스크톱"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · Team · Enterprise",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://claude.com/blog/cowork-research-preview",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46593022",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-13-show-hn-yolobox",
+    "date": "2026-01-13",
+    "publishedAt": "2026-01-13T03:34:02+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Yolobox — 홈 디렉토리를 지키는 sudo 에이전트 샌드박스",
+    "summary": "AI 코딩 에이전트에게 전체 sudo 권한을 허용하면서도 사용자의 홈 디렉토리와 개인 데이터를 격리 보호하는 샌드박스입니다.",
+    "highlights": [
+      "패키지 설치나 시스템 설정이 필요한 에이전트 작업 시 권한 확인 프롬프트 피로 해소",
+      "작업 디렉토리만 선택적으로 마운트해 오작동 시에도 호스트 환경 오염 방지"
+    ],
+    "category": "security",
+    "tags": [
+      "Show HN",
+      "Yolobox",
+      "샌드박스",
+      "코딩 에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/finbarr/yolobox",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46592344",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-13-show-hn-lad-solidworks-ai",
+    "date": "2026-01-13",
+    "publishedAt": "2026-01-13T01:56:17+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Lad — SolidWorks용 AI CAD 어시스턴트",
+    "summary": "3D 기계 설계 소프트웨어 SolidWorks 환경에 AI 어시스턴트를 통합해 CAD 모델링과 설계 반복 작업을 보조하는 도구입니다.",
+    "highlights": [
+      "텍스트 코드 영역에 머물던 AI 에이전트를 산업용 3D CAD 설계 워크플로우로 확장",
+      "자연어 지시로 SolidWorks 부품 설계·검토 생산성을 높이는 전문 엔지니어링 도구"
+    ],
+    "category": "design",
+    "tags": [
+      "Show HN",
+      "SolidWorks",
+      "CAD",
+      "3D 설계"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "웹 · CAD 연동",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.trylad.com/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46591100",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-13-open-source-timecapsule-llm",
+    "date": "2026-01-13",
+    "publishedAt": "2026-01-13T01:04:27+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "TimeCapsuleLLM 공개 — 1800~1875년 런던 문헌만 학습한 LLM",
+    "summary": "현대 언어와 지식의 혼입을 막기 위해 1800~1875년 런던의 역사 문헌만을 처음부터 학습시킨 오픈소스 타임캡슐 LLM 프로젝트입니다.",
+    "highlights": [
+      "19세기 서적·신문·법률·의학 문서 등 당대 코퍼스로만 학습해 시대 고유의 어휘와 문체를 재현",
+      "nanoGPT에서 약 1.2B Llama 기반 v2·v3까지 확장하며 가중치·토크나이저·데이터셋을 오픈소스로 공개"
+    ],
+    "category": "model",
+    "tags": [
+      "TimeCapsuleLLM",
+      "역사 LLM",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub · Hugging Face 공개",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/haykgrigo3/TimeCapsuleLLM",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46590280",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-12-show-hn-agent-of-empires",
+    "date": "2026-01-12",
+    "publishedAt": "2026-01-12T23:23:07+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: agent-of-empires — OpenCode·Claude Code 세션 매니저",
+    "summary": "여러 개의 OpenCode 및 Claude Code 터미널 세션을 한 화면에서 체계적으로 관리·전환할 수 있는 세션 매니저입니다.",
+    "highlights": [
+      "다중 프로젝트·워크트리에서 병렬로 돌리는 코딩 에이전트 세션을 통합 관리",
+      "오픈소스 CLI 유틸리티로 멀티 에이전트 병렬 개발 워크플로우의 혼잡도 완화"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "Claude Code",
+      "OpenCode",
+      "세션 관리"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/njbrake/agent-of-empires",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46588905",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-08-zai-glm-image",
+    "date": "2026-01-08",
+    "publishedAt": "2026-01-08T18:39:56+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-Image 오픈소스 이미지 생성 모델 공개",
+    "summary": "Z.ai가 텍스트 프롬프트 기반 고품질 이미지 합성을 지원하는 오픈소스 비전 생성 모델 GLM-Image를 공개했습니다.",
+    "highlights": [
+      "GLM 멀티모달 생태계를 이미지 생성 영역까지 확장한 오픈웨이트 모델",
+      "Hugging Face에 공개되어 연구 및 크리에이티브 워크플로우 커스터마이징 지원"
+    ],
+    "category": "media",
+    "tags": [
+      "Z.ai",
+      "GLM-Image",
+      "이미지 생성",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-Image",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-07-open-source-doom-coding",
+    "date": "2026-01-07",
+    "publishedAt": "2026-01-07T04:38:32+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "Doom Coding — 스마트폰 터미널에서 Claude Code로 원격 개발하기",
+    "summary": "릴스나 피드 대신 스마트폰 SSH 터미널로 집 PC에 접속해 Claude Code로 코드를 작성·배포하는 모바일 원격 코딩 가이드·셋업입니다.",
+    "highlights": [
+      "Tailscale VPN과 Termius SSH 클라이언트를 조합해 포트포워딩 없이 안전하게 호스트 개발 환경 접속",
+      "연결 끊김 복구, 모바일 환경 DB·웹 프리뷰 확인 등 실전 모바일 에이전트 코딩 팁 수록"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "모바일 코딩",
+      "SSH",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/rberg27/doom-coding",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46517458",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-01-kimi-k2-5",
+    "date": "2026-01-01",
+    "publishedAt": "2026-01-01T15:00:00+09:00",
+    "vendor": "Kimi",
+    "vendorSlug": "kimi",
+    "title": "Kimi-K2.5 오픈웨이트 공개 — 코딩·멀티에이전트 성능 대폭 강화",
+    "summary": "새해 첫날 공개된 Moonshot AI의 Kimi-K2.5가 비전·코딩·에이전트 협업 성능을 한꺼번에 끌어올렸습니다.",
+    "highlights": [
+      "UI 스크린샷 이해부터 코드 구현까지 멀티모달 코딩 작업 품질 크게 향상",
+      "오픈웨이트로 공개되어 로컬·자체 호스팅 환경에서도 고성능 에이전트 구축 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Kimi-K2.5",
+      "Moonshot AI",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+        "type": "github"
+      }
+    ]
+  }
+]

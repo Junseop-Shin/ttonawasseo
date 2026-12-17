@@ -1,0 +1,804 @@
+[
+  {
+    "id": "2026-11-24-anthropic-claude-artifacts-desktop-apps",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T23:00:00+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Artifacts 데스크톱 앱 설치('Install as App') 출시",
+    "summary": "대화 중 만든 인터랙티브 Artifacts를 macOS와 Windows용 독립 실행형 데스크톱 앱으로 바로 설치할 수 있는 기능이 도입됐습니다.",
+    "highlights": [
+      "브라우저 탭에 갇히지 않고 OS 네이티브 알림과 자동 업데이트를 지원하는 독립 앱으로 구동",
+      "일회성 프로토타입에서 일상 업무용 데스크톱 미니 앱으로 Artifacts 활용 범위 확장"
+    ],
+    "category": "tool",
+    "tags": [
+      "Claude Artifacts",
+      "Install as App",
+      "Anthropic",
+      "데스크톱 앱"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Claude macOS · Windows",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://claude.com",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-23-show-hn-agentic-algorithm-engineering",
+    "date": "2026-11-23",
+    "publishedAt": "2026-11-23T23:02:15+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Agentic Algorithm Engineering — 반증 가능한 가설로 코드를 최적화하는 스킬",
+    "summary": "코딩 에이전트가 감으로 코드를 고치는 대신 검증 가능한 가설을 세우고 벤치마크로 확인하며 성능을 최적화하게 돕는 에이전트 스킬입니다.",
+    "highlights": [
+      "가설 수립 → 구현 → 측정 → 반증 루프를 구조화해 무분별한 코드 수정 억제",
+      "알고리즘·성능 튜닝 작업에 특화된 에이전트 워크플로우 제공"
+    ],
+    "category": "coding",
+    "tags": [
+      "에이전트 스킬",
+      "성능 최적화",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 오픈 스킬",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://chszlab.github.io/AgenticAlgorithmEngineering",
+        "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50611593",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-23-z-ai-glm-5-4",
+    "date": "2026-11-23",
+    "publishedAt": "2026-11-23T19:06:43+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai, 첫 루프 트랜스포머 코딩 모델 'GLM-5.4' 공개",
+    "summary": "범용 코딩 지능을 목표로 Z.ai가 처음 선보인 루프 트랜스포머(Loop Transformer) 기반 차세대 모델 GLM-5.4입니다.",
+    "highlights": [
+      "반복 연산으로 추론 깊이를 확장하는 루프 트랜스포머 아키텍처를 코딩 모델에 첫 적용",
+      "공개 직후 HN 1,190+ 추천을 기록하며 차세대 아키텍처로 큰 관심 집중"
+    ],
+    "category": "model",
+    "tags": [
+      "GLM-5.4",
+      "Z.ai",
+      "루프 트랜스포머",
+      "코딩 모델"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Z.ai 플랫폼 · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://z.ai/blog/glm-5.4",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50609685",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-22-show-hn-worker755",
+    "date": "2026-11-22",
+    "publishedAt": "2026-11-22T22:56:58+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Worker755 — 직접 LLM의 서브에이전트가 되어보는 인터랙티브 게임",
+    "summary": "플레이어가 오케스트레이터 LLM이 내려주는 지시를 수행하는 '서브에이전트' 입장이 되어 작업을 처리하는 오픈소스 게임입니다.",
+    "highlights": [
+      "모호한 프롬프트와 제약 속에서 서브에이전트가 겪는 상황을 유쾌하게 체험",
+      "HN 360+ 추천을 받으며 개발자 커뮤니티에서 공감을 얻은 Show HN 프로젝트"
+    ],
+    "category": "tool",
+    "tags": [
+      "Worker755",
+      "서브에이전트",
+      "오픈소스",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/gulivan/worker755",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50599762",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-18-google-gemini-4-neon",
+    "date": "2026-11-18",
+    "publishedAt": "2026-11-18T23:00:00+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google Gemini 4 Neon 출시 — 4세대 최상위 추론 플래그십",
+    "summary": "Low부터 Extra(xhigh)까지 4단계 사고 강도를 지원하는 Google의 최상위 추론 모델 Gemini 4 Neon이 공개됐습니다.",
+    "highlights": [
+      "복잡한 시스템 설계·디버깅·리서치에서 4세대 라인업 정점을 찍는 플래그십 성능",
+      "Google Antigravity(AGY), AI Pro/Ultra, Vertex AI 및 API에 적용"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini 4 Neon",
+      "Google DeepMind",
+      "Antigravity"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "AI Pro · Ultra · API",
+    "links": [
+      {
+        "label": "DeepMind Gemini",
+        "url": "https://deepmind.google/models/gemini/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50552424",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-18-mistral-multimodal-embed-1b",
+    "date": "2026-11-18",
+    "publishedAt": "2026-11-18T19:39:58+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral-Multimodal-Embed-1B 오픈소스 임베딩 모델 공개",
+    "summary": "텍스트와 이미지를 통합 임베딩 공간에 매핑하는 Mistral AI의 1B 파라미터 멀티모달 임베딩 모델이 Hugging Face에 공개됐습니다.",
+    "highlights": [
+      "1B 경량 규모로 멀티모달 RAG·시맨틱 검색 파이프라인에 바로 도입 가능",
+      "Hugging Face 좋아요 930+를 기록하며 오픈소스 검색·벡터 DB 생태계에서 호응"
+    ],
+    "category": "model",
+    "tags": [
+      "Mistral AI",
+      "멀티모달 임베딩",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-18-show-hn-trnrt",
+    "date": "2026-11-18",
+    "publishedAt": "2026-11-18T01:01:04+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "TrnRT — AWS Trainium 전용 오픈소스 LLM 추론 엔진",
+    "summary": "GPU가 아닌 AWS Trainium 가속기 칩에서 LLM을 효율적으로 추론할 수 있도록 개발된 오픈소스 추론 런타임 TrnRT입니다.",
+    "highlights": [
+      "AWS Trainium 하드웨어 생태계에 맞춘 오픈소스 LLM 서빙 대안 제시",
+      "RunanywhereAI가 GitHub를 통해 코드 공개"
+    ],
+    "category": "tool",
+    "tags": [
+      "TrnRT",
+      "AWS Trainium",
+      "추론 엔진",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/RunanywhereAI/trnrt",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50533270",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-17-openai-gpt-6-2-astra-sol",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-6.2 Astra · Sol 출시 — 코딩·네이티브 Computer Use 대폭 업그레이드",
+    "summary": "ChatGPT Work, Codex, API 전반의 실전 코딩 정확도와 화면 제어(Computer Use) 완성도를 크게 끌어올린 6.2 업데이트입니다.",
+    "highlights": [
+      "멀티스텝 전문 산출물 작성과 대규모 코드 수정 정확도 대폭 향상",
+      "ChatGPT Work · Codex CLI · Responses API 동시 적용"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-6.2",
+      "GPT-6.2 Astra",
+      "OpenAI",
+      "Codex"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "ChatGPT 유료 · API",
+    "links": [
+      {
+        "label": "OpenAI 뉴스",
+        "url": "https://openai.com/news/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50535230",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-16-qwen-qwen4-max",
+    "date": "2026-11-16",
+    "publishedAt": "2026-11-16T11:14:44+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen4-Max 공개 — 2.4T MoE 네이티브 멀티모달 플래그십",
+    "summary": "Qwen4 아키텍처 기반의 2.4조 파라미터 MoE 플래그십 모델로, 1M 컨텍스트와 멀티모달 추론을 지원합니다.",
+    "highlights": [
+      "토큰당 71B 활성 파라미터와 100만 토큰 컨텍스트로 코딩·에이전트·비전 작업 수행",
+      "추론 강도 조절과 웹 검색·도구 호출을 내장하고 토큰 비용을 절감"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen4-Max",
+      "Qwen",
+      "멀티모달",
+      "MoE"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Qwen API · 클라우드",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen4-max",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50513215",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-15-show-hn-db-branch",
+    "date": "2026-11-15",
+    "publishedAt": "2026-11-15T22:50:51+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "db-branch — ZFS로 AI 에이전트용 DB 브랜치를 수초 만에 생성",
+    "summary": "ZFS 스냅샷·클론을 활용해 AI 에이전트와 CI 파이프라인마다 격리된 데이터베이스 브랜치를 몇 초 만에 복제해주는 오픈소스 도구입니다.",
+    "highlights": [
+      "병렬 코딩 에이전트들이 원본 DB를 망가뜨리지 않고 각자 독립 DB에서 테스트 가능",
+      "대용량 DB 복사 비용 없이 즉각적인 브랜치 생성·폐기 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "db-branch",
+      "ZFS",
+      "에이전트 인프라",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/db-branch/db-branch",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50506940",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-15-show-hn-turbo-browser-mcp",
+    "date": "2026-11-15",
+    "publishedAt": "2026-11-15T13:09:11+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Turbo-Browser-MCP — 폼 일괄 입력·DOM 델타 기반 고속 브라우저 MCP",
+    "summary": "전체 DOM을 매번 다시 읽는 대신 변경된 DOM 델타와 일괄 폼 처리, 전송 가드를 지원하는 오픈소스 브라우저 MCP 서버입니다.",
+    "highlights": [
+      "DOM 델타 추적과 배치 폼 조작으로 브라우저 에이전트의 토큰 소모·지연 단축",
+      "실수 방지를 위한 Submit Guard 기능 내장"
+    ],
+    "category": "agent",
+    "tags": [
+      "Turbo-Browser-MCP",
+      "MCP",
+      "브라우저 자동화",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Tthanh2k6/turbo-browser-mcp",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50503930",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-15-show-hn-deepseek-v3-jax",
+    "date": "2026-11-15",
+    "publishedAt": "2026-11-15T00:04:15+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "deepseek-v3-jax — 순수 JAX 약 200줄로 구현한 DeepSeek V3",
+    "summary": "복잡한 프레임워크 추상화 없이 순수 JAX 코드 약 200줄만으로 DeepSeek V3 구조를 깔끔하게 구현한 오픈소스 프로젝트입니다.",
+    "highlights": [
+      "MLA·MoE 등 핵심 아키텍처를 200줄 안팎의 간결한 코드로 해부·재현",
+      "모델 구조 학습과 연구 프로토타이핑용 레퍼런스로 호응"
+    ],
+    "category": "model",
+    "tags": [
+      "DeepSeek V3",
+      "JAX",
+      "오픈소스",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50497589",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-12-anthropic-claude-code-code-mode",
+    "date": "2026-11-12",
+    "publishedAt": "2026-11-12T20:00:00+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Code v2.1.323 — 'Code Mode' 도입으로 멀티 툴 호출 가속",
+    "summary": "툴을 하나씩 순차 호출하는 대신 작은 조율 스크립트를 짜서 한 번에 처리하는 Code Mode가 Claude Code에 들어왔습니다.",
+    "highlights": [
+      "반복적인 툴 호출 지연과 토큰 낭비를 줄이는 Code Mode 도입",
+      "직전 v2.1.319의 백그라운드 MCP 태스크와 맞물려 장시간 자율 작업 속도 대폭 개선"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "Code Mode",
+      "MCP",
+      "Anthropic"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · Ultra",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-12-google-gemini-4-hydrogen",
+    "date": "2026-11-12",
+    "publishedAt": "2026-11-12T18:00:00+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google Gemini 4 Hydrogen 출시 — 전 플랜 기본 제공 초고속 4세대 모델",
+    "summary": "무료 플랜을 포함한 모든 사용자가 가볍고 빠르게 쓸 수 있는 4세대 경량·고속 모델 Gemini 4 Hydrogen이 출시됐습니다.",
+    "highlights": [
+      "Antigravity 무료·기본 플랜 및 Orchestrator 실행기(Executor) 모델로 최적화",
+      "빠른 응답 속도와 저렴한 비용으로 자동화·실시간 작업에 적합"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini 4 Hydrogen",
+      "Google",
+      "경량 모델"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "DeepMind Gemini",
+        "url": "https://deepmind.google/models/gemini/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-12-google-gemini-decisions-api",
+    "date": "2026-11-12",
+    "publishedAt": "2026-11-12T03:32:42+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google, Gemini Decisions API 출시",
+    "summary": "에이전트와 애플리케이션의 구조화된 의사결정·라우팅·판단 워크플로우에 최적화된 Gemini Decisions API가 공개됐습니다.",
+    "highlights": [
+      "개발자 툴링 및 자동화 파이프라인에서 신뢰할 수 있는 결정 출력 API 제공",
+      "Google 공식 개발자 블로그를 통해 도입 가이드와 활용 패턴 공개"
+    ],
+    "category": "tool",
+    "tags": [
+      "Gemini Decisions API",
+      "Google",
+      "개발자 API"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Gemini API",
+    "links": [
+      {
+        "label": "Google 공식 블로그",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50456791",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-12-show-hn-klad",
+    "date": "2026-11-12",
+    "publishedAt": "2026-11-12T01:00:50+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Klad — 코딩 에이전트가 직접 제어할 수 있는 페인트 앱",
+    "summary": "사용자와 코딩 에이전트가 함께 캔버스를 다루고 에이전트가 직접 드로잉·편집을 실행할 수 있는 소스 공개형 페인트 앱입니다.",
+    "highlights": [
+      "에이전트 친화적 인터페이스와 프로그래밍 제어 경로를 갖춘 그래픽 툴",
+      "아이콘·다이어그램·시각 에셋 제작을 코딩 에이전트와 협업 가능"
+    ],
+    "category": "design",
+    "tags": [
+      "Klad",
+      "디자인 툴",
+      "에이전트 연동",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 소스 공개",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/klad-app/klad",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50454951",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-11-google-modern-web-guidance",
+    "date": "2026-11-11",
+    "publishedAt": "2026-11-11T03:01:15+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google Chrome, 코딩 에이전트용 'Modern Web Guidance' 공개",
+    "summary": "코딩 에이전트가 구식 2019년형 자바스크립트 패턴 대신 최신 표준 웹 API와 프리미티브를 사용하도록 이끄는 Google Chrome 공식 가이드 저장소입니다.",
+    "highlights": [
+      "에이전트 컨텍스트에 바로 주입해 구버전 폴리필·우회 코드 생성을 방지",
+      "GoogleChrome 공식 GitHub 저장소에서 오픈소스로 제공되며 HN 440+ 추천 기록"
+    ],
+    "category": "coding",
+    "tags": [
+      "Google Chrome",
+      "웹 표준",
+      "코딩 에이전트",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50443812",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-10-show-hn-ste80-humanizer",
+    "date": "2026-11-10",
+    "publishedAt": "2026-11-10T03:05:44+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "STE80 Humanizer — ASD-STE100 규격 기반 AI 문체 교정 도구",
+    "summary": "항공·기술 문서 표준인 ASD-STE100 간결 영어 규격의 80% 수준을 반영해 AI 특유의 부자연스러운 문체를 다듬는 오픈소스 도구입니다.",
+    "highlights": [
+      "모호한 수식어와 장황한 AI 생성 문장을 명확하고 읽기 쉬운 문장으로 정리",
+      "기술 문서·문서화 파이프라인에 통합할 수 있는 오픈소스 프로젝트"
+    ],
+    "category": "tool",
+    "tags": [
+      "STE80 Humanizer",
+      "문체 교정",
+      "오픈소스",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Dodaios/ste80-humanizer",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50429144",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-09-anthropic-claude-fable-5-2",
+    "date": "2026-11-09",
+    "publishedAt": "2026-11-09T23:00:00+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Fable 5.2 · Mythos 5.2 공개 — 최상위 기술·보안 검증 모델",
+    "summary": "Anthropic의 공개 최상위 기술 모델 Fable 5.2와 바이오·사이버보안 검증용 제한 공개 모델 Mythos 5.2가 출시됐습니다.",
+    "highlights": [
+      "Claude Code v2.1.321에서 출시 당일 Fable 기본 모델로 즉시 통합",
+      "고난도 엔지니어링·알고리즘·연구 작업에서 5.1 대비 뚜렷한 정확도 향상"
+    ],
+    "category": "model",
+    "tags": [
+      "Claude Fable 5.2",
+      "Claude Mythos 5.2",
+      "Anthropic"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "상위 플랜 · API",
+    "links": [
+      {
+        "label": "Anthropic 뉴스",
+        "url": "https://www.anthropic.com/news",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50429906",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-06-show-hn-stroq",
+    "date": "2026-11-06",
+    "publishedAt": "2026-11-06T00:54:41+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Stroq — 코딩 에이전트 작업 내역·이유를 로컬에서 감사하는 도구",
+    "summary": "코딩 에이전트가 로컬 저장소에서 어떤 파일을 왜 수정하고 명령을 실행했는지 투명하게 기록·감사하는 오픈소스 도구입니다.",
+    "highlights": [
+      "에이전트의 코드 변경과 의사결정 맥락을 로컬 감사 로그로 추적",
+      "팀 협업 및 보안 점검 시 AI 수정 이력 리뷰에 활용 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "Stroq",
+      "에이전트 감사",
+      "오픈소스",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AGGIB/Stroq",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50380704",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-05-openai-gpt-6-cyber",
+    "date": "2026-11-05",
+    "publishedAt": "2026-11-05T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-6 Cyber(Daybreak) 공개 — 취약점 탐지·수정 특화 모델",
+    "summary": "애플리케이션 보안 리뷰와 취약점 패치 자동화에 특화된 OpenAI의 사이버 방어 전용 모델이 공개됐습니다.",
+    "highlights": [
+      "코드베이스 내 보안 취약점 탐지·우선순위화·패치 제안에 특화",
+      "신뢰된 보안팀·엔터프라이즈 파트너 대상으로 안전 경계 내에서 제공"
+    ],
+    "category": "security",
+    "tags": [
+      "GPT-6 Cyber",
+      "Daybreak",
+      "사이버 보안",
+      "OpenAI"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "보안 파트너·엔터프라이즈",
+    "links": [
+      {
+        "label": "OpenAI 뉴스",
+        "url": "https://openai.com/news/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04-show-hn-uncracked-city",
+    "date": "2026-11-04",
+    "publishedAt": "2026-11-04T06:20:03+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Uncracked City — 거짓말하는 LLM 용의자를 심문하는 추리 게임",
+    "summary": "서로 모순된 알리바이를 대며 거짓말을 섞는 LLM 용의자들과 대화해 사건의 진실을 밝혀내는 인터랙티브 추리 게임입니다.",
+    "highlights": [
+      "자연어 심문과 논리 허점 추적을 결합한 LLM 네이티브 게임플레이",
+      "정형 선택지 대신 자유로운 질문으로 용의자의 진술 모순을 파헤치는 구조"
+    ],
+    "category": "media",
+    "tags": [
+      "Uncracked City",
+      "LLM 게임",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 웹 게임",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://uncracked.city/",
+        "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50358352",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04-show-hn-tmux-restore",
+    "date": "2026-11-04",
+    "publishedAt": "2026-11-04T02:25:21+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "tmux-restore — 재부팅 후에도 AI 에이전트·tmux 세션 자동 복원",
+    "summary": "시스템 재부팅 이후에도 기존 tmux 창 구성과 실행 중이던 코딩 에이전트 세션을 그대로 복원해주는 오픈소스 유틸리티입니다.",
+    "highlights": [
+      "장기 코딩 에이전트 세션을 여러 창으로 띄워두는 개발자의 재부팅 복구 번거로움 해소",
+      "가벼운 스크립트 형태로 기존 tmux 워크플로우에 바로 적용 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "tmux-restore",
+      "터미널",
+      "코딩 에이전트",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/andrewboldi/tmux-restore",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50355009",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-02-kimi-k3-1-pro",
+    "date": "2026-11-02",
+    "publishedAt": "2026-11-02T18:00:00+09:00",
+    "vendor": "Kimi",
+    "vendorSlug": "kimi",
+    "title": "Kimi-K3.1-Pro 오픈소스 공개 — 3세대 Pro급 업그레이드",
+    "summary": "Kimi-K3의 후속 플래그십 K3.1-Pro가 오픈웨이트로 공개되며 추론·코딩·에이전트 성능을 한 번 더 끌어올렸습니다.",
+    "highlights": [
+      "장문 코드 이해와 멀티스텝 도구 실행에서 K3 대비 안정성과 정확도 향상",
+      "Hugging Face에서 오픈웨이트 가중치 다운로드 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Kimi-K3.1-Pro",
+      "Moonshot AI",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "type": "github"
+      }
+    ]
+  }
+]

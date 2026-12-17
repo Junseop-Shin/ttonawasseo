@@ -1,0 +1,983 @@
+[
+  {
+    "id": "2025-12-31-show-hn-scry",
+    "date": "2025-12-31",
+    "publishedAt": "2025-12-31T16:47:44+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Scry — Claude Code로 600GB HN·ArXiv 탐색",
+    "summary": "Claude Code가 600GB 규모의 Hacker News·ArXiv 인덱스를 직접 질의하고 심층 리서치를 수행하게 해주는 도구입니다.",
+    "highlights": [
+      "방대한 기술 아카이브를 로컬·원격 인덱스로 구축해 에이전트 기반 문헌 조사 속도 극대화",
+      "일반 웹 검색의 노이즈 없이 원문 논문과 커뮤니티 기술 토론을 직접 교차 검증 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "Claude Code",
+      "리서치",
+      "인덱싱"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 · CLI 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://exopriors.com/scry",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46442245",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-30-show-hn-ensue-skill",
+    "date": "2025-12-30",
+    "publishedAt": "2025-12-30T07:30:25+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: ensue-skill — Claude Code 장기 기억 스킬",
+    "summary": "세션이 바뀌어도 프로젝트 맥락과 의사결정 내역을 잊지 않도록 Claude Code에 영속 메모리를 붙여주는 오픈소스 스킬입니다.",
+    "highlights": [
+      "Agent Skills 표준을 활용해 작업 이력과 학습된 규칙을 구조화해 저장·재주입",
+      "반복 지시 비용을 줄이고 장기 프로젝트에서 일관된 코딩 컨벤션 유지 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "Claude Code",
+      "Agent Skills",
+      "메모리"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mutable-state-inc/ensue-skill",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46426624",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-29-show-hn-z80-ulm",
+    "date": "2025-12-29",
+    "publishedAt": "2025-12-29T14:41:24+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Z80-μLM — 40KB에 담은 초소형 대화형 AI",
+    "summary": "고전 8비트 Z80 CPU와 40KB 메모리 제약 안에서 동작하도록 극한 경량화한 오픈소스 대화형 AI 프로젝트입니다.",
+    "highlights": [
+      "초소형 양자화와 압축 기법으로 레트로 8비트 컴퓨터 환경에서 실시간 텍스트 생성 구현",
+      "GitHub에 전체 어셈블리·학습 코드가 공개되어 초경량 LLM 아키텍처 실험 사례 제시"
+    ],
+    "category": "model",
+    "tags": [
+      "Show HN",
+      "Z80",
+      "초경량 AI",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/HarryR/z80ai",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46417815",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-27-apple-ml-sharp",
+    "date": "2025-12-27",
+    "publishedAt": "2025-12-27T21:58:12+09:00",
+    "vendor": "Apple",
+    "vendorSlug": "apple",
+    "title": "Apple ml-sharp 공개 — 2D 사진을 3D 뷰로 즉시 변환",
+    "summary": "Apple이 단일 2D 사진을 단시간 내에 입체적인 3D 가우시안 스플랫 뷰로 변환하는 오픈소스 모델 ml-sharp를 공개했습니다.",
+    "highlights": [
+      "단일 이미지 입력만으로 시점 이동이 가능한 고품질 3D 장면 표현을 빠르게 생성",
+      "GitHub에 추론 코드와 모델 가중치가 공개되어 크리에이티브·공간 컴퓨팅 파이프라인에 활용"
+    ],
+    "category": "media",
+    "tags": [
+      "Apple",
+      "ml-sharp",
+      "3D 생성",
+      "오픈소스"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/apple/ml-sharp",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46401539",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-26-show-hn-claude-code-safety-net",
+    "date": "2025-12-26",
+    "publishedAt": "2025-12-26T12:14:07+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: claude-code-safety-net — 위험 명령 차단 플러그인",
+    "summary": "Claude Code가 `rm -rf`나 강제 `git reset` 등 파괴적인 Git·파일시스템 명령을 실행하려 할 때 사전에 감지·차단하는 안전 플러그인입니다.",
+    "highlights": [
+      "에이전트의 셸 호출을 가로채 복구 불가능한 로컬 변경 및 데이터 손실 사고 예방",
+      "오픈소스 Claude Code 플러그인 형태로 간편하게 설치해 안전망 규칙 커스터마이징"
+    ],
+    "category": "security",
+    "tags": [
+      "Show HN",
+      "Claude Code",
+      "에이전트 보안",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/kenryu42/claude-code-safety-net",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46388882",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-25-show-hn-vibium",
+    "date": "2025-12-25",
+    "publishedAt": "2025-12-25T02:49:02+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Vibium — Selenium 창시자의 AI 브라우저 자동화",
+    "summary": "Selenium과 Appium을 만든 제이슨 허긴스가 AI 에이전트와 사람 모두를 위해 설계한 오픈소스 브라우저 자동화 도구입니다.",
+    "highlights": [
+      "MCP 연동과 비전·DOM 기반 제어를 결합해 AI 에이전트의 안정적인 웹 테스트·탐색 지원",
+      "오픈소스 프로젝트로 공개되어 기존 웹 자동화 스택을 에이전트 시대에 맞게 재해석"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "Vibium",
+      "브라우저 자동화",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/VibiumDev/vibium",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46377597",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-23-show-hn-mysti",
+    "date": "2025-12-23",
+    "publishedAt": "2025-12-23T22:18:32+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Mysti — Claude·Codex·Gemini 코드 토론 합성기",
+    "summary": "Claude, Codex, Gemini 등 서로 다른 코딩 에이전트들이 코드를 두고 교차 검토·토론한 뒤 최적 해법을 합성하는 도구입니다.",
+    "highlights": [
+      "단일 모델의 맹점을 줄이기 위해 복수 AI 모델이 서로의 패치와 설계를 비평·보완",
+      "오픈소스 CLI·워크플로우로 공개되어 까다로운 아키텍처 결정이나 리뷰에 활용 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "Mysti",
+      "멀티 모델",
+      "코드 리뷰"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/DeepMyst/Mysti",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46365105",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-23-anthropic-claude-code-lsp",
+    "date": "2025-12-23",
+    "publishedAt": "2025-12-23T00:59:01+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Code, 네이티브 LSP(언어 서버) 지원 추가",
+    "summary": "Claude Code가 Language Server Protocol(LSP)을 네이티브로 통합해 정의 이동·참조 검색·진단 정보를 직접 활용하게 됐습니다.",
+    "highlights": [
+      "단순 텍스트 검색(grep)을 넘어 컴파일러 수준의 타입 오류·심볼 참조를 정확히 파악",
+      "대규모 코드베이스 리팩터링 시 에이전트의 코드 탐색 속도와 수정 정확도 개선"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "LSP",
+      "Anthropic",
+      "코딩 에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Claude Pro · Max · API",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46355165",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-22-zai-glm-4-7",
+    "date": "2025-12-22",
+    "publishedAt": "2025-12-22T16:45:52+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-4.7 오픈소스 플래그십 모델 공개",
+    "summary": "Z.ai가 코딩과 에이전트 추론 성능을 대폭 끌어올린 차세대 오픈웨이트 언어 모델 GLM-4.7을 공개했습니다.",
+    "highlights": [
+      "Hugging Face 공개 직후 약 2,000건에 육박하는 추천을 받으며 오픈 진영 핵심 모델로 부상",
+      "복합 추론과 에이전트 도구 활용 워크플로우를 위한 오픈소스 가중치 배포"
+    ],
+    "category": "model",
+    "tags": [
+      "Z.ai",
+      "GLM-4.7",
+      "오픈소스 모델",
+      "LLM"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-4.7",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-21-anthropic-claude-in-chrome",
+    "date": "2025-12-21",
+    "publishedAt": "2025-12-21T06:26:14+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude in Chrome 출시 — 브라우저 내 자율 웹 작업 에이전트",
+    "summary": "Anthropic이 Chrome 확장 프로그램을 통해 웹페이지 읽기, 폼 입력, 다단계 브라우저 조작을 수행하는 Claude in Chrome을 공개했습니다.",
+    "highlights": [
+      "사용자가 보고 있는 브라우저 탭과 직접 상호작용하며 반복 웹 업무와 리서치 자동화",
+      "위험 작업 시 사용자 확인을 거치는 권한 제어 모델과 사이드 패널 인터페이스 결합"
+    ],
+    "category": "agent",
+    "tags": [
+      "Claude in Chrome",
+      "Anthropic",
+      "브라우저 에이전트"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Claude 유료 · Chrome 확장",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://claude.com/chrome",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46339777",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-21-open-source-mira",
+    "date": "2025-12-21",
+    "publishedAt": "2025-12-21T05:50:43+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "MIRA — 장기 기억을 지닌 오픈소스 상주형 AI 에이전트",
+    "summary": "단발성 Q&A를 넘어 사용자와의 대화와 이벤트를 기억하며 지속적으로 상태를 유지하는 오픈소스 AI 에이전트 MIRA입니다.",
+    "highlights": [
+      "영속 메모리 계층을 통해 과거 상호작용과 선호도를 장기적으로 축적·참조",
+      "개인 AI 비서 및 자율 백그라운드 에이전트 아키텍처 레퍼런스로 GitHub에 공개"
+    ],
+    "category": "agent",
+    "tags": [
+      "MIRA",
+      "장기 기억",
+      "AI 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/taylorsatula/mira-OSS",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46339537",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-19-qwen-image-layered",
+    "date": "2025-12-19",
+    "publishedAt": "2025-12-19T12:24:26+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen-Image-Layered — 투명도·레이어 분리 이미지 모델",
+    "summary": "단일 래스터 이미지를 생성하는 기존 방식과 달리, 편집 가능한 RGBA 레이어 구조로 이미지를 분해·생성하는 오픈 모델입니다.",
+    "highlights": [
+      "투명 채널과 개별 오브젝트 레이어를 인식해 디자이너가 요소별로 후편집 가능",
+      "논문과 오픈 모델 공개를 통해 실무 그래픽·합성 워크플로우에 맞춘 디퓨전 접근 제시"
+    ],
+    "category": "media",
+    "tags": [
+      "Qwen",
+      "이미지 생성",
+      "레이어 분리",
+      "디퓨전"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "논문 · 오픈 모델 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.15603",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46321972",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-19-open-source-history-llms",
+    "date": "2025-12-19",
+    "publishedAt": "2025-12-19T07:39:47+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "History LLMs — 1913년 이전 사료만 학습한 역사 특화 LLM",
+    "summary": "취리히대 연구진 등이 현대 지식의 사후 편향을 없애기 위해 1913년 이전 등 특정 연도 이전 텍스트만으로 학습한 LLM 프로젝트입니다.",
+    "highlights": [
+      "1913·1929·1933·1939·1946년 등 시점별로 지식을 차단한 4B 파라미터 Ranke-4B 모델군 구축",
+      "인문학·사회과학 연구자가 현대 시각의 오염 없이 당대 언어와 세계관을 실험할 수 있게 공개"
+    ],
+    "category": "model",
+    "tags": [
+      "History LLMs",
+      "Ranke-4B",
+      "오픈소스",
+      "연구"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub · 체크포인트 공개",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/DGoettlich/history-llms",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46319826",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-19-openai-gpt-5-2-codex",
+    "date": "2025-12-19",
+    "publishedAt": "2025-12-19T03:14:48+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.2-Codex 출시 — 에이전트형 코딩·사이버보안 강화",
+    "summary": "GPT-5.2 기반으로 대규모 코드베이스 마이그레이션과 장기 에이전트 코딩, 방어적 사이버보안 역량을 끌어올린 모델입니다.",
+    "highlights": [
+      "향상된 컨텍스트 압축과 최고 난이도용 xhigh 추론 레벨로 긴 호흡의 리팩터링·테스트 자동화 지원",
+      "소프트웨어 엔지니어링뿐 아니라 취약점 분석 등 방어적 보안 연구 워크플로우 정확도 강화"
+    ],
+    "category": "coding",
+    "tags": [
+      "GPT-5.2-Codex",
+      "OpenAI",
+      "Codex",
+      "사이버보안"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "ChatGPT 유료 · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/introducing-gpt-5-2-codex",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46316367",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-19-anthropic-organization-skills",
+    "date": "2025-12-19",
+    "publishedAt": "2025-12-19T02:04:32+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude 조직용 Skills · 파트너 스킬 디렉토리 공개",
+    "summary": "Anthropic이 조직 전체에 커스텀 워크플로우를 배포하는 Organization Skills와 공식 파트너 스킬 디렉토리를 공개했습니다.",
+    "highlights": [
+      "관리자가 팀 단위로 표준화된 Agent Skills를 중앙 관리·공유할 수 있는 거버넌스 기능",
+      "주요 SaaS·개발 도구 파트너들이 제작한 검증된 스킬 패키지를 디렉토리에서 바로 설치"
+    ],
+    "category": "agent",
+    "tags": [
+      "Claude",
+      "Agent Skills",
+      "Anthropic",
+      "엔터프라이즈"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Team · Enterprise",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://claude.com/blog/organization-skills-and-directory",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46315414",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-17-google-gemini-3-flash",
+    "date": "2025-12-17",
+    "publishedAt": "2025-12-17T23:00:00+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Gemini 3 Flash 출시 — 빠른 응답과 가성비의 3세대 경량 모델",
+    "summary": "이전 세대 Pro급 성능을 훨씬 빠른 속도와 저렴한 API 비용으로 제공하는 Gemini 3 Flash가 출시됐습니다.",
+    "highlights": [
+      "실시간 에이전트 루프와 대량 요약·분류 파이프라인에 적합한 저지연·고효율 설계",
+      "Gemini 앱 기본 모델 및 AI Studio·Vertex AI에 동시 적용"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini 3 Flash",
+      "Google",
+      "경량 모델"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "무료 티어 · API",
+    "links": [
+      {
+        "label": "DeepMind Gemini",
+        "url": "https://deepmind.google/models/gemini/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46301851",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-17-openai-gpt-image-1-5",
+    "date": "2025-12-17",
+    "publishedAt": "2025-12-17T03:07:07+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT Image 1.5 출시 — 차세대 이미지 생성",
+    "summary": "OpenAI가 ChatGPT Images 경험과 함께 정밀 편집·텍스트 렌더링·속도를 대폭 개선한 GPT Image 1.5를 공개했습니다.",
+    "highlights": [
+      "기존 이미지의 디테일을 유지한 채 부분 수정과 지시 이행 정확도를 크게 향상",
+      "ChatGPT 내 신규 이미지 스튜디오 및 API 모델로 동시 제공"
+    ],
+    "category": "media",
+    "tags": [
+      "GPT Image 1.5",
+      "OpenAI",
+      "이미지 생성",
+      "ChatGPT"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/new-chatgpt-images-is-here",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46291941",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-13-openai-agent-skills",
+    "date": "2025-12-13",
+    "publishedAt": "2025-12-13T08:30:19+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI, ChatGPT · Codex CLI에 Agent Skills 표준 도입",
+    "summary": "OpenAI가 SKILL.md와 스크립트 폴더로 반복 작업 지침을 패키징하는 Agent Skills를 ChatGPT와 Codex CLI에 적용했습니다.",
+    "highlights": [
+      "Anthropic이 대중화한 파일 기반 Skills 구조를 채택해 문서·스프레드시트·코드 워크플로우 확장",
+      "ChatGPT 코드 인터프리터 환경과 로컬 Codex CLI 모두에서 재사용 가능한 스킬 패키지 실행 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "OpenAI",
+      "Agent Skills",
+      "Codex CLI",
+      "ChatGPT"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · Codex CLI",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://simonwillison.net/2025/Dec/12/openai-skills",
+        "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46250332",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-11-openai-gpt-5-2",
+    "date": "2025-12-11",
+    "publishedAt": "2025-12-11T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.2 출시 — Instant · Thinking · Pro 모드 체계화",
+    "summary": "작업 난이도에 따라 즉시 응답·심층 추론·고성능 프로 모드로 나눠 쓸 수 있게 개편된 GPT-5.2가 공개됐습니다.",
+    "highlights": [
+      "일상 질문용 Instant, 추론용 Thinking, 고난도 작업용 Pro로 응답 스타일 명확화",
+      "전문 문서 작성·스프레드시트·코드 생성의 정확도와 지시 이행률 개선"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-5.2",
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "OpenAI 뉴스",
+        "url": "https://openai.com/news/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46234788",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-11-qwen-qwen3-omni-flash",
+    "date": "2025-12-11",
+    "publishedAt": "2025-12-11T01:13:38+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen3-Omni-Flash 공개 — 차세대 네이티브 멀티모달 모델",
+    "summary": "텍스트·이미지·오디오·비디오를 단일 아키텍처로 통합 이해하고 실시간 음성 응답까지 생성하는 Qwen3-Omni-Flash가 공개됐습니다.",
+    "highlights": [
+      "별도 파이프라인 변환 없이 다양한 모달리티 입력을 네이티브로 처리하는 고속 Flash 모델",
+      "낮은 지연 시간으로 실시간 멀티모달 대화 및 스트리밍 오디오 출력 지원"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen3-Omni",
+      "멀티모달",
+      "Qwen",
+      "실시간 AI"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "API · 웹 체험",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen3-omni-flash-20251201",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46219538",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-10-zai-glm-tts",
+    "date": "2025-12-10",
+    "publishedAt": "2025-12-10T18:59:48+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-TTS 오픈소스 음성 합성 모델 공개",
+    "summary": "Z.ai가 자연스러운 억양과 음색 표현을 지원하는 오픈소스 텍스트 음성 변환 모델 GLM-TTS를 공개했습니다.",
+    "highlights": [
+      "GLM 패밀리의 음성 출력 영역을 담당하는 오픈웨이트 TTS 모델로 Hugging Face 배포",
+      "음성 비서·콘텐츠 더빙 등 자체 음성 생성 파이프라인 구축에 직접 활용 가능"
+    ],
+    "category": "media",
+    "tags": [
+      "Z.ai",
+      "GLM-TTS",
+      "음성 합성",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-TTS",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-10-show-hn-hn-front-page-2035",
+    "date": "2025-12-10",
+    "publishedAt": "2025-12-10T00:00:38+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Show HN: Gemini 3 Pro가 그린 2035년 해커뉴스 프론트 페이지",
+    "summary": "Gemini 3 Pro로 10년 뒤인 2035년 해커뉴스 1면 기사 목록과 테크 업계 풍자를 생성해 웹페이지로 구현한 Show HN 프로젝트입니다.",
+    "highlights": [
+      "미래의 AI·AR·오피스 생태계와 여전한 개발자 논쟁을 유머러스하게 엮은 인터랙티브 패러디 웹앱",
+      "이후 현재 해커뉴스 헤드라인을 직설적으로 비트는 Honest·Savage 에디션으로도 확장"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "Gemini 3 Pro",
+      "웹 실험"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 무료 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46205632",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-09-zai-glm-asr-nano",
+    "date": "2025-12-09",
+    "publishedAt": "2025-12-09T18:07:41+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-ASR-Nano-2512 경량 음성 인식 공개",
+    "summary": "온디바이스와 저지연 환경에 적합한 Z.ai의 초경량 오픈소스 자동 음성 인식(ASR) 모델 GLM-ASR-Nano-2512가 공개됐습니다.",
+    "highlights": [
+      "Nano급 경량 설계로 빠른 음성 텍스트 변환과 낮은 메모리 점유율 지향",
+      "Hugging Face에 오픈소스로 공개되어 로컬 음성 인터페이스 구축에 적합"
+    ],
+    "category": "media",
+    "tags": [
+      "Z.ai",
+      "GLM-ASR",
+      "음성 인식",
+      "경량 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-ASR-Nano-2512",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-08-zai-autoglm-phone-9b",
+    "date": "2025-12-08",
+    "publishedAt": "2025-12-08T17:20:34+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai AutoGLM-Phone-9B 모바일 에이전트 공개",
+    "summary": "스마트폰 화면을 이해하고 터치·앱 조작을 자율 수행하는 9B 규모 오픈소스 모바일 에이전트 모델이 공개됐습니다.",
+    "highlights": [
+      "9B 경량 파라미터로 모바일 GUI 인식과 다단계 앱 조작 워크플로우 지원",
+      "모바일 온디바이스 및 에지 환경 에이전트 연구용 오픈웨이트 모델로 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Z.ai",
+      "AutoGLM",
+      "모바일 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/AutoGLM-Phone-9B",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-07-google-titans-miras-memory",
+    "date": "2025-12-07",
+    "publishedAt": "2025-12-07T21:23:45+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google Titans · MIRAS — AI에 장기 기억을 더하는 신경망 아키텍처",
+    "summary": "Google Research가 추론 시점(Test-time)에 놀라움 지표를 기준으로 장기 기억을 실시간 갱신하는 Titans·MIRAS를 발표했습니다.",
+    "highlights": [
+      "어텐션 기반 단기 기억과 실시간 가중치를 갱신하는 신경망 장기 기억 모듈을 결합한 하이브리드 구조",
+      "트랜스포머의 제곱 연산 병목 없이 200만 토큰 이상 초장문 문맥에서도 높은 검색 정확도 입증"
+    ],
+    "category": "model",
+    "tags": [
+      "Titans",
+      "MIRAS",
+      "Google",
+      "장기 기억"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "연구 논문 · 블로그 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://research.google/blog/titans-miras-helping-ai-have-long-term-memory",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46181231",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-07-zai-glm-4-6v",
+    "date": "2025-12-07",
+    "publishedAt": "2025-12-07T16:20:45+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-4.6V 멀티모달 비전 모델 공개",
+    "summary": "이미지·문서·화면 이해와 시각적 추론을 지원하는 Z.ai의 오픈소스 비전-언어 모델 GLM-4.6V가 공개됐습니다.",
+    "highlights": [
+      "복잡한 시각 정보와 텍스트를 통합 추론하는 GLM 시리즈 오픈웨이트 VLM",
+      "문서 파싱부터 GUI·차트 해석까지 다양한 멀티모달 작업에 활용 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Z.ai",
+      "GLM-4.6V",
+      "비전 모델",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-4.6V",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-07-zai-glm-4-6v-flash",
+    "date": "2025-12-07",
+    "publishedAt": "2025-12-07T15:30:04+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-4.6V-Flash 고속 경량 비전 모델 공개",
+    "summary": "GLM-4.6V의 멀티모달 이해력을 유지하면서 응답 속도와 연산 효율을 높인 경량 버전 GLM-4.6V-Flash가 공개됐습니다.",
+    "highlights": [
+      "실시간 화면 분석이나 대량 이미지 처리에 적합한 고속 추론용 오픈웨이트 VLM",
+      "GLM-4.6V와 동시 공개되어 비용·지연 시간에 따른 유연한 배포 지원"
+    ],
+    "category": "model",
+    "tags": [
+      "Z.ai",
+      "GLM-4.6V-Flash",
+      "비전 모델",
+      "경량 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-4.6V-Flash",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-06-google-gemini-3-pro-vision",
+    "date": "2025-12-06",
+    "publishedAt": "2025-12-06T01:15:10+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Gemini 3 Pro Vision AI 공개 — 문서·공간·화면·영상 이해 통합",
+    "summary": "비정형 문서 파싱부터 3D 공간 추론, UI 화면 해석, 고프레임 영상 분석까지 확장된 Gemini 3 Pro 비전 역량이 공개됐습니다.",
+    "highlights": [
+      "손글씨·수식·다단 표가 섞인 문서를 HTML·LaTeX·Markdown으로 정교하게 구조화",
+      "AI Studio와 Vertex AI를 통해 10 FPS 영상 세밀 분석과 UI 기반 에이전트 구축 지원"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini 3 Pro",
+      "비전 AI",
+      "Google DeepMind",
+      "멀티모달"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "AI Studio · Vertex AI",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.google/technology/developers/gemini-3-pro-vision",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46163308",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-02-deepseek-v3-2",
+    "date": "2025-12-02",
+    "publishedAt": "2025-12-02T00:48:03+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek-V3.2 공개 — 희소 어텐션(DSA) 도입한 차세대 오픈 모델",
+    "summary": "세밀한 희소 어텐션(DSA)으로 장문맥 연산 비용을 크게 줄이고 도구 결합 추론을 강화한 오픈소스 모델 DeepSeek-V3.2가 공개됐습니다.",
+    "highlights": [
+      "경량 인덱서 기반 DeepSeek Sparse Attention(DSA)으로 긴 컨텍스트 처리 효율 대폭 개선",
+      "확장 가능한 강화학습과 도구 활용 추론(Thinking with tools) 파이프라인으로 프론티어급 성능 달성"
+    ],
+    "category": "model",
+    "tags": [
+      "DeepSeek-V3.2",
+      "DeepSeek",
+      "오픈소스 모델",
+      "DSA"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/resolve/main/assets/paper.pdf",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=46108780",
+        "type": "community"
+      }
+    ]
+  }
+]

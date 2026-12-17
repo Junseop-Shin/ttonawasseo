@@ -1,0 +1,87 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ReleaseCard from '../../components/ReleaseCard.astro';
+import {
+  CATEGORIES,
+  SITE,
+  formatShortKoreanDate,
+  groupByDate,
+  loadAllReleases,
+  type CategoryKey,
+} from '../../lib/releases';
+
+export function getStaticPaths() {
+  const all = loadAllReleases();
+  return (Object.keys(CATEGORIES) as CategoryKey[]).map((slug) => ({
+    params: { slug },
+    props: {
+      slug,
+      items: all.filter((r) => r.category === slug),
+    },
+  }));
+}
+
+interface Props {
+  slug: CategoryKey;
+  items: ReturnType<typeof loadAllReleases>;
+}
+
+const { slug, items } = Astro.props;
+const cat = CATEGORIES[slug];
+const grouped = groupByDate(items);
+const canonicalPath = `/category/${slug}/`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${cat.label} AI 신기능 모음 — ${SITE.name}`,
+  description: cat.description,
+  url: `${SITE.url}${canonicalPath}`,
+  inLanguage: 'ko-KR',
+};
+---
+
+<Layout
+  title={`${cat.emoji} ${cat.label} — ${SITE.name}`}
+  description={cat.description}
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+>
+  <nav class="mb-5 text-xs font-medium text-stone-500 dark:text-zinc-400">
+    <a href="/" class="hover:text-orange-600 dark:hover:text-orange-400">← 전체 타임라인으로</a>
+  </nav>
+
+  <header class="mb-8">
+    <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-3xl">
+      {cat.emoji} {cat.label}
+    </h1>
+    <p class="mt-1.5 text-sm text-zinc-600 dark:text-zinc-400">
+      {cat.description} · 총 {items.length}건
+    </p>
+  </header>
+
+  {grouped.length === 0 ? (
+    <div class="rounded-2xl border border-dashed border-stone-300 bg-white/60 py-14 text-center text-sm text-stone-500 dark:border-zinc-700 dark:bg-zinc-900/40 dark:text-zinc-400">
+      아직 등록된 {cat.label} 소식이 없어요.
+    </div>
+  ) : (
+    <div class="space-y-9">
+      {grouped.map((group) => (
+        <section>
+          <div class="mb-3.5 flex items-center gap-2.5">
+            <h2 class="text-sm font-bold text-zinc-800 dark:text-zinc-200">
+              {formatShortKoreanDate(group.date)}
+            </h2>
+            <span class="text-xs text-stone-400 dark:text-zinc-500">{group.items.length}건</span>
+            <div class="h-px flex-1 bg-stone-200/80 dark:bg-zinc-800/80" />
+          </div>
+          <div class="space-y-3.5">
+            {group.items.map((item) => (
+              <ReleaseCard item={item} />
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  )}
+</Layout>

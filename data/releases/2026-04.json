@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "2026-04-29-show-hn-cua",
+    "date": "2026-04-29",
+    "publishedAt": "2026-04-29T01:03:34+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Cua — 커서를 뺏지 않고 macOS 앱을 백그라운드 제어",
+    "summary": "사용자의 마우스 커서나 작업 화면을 방해하지 않고 macOS 앱을 백그라운드에서 자동 제어하는 오픈소스 도구입니다.",
+    "highlights": [
+      "기존 Computer Use 도구의 화면·커서 점유 불편을 없앤 백그라운드 앱 제어 구현",
+      "GitHub에 공개된 오픈소스 macOS 에이전트 자동화 프레임워크"
+    ],
+    "category": "agent",
+    "tags": [
+      "Cua",
+      "macOS",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/trycua/cua",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47936312",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-27-show-hn-dirac",
+    "date": "2026-04-27",
+    "publishedAt": "2026-04-27T21:35:55+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Dirac — TerminalBench 1위를 기록한 오픈소스 에이전트",
+    "summary": "Gemini-3-flash-preview 기반에서 TerminalBench 벤치마크 최상위 점수를 달성한 오픈소스 터미널 에이전트입니다.",
+    "highlights": [
+      "고속 경량 모델과 최적화된 에이전트 루프를 결합해 TerminalBench 상위 성과 달성",
+      "GitHub에 전체 구현 소스를 공개한 오픈소스 프로젝트"
+    ],
+    "category": "agent",
+    "tags": [
+      "Dirac",
+      "TerminalBench",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/dirac-run/dirac",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47920787",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-25-show-hn-wuphf",
+    "date": "2026-04-25",
+    "publishedAt": "2026-04-25T17:53:53+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Wuphf — AI 에이전트가 Git·마크다운으로 유지하는 위키",
+    "summary": "AI 에이전트가 마크다운 문서와 Git 커밋으로 프로젝트 지식을 스스로 정리·유지보수하는 오픈소스 위키입니다.",
+    "highlights": [
+      "LLM이 직접 문서를 갱신·관리하는 위키 워크플로우를 마크다운과 Git으로 구현",
+      "사람과 에이전트가 같은 Git 저장소에서 지식 이력을 투명하게 추적 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Wuphf",
+      "LLM 위키",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/nex-crm/wuphf",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47899844",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-24-show-hn-browser-harness",
+    "date": "2026-04-24",
+    "publishedAt": "2026-04-24T23:31:38+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Browser Harness — LLM이 웹 작업을 자율 완수하는 하네스",
+    "summary": "browser-use 팀이 LLM 에이전트에게 웹 브라우저 제어 자율성을 부여해 복잡한 작업을 완수하도록 만든 도구입니다.",
+    "highlights": [
+      "다단계 웹 브라우저 태스크를 에이전트가 스스로 판단·실행해 끝까지 완주하도록 지원",
+      "GitHub에 공개된 오픈소스 웹 에이전트 실행 하네스"
+    ],
+    "category": "agent",
+    "tags": [
+      "Browser Harness",
+      "browser-use",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/browser-use/browser-harness",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47890841",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-23-openai-gpt-5-5",
+    "date": "2026-04-23",
+    "publishedAt": "2026-04-23T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.5 출시 — 장시간 에이전트 워크플로우 최적화",
+    "summary": "여러 도구를 연속으로 호출하며 장시간 작업하는 에이전트 시나리오에 초점을 맞춰 다듬은 GPT-5.5가 나왔습니다.",
+    "highlights": [
+      "복잡한 멀티스텝 툴 호출과 오류 복구 능력 강화",
+      "에이전트 실행 중 지시 이탈을 줄이고 결과물 일관성을 높임"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-5.5",
+      "OpenAI",
+      "에이전트"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "OpenAI 뉴스",
+        "url": "https://openai.com/news/",
+        "type": "official"
+      },
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/introducing-gpt-5-5",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47879092",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-23-show-hn-agent-vault",
+    "date": "2026-04-23",
+    "publishedAt": "2026-04-23T01:25:28+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Agent Vault — 에이전트용 오픈소스 인증 프록시·보안 금고",
+    "summary": "Infisical이 공개한 AI 에이전트용 크리덴셜 프록시로, 비밀 키를 노출하지 않고 외부 API 인증을 처리합니다.",
+    "highlights": [
+      "에이전트 프롬프트·컨텍스트에서 실제 API 키를 격리해 크리덴셜 유출 차단",
+      "GitHub에 공개된 오픈소스 에이전트 비밀 관리 인프라"
+    ],
+    "category": "security",
+    "tags": [
+      "Agent Vault",
+      "Infisical",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Infisical/agent-vault",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47865822",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-22-qwen-qwen3-6-27b",
+    "date": "2026-04-22",
+    "publishedAt": "2026-04-22T22:19:58+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen3.6-27B 공개 — 27B 밀집 모델로 플래그십급 코딩 성능",
+    "summary": "27B 단일 밀집(Dense) 구조이면서도 훨씬 큰 전작 모델의 코딩 벤치마크를 넘어선 오픈웨이트 모델입니다.",
+    "highlights": [
+      "262K 롱컨텍스트와 에이전트 툴 유즈를 기본 지원해 로컬·서드파티 코딩 CLI에 적합",
+      "소형·중형 GPU 환경에서도 플래그십 수준의 코드 생성과 디버깅 품질 구현"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen3.6-27B",
+      "Qwen",
+      "오픈소스 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈웨이트 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen3.6-27b",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47863217",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-22-google-eighth-generation-tpu",
+    "date": "2026-04-22",
+    "publishedAt": "2026-04-22T21:15:29+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google 8세대 TPU 공개 — 에이전트 시대 전용 AI 칩 2종",
+    "summary": "Google Cloud가 AI 에이전트 시대의 대규모 추론·학습 워크로드를 겨냥한 8세대 TPU 칩 2종을 발표했습니다.",
+    "highlights": [
+      "에이전트형 장기 추론과 차세대 모델 연산 수요에 맞춘 신규 듀얼 TPU 라인업 공개",
+      "Google Cloud 인프라 전반의 AI 연산 처리 기반 확장"
+    ],
+    "category": "tool",
+    "tags": [
+      "Google Cloud",
+      "TPU",
+      "AI 칩"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Google Cloud 인프라",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47862497",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-22-deepseek-v4-pro-and-flash",
+    "date": "2026-04-22",
+    "publishedAt": "2026-04-22T18:00:00+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek-V4 Pro · V4 Flash 오픈소스 동시 공개",
+    "summary": "오픈소스 진영의 대표 주자 DeepSeek가 4세대 플래그십(Pro)과 고속 경량 모델(Flash)을 한꺼번에 풀어놨습니다.",
+    "highlights": [
+      "고난도 추론·코딩용 DeepSeek-V4-Pro와 실서비스 가성비용 DeepSeek-V4-Flash 투트랙 구성",
+      "베이스 모델과 인스트럭트 모델 모두 Hugging Face에 오픈웨이트 공개"
+    ],
+    "category": "model",
+    "tags": [
+      "DeepSeek-V4",
+      "오픈소스 모델",
+      "DeepSeek"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "DeepSeek-V4-Pro",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+        "type": "github"
+      },
+      {
+        "label": "DeepSeek-V4-Flash",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
+        "type": "github"
+      },
+      {
+        "label": "API 공지",
+        "url": "https://api-docs.deepseek.com/news/news260424",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47884971",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-22-openai-chatgpt-images-2-0",
+    "date": "2026-04-22",
+    "publishedAt": "2026-04-22T03:50:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "ChatGPT Images 2.0 출시 — 시각적 추론·다국어 텍스트 강화",
+    "summary": "gpt-image-2 엔진 기반으로 이미지 생성 전 구도와 제약을 검증하는 사고 모드를 탑재해 공개됐습니다.",
+    "highlights": [
+      "한국어 포함 다국어 텍스트 렌더링 선명도와 최대 2K 해상도·멀티 이미지 일관성 대폭 개선",
+      "Instant·Thinking 모드 및 실시간 웹 검색 연동을 지원하며 API(gpt-image-2) 동시 출시"
+    ],
+    "category": "media",
+    "tags": [
+      "ChatGPT Images 2.0",
+      "gpt-image-2",
+      "OpenAI"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/introducing-chatgpt-images-2-0",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47852835",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-21-show-hn-gomodel",
+    "date": "2026-04-21",
+    "publishedAt": "2026-04-21T23:11:53+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "GoModel — Go 언어로 구현한 오픈소스 AI 모델 게이트웨이",
+    "summary": "여러 LLM 프로바이더 호출을 단일 인터페이스로 통합·중계하는 Go 기반 오픈소스 AI 게이트웨이입니다.",
+    "highlights": [
+      "Go 언어의 경량성과 높은 동시성 처리로 다양한 AI 모델 엔드포인트 라우팅",
+      "GitHub에 공개돼 자체 인프라에 손쉽게 호스팅 가능한 오픈소스 프로젝트"
+    ],
+    "category": "tool",
+    "tags": [
+      "GoModel",
+      "AI 게이트웨이",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ENTERPILOT/GOModel",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47849097",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-20-qwen-qwen3-6-max-preview",
+    "date": "2026-04-20",
+    "publishedAt": "2026-04-20T23:05:34+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen3.6-Max-Preview 공개 — 차세대 플래그십 프리뷰",
+    "summary": "고난도 추론과 심층 코딩, 262K 롱컨텍스트 툴 호출 역량을 끌어올린 Qwen 최상위 모델 프리뷰입니다.",
+    "highlights": [
+      "초대형 MoE 아키텍처 기반으로 복잡한 소프트웨어 엔지니어링과 에이전트 작업 정확도 향상",
+      "Alibaba Cloud Model Studio API 등을 통해 프리뷰 형태로 우선 제공"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen3.6-Max-Preview",
+      "Qwen",
+      "플래그십"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Alibaba Cloud API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen3.6-max-preview",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47834565",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-18-anthropic-claude-design",
+    "date": "2026-04-18",
+    "publishedAt": "2026-04-18T00:04:09+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Design 출시 — 대화로 만드는 프로토타입·디자인 시스템",
+    "summary": "Anthropic Labs가 프롬프트와 코드베이스를 바탕으로 인터랙티브 UI와 슬라이드를 생성하는 도구를 공개했습니다.",
+    "highlights": [
+      "Claude Opus 4.7 기반으로 기존 저장소의 색상·타이포그래피를 읽어 자동 디자인 시스템 구축",
+      "웹 프로토타입·와이어프레임·피치덱 제작 후 Claude Code로 곧바로 구현 핸드오프 지원"
+    ],
+    "category": "design",
+    "tags": [
+      "Claude Design",
+      "Anthropic",
+      "UI 프로토타이핑"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · Team · Enterprise",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47806725",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-17-openai-codex-for-almost-everything",
+    "date": "2026-04-17",
+    "publishedAt": "2026-04-17T02:12:19+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI 'Codex for almost everything' — 범용 에이전트 워크스테이션",
+    "summary": "코드를 넘어 macOS 앱 제어, 인앱 브라우저, 90+ 플러그인을 통합한 Codex 대규모 업데이트가 나왔습니다.",
+    "highlights": [
+      "macOS 데스크톱 앱 직접 조작(Computer Use)과 내장 이미지 생성·웹 브라우저 테스트 지원",
+      "Jira·GitLab·DB 등 90여 개 도구 연동과 프로젝트 선호도를 기억하는 장기 메모리 탑재"
+    ],
+    "category": "agent",
+    "tags": [
+      "Codex",
+      "OpenAI",
+      "Computer Use"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Codex 앱 · ChatGPT 연동",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/codex-for-almost-everything",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47796469",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-16-anthropic-claude-opus-4-7",
+    "date": "2026-04-16",
+    "publishedAt": "2026-04-16T23:23:50+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Opus 4.7 정식 출시 — xhigh 추론·3배 고해상도 비전",
+    "summary": "장기 실행 코딩 에이전트 성능과 고해상도 시각 인식을 대폭 끌어올린 Anthropic의 차세대 플래그십 모델입니다.",
+    "highlights": [
+      "high와 max 사이에 'xhigh' 추론 강도 단계를 신설해 고난도 엔지니어링 작업 정밀도 제어",
+      "이미지 입력 해상도를 3배 높여 UI 스크린샷·도표 판독 및 Computer Use 성능 크게 강화"
+    ],
+    "category": "model",
+    "tags": [
+      "Claude Opus 4.7",
+      "Anthropic",
+      "에이전트"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · API ($5 / $25 per 1M)",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.anthropic.com/news/claude-opus-4-7",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47793411",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-16-qwen-qwen3-6-35b-a3b",
+    "date": "2026-04-16",
+    "publishedAt": "2026-04-16T22:36:27+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen3.6-35B-A3B 공개 — 3B 활성 멀티모달 코딩 MoE",
+    "summary": "총 35B 중 3B 파라미터만 활성화해 빠른 속도로 에이전트 코딩과 이미지·영상 이해를 수행하는 Apache 2.0 모델입니다.",
+    "highlights": [
+      "텍스트·이미지·비디오 멀티모달 입력과 262K 롱컨텍스트를 가벼운 활성 파라미터로 처리",
+      "Apache 2.0 라이선스로 완전 공개돼 상업적 자체 호스팅과 코딩 에이전트 백엔드로 활용 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen3.6-35B-A3B",
+      "Qwen",
+      "오픈소스 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Apache 2.0 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen3.6-35b-a3b",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47792764",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-16-show-hn-libretto",
+    "date": "2026-04-16",
+    "publishedAt": "2026-04-16T00:57:54+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Libretto — 결정론적 재현성을 높인 AI 브라우저 자동화",
+    "summary": "실행마다 흔들리기 쉬운 LLM 기반 브라우저 자동화를 일관되고 예측 가능하게 만들어 주는 오픈소스 도구입니다.",
+    "highlights": [
+      "AI 웹 에이전트의 비결정론적 동작을 안정적이고 재현 가능한 자동화 흐름으로 제어",
+      "GitHub에 공개된 오픈소스 브라우저 자동화 프로젝트"
+    ],
+    "category": "agent",
+    "tags": [
+      "Libretto",
+      "브라우저 자동화",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/saffron-health/libretto",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47780971",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-15-anthropic-claude-code-routines",
+    "date": "2026-04-15",
+    "publishedAt": "2026-04-15T01:54:33+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Code Routines 출시 — 클라우드 예약·이벤트 자동 실행",
+    "summary": "로컬 PC가 꺼져 있어도 Anthropic 클라우드에서 정해진 스케줄이나 GitHub·API 이벤트에 맞춰 코딩을 실행합니다.",
+    "highlights": [
+      "크론 스케줄, HTTP API 엔드포인트, GitHub PR/릴리스 이벤트 등 3가지 무인 트리거 지원",
+      "실행마다 독립된 클라우드 세션이 기록돼 웹 UI에서 결과를 확인하고 후속 작업 연계 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "Routines",
+      "자동화"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Claude Code 리서치 프리뷰",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://code.claude.com/docs/en/routines",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47768133",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-14-kimi-k2-6",
+    "date": "2026-04-14",
+    "publishedAt": "2026-04-14T18:00:00+09:00",
+    "vendor": "Kimi",
+    "vendorSlug": "kimi",
+    "title": "Kimi-K2.6 오픈소스 공개",
+    "summary": "Moonshot AI가 추론 안정성과 코딩·에이전트 도구 활용을 한층 다듬은 Kimi-K2.6 가중치를 공개했습니다.",
+    "highlights": [
+      "K2.5 대비 장문 이해와 코드 생성 품질을 전반적으로 끌어올린 마이너 업그레이드",
+      "Hugging Face에서 오픈웨이트 다운로드 및 자체 배포 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Kimi-K2.6",
+      "Moonshot AI",
+      "오픈소스 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K2.6",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-14-show-hn-codeburn",
+    "date": "2026-04-14",
+    "publishedAt": "2026-04-14T07:57:05+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "CodeBurn — 작업 유형별 Claude Code 토큰 사용량 분석기",
+    "summary": "Claude Code 실행 중 어떤 작업에 토큰이 얼마나 소비됐는지 항목별로 분석해 주는 오픈소스 도구입니다.",
+    "highlights": [
+      "세션 내 작업 단위별로 토큰 사용 내역을 분해해 비용 병목 파악 지원",
+      "GitHub에 공개된 Claude Code 비용·효율 분석 유틸리티"
+    ],
+    "category": "coding",
+    "tags": [
+      "CodeBurn",
+      "Claude Code",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AgentSeal/codeburn",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47759035",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-09-show-hn-css-studio",
+    "date": "2026-04-09",
+    "publishedAt": "2026-04-09T20:23:31+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "CSS Studio — 손으로 디자인하고 에이전트가 코드로 구현",
+    "summary": "디자이너가 직접 UI 스타일을 조정하면 AI 에이전트가 실제 CSS와 코드로 구현해 주는 하이브리드 디자인 도구입니다.",
+    "highlights": [
+      "직관적인 수동 시각 편집과 AI 에이전트 코드 생성을 하나의 워크플로우로 통합",
+      "프롬프트만으로는 까다로운 세밀한 스타일링을 손으로 다듬어 코드에 반영"
+    ],
+    "category": "design",
+    "tags": [
+      "CSS Studio",
+      "AI 디자인",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "웹 기반 디자인 도구",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://cssstudio.ai/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47702196",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-08-meta-muse-spark",
+    "date": "2026-04-08",
+    "publishedAt": "2026-04-08T12:00:00+09:00",
+    "vendor": "Meta",
+    "vendorSlug": "meta",
+    "title": "Meta Muse Spark 출시 — 실전 에이전트 작업용 파운데이션 모델",
+    "summary": "Meta가 실제 환경의 복합 에이전트 작업을 수행하도록 구축해 Meta Muse를 구동하는 파운데이션 모델을 공개했습니다.",
+    "highlights": [
+      "현실의 다단계 에이전트 워크플로우 실행에 초점을 맞춘 Meta의 신규 파운데이션 모델",
+      "Meta Muse 제품군을 뒷받침하는 핵심 엔진으로 공식 공개"
+    ],
+    "category": "model",
+    "tags": [
+      "Muse Spark",
+      "Meta",
+      "에이전트"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Meta Muse · 공식 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://ai.meta.com",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-08-anthropic-claude-mythos-preview",
+    "date": "2026-04-08",
+    "publishedAt": "2026-04-08T03:18:36+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Mythos Preview 시스템 카드 공개 — 초고도 보안 역량 모델",
+    "summary": "주요 OS와 브라우저의 제로데이 취약점을 자율 발굴하는 수준에 도달해 제한 배포를 결정한 차세대 모델 프리뷰입니다.",
+    "highlights": [
+      "자율 취약점 탐색 및 다단계 익스플로잇 구성 능력으로 일반 공개 대신 방어 목적 한정 제공",
+      "Project Glasswing 참여 핵심 인프라·보안 파트너에게만 통제된 검증 경로로 접근 허용"
+    ],
+    "category": "model",
+    "tags": [
+      "Claude Mythos",
+      "Anthropic",
+      "시스템 카드"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "비공개 프리뷰 (파트너 한정)",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www-cdn.anthropic.com/53566bf5440a10affd749724787c8913a2ae0841.pdf",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47679258",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-08-anthropic-project-glasswing",
+    "date": "2026-04-08",
+    "publishedAt": "2026-04-08T03:09:34+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Anthropic Project Glasswing 출범 — AI 방어 보안 연합",
+    "summary": "AWS·Google·Microsoft·Apple·Linux 재단 등과 손잡고 Claude Mythos Preview로 핵심 소프트웨어 취약점을 선제 방어합니다.",
+    "highlights": [
+      "주요 클라우드·보안 기업과 오픈소스 관리자에게 1억 달러 규모 API 크레딧 및 400만 달러 기부 지원",
+      "OS·브라우저·핵심 인프라 코드베이스의 고위험 제로데이 버그를 사전에 탐지·패치하는 방어 연합"
+    ],
+    "category": "security",
+    "tags": [
+      "Project Glasswing",
+      "Anthropic",
+      "AI 보안"
+    ],
+    "importance": "major",
+    "pricing": "free",
+    "pricingNote": "보안 파트너·오픈소스 크레딧 지원",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.anthropic.com/glasswing",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47679121",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-06-show-hn-guppylm",
+    "date": "2026-04-06",
+    "publishedAt": "2026-04-06T09:20:12+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "GuppyLM — 9M 파라미터로 바닥부터 구현한 교육용 초소형 LLM",
+    "summary": "작은 물고기 페르소나에 집중해 무료 Colab T4에서 5분 만에 학습할 수 있는 투명한 교육용 트랜스포머 모델입니다.",
+    "highlights": [
+      "8.7M~9M 규모 바닐라 트랜스포머 구조와 6만 건 합성 대화 데이터셋을 오픈소스로 전면 공개",
+      "WebAssembly·ONNX(약 10MB) 버전으로 브라우저에서 서버 없이 직접 채팅 데모 실행 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "GuppyLM",
+      "Show HN",
+      "초소형 LLM"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스 · 브라우저 데모",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/arman-bd/guppylm",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47655408",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-06-show-hn-gemma-gem",
+    "date": "2026-04-06",
+    "publishedAt": "2026-04-06T09:14:37+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Gemma Gem — API 키·클라우드 없이 브라우저에 내장한 AI",
+    "summary": "외부 서버나 API 키 없이 웹 브라우저 내부에 Gemma 모델을 직접 탑재해 구동하는 오픈소스 프로젝트입니다.",
+    "highlights": [
+      "클라우드 통신 없이 브라우저 내에서 추론을 완결하는 프라이버시 친화 설계",
+      "GitHub에 공개된 무료 오픈소스 온디바이스 AI 도구"
+    ],
+    "category": "tool",
+    "tags": [
+      "Gemma Gem",
+      "로컬 AI",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/kessler/gemma-gem",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47655367",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-06-show-hn-parlor",
+    "date": "2026-04-06",
+    "publishedAt": "2026-04-06T02:53:19+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Parlor — M3 Pro 맥북에서 돌리는 실시간 멀티모달 음성 AI",
+    "summary": "Gemma E2B 모델을 이용해 로컬 Mac에서 오디오·비디오를 입력받고 실시간 음성으로 응답하는 오픈소스 앱입니다.",
+    "highlights": [
+      "오디오·영상 입력을 동시에 받아 음성으로 즉각 답하는 로컬 멀티모달 파이프라인",
+      "외부 API 없이 M3 Pro 등 Apple Silicon 기기에서 구동 가능"
+    ],
+    "category": "media",
+    "tags": [
+      "Parlor",
+      "Gemma",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fikrikarim/parlor",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47652007",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-03-z-ai-glm-5-1",
+    "date": "2026-04-03",
+    "publishedAt": "2026-04-03T18:28:47+09:00",
+    "vendor": "Z.ai",
+    "vendorSlug": "z-ai",
+    "title": "Z.ai GLM-5.1 오픈소스 모델 공개",
+    "summary": "Z.ai가 GLM-5 계열의 성능을 한층 개선한 후속 오픈웨이트 모델 GLM-5.1을 Hugging Face에 공개했습니다.",
+    "highlights": [
+      "Hugging Face를 통해 GLM-5.1 가중치를 오픈소스로 배포",
+      "공개 직후 1,800건 이상의 좋아요를 기록하며 커뮤니티에서 높은 주목 확보"
+    ],
+    "category": "model",
+    "tags": [
+      "GLM-5.1",
+      "Z.ai",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 오픈웨이트",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/zai-org/GLM-5.1",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-03-show-hn-apfel",
+    "date": "2026-04-03",
+    "publishedAt": "2026-04-03T18:15:34+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Apfel — Mac 내장 Apple Intelligence를 쓰는 무료 CLI·로컬 API",
+    "summary": "별도 모델 다운로드 없이 macOS에 기본 탑재된 Apple Foundation Models를 터미널과 OpenAI 호환 API로 연결합니다.",
+    "highlights": [
+      "Homebrew 설치만으로 대화형 REPL·파이프 출력·로컬 OpenAI 호환 엔드포인트를 즉시 실행",
+      "100% 온디바이스 처리로 API 키나 클라우드 전송 없이 무료·프라이버시 보장 추론 지원"
+    ],
+    "category": "tool",
+    "tags": [
+      "Apfel",
+      "Apple Intelligence",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · 오픈소스 (Apple Silicon)",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://apfel.franzai.com/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47624645",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-02-amd-lemonade",
+    "date": "2026-04-02",
+    "publishedAt": "2026-04-02T20:04:51+09:00",
+    "vendor": "AMD",
+    "vendorSlug": "amd",
+    "title": "AMD Lemonade — GPU·NPU 통합 활용 오픈소스 로컬 LLM 서버",
+    "summary": "AMD가 GPU와 NPU 가속기를 함께 활용해 로컬에서 빠르게 언어 모델을 서빙하는 오픈소스 서버를 공개했습니다.",
+    "highlights": [
+      "GPU뿐 아니라 NPU까지 추론에 동원해 로컬 PC 환경의 AI 응답 효율 제고",
+      "오픈소스로 공개돼 로컬 LLM 개발·배포 스택에 손쉽게 통합 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "Lemonade",
+      "AMD",
+      "로컬 LLM"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 · 오픈소스 서버",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://lemonade-server.ai/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47612724",
+        "type": "community"
+      }
+    ]
+  }
+]

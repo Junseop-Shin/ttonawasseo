@@ -1,0 +1,91 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TimelineFeed from '../../components/TimelineFeed.astro';
+import {
+  CATEGORIES,
+  PAGE_SIZE,
+  SITE,
+  getDateCounts,
+  getKstToday,
+  getMonthList,
+  getVendorList,
+  groupByDate,
+  loadAllReleases,
+  type CategoryKey,
+} from '../../lib/releases';
+
+export function getStaticPaths() {
+  const releases = loadAllReleases();
+  const totalPages = Math.max(1, Math.ceil(releases.length / PAGE_SIZE));
+  if (totalPages <= 1) return [];
+
+  const paths = [];
+  for (let p = 2; p <= totalPages; p += 1) {
+    const start = (p - 1) * PAGE_SIZE;
+    paths.push({
+      params: { page: String(p) },
+      props: {
+        currentPage: p,
+        totalPages,
+        pageItems: releases.slice(start, start + PAGE_SIZE),
+        allReleases: releases,
+      },
+    });
+  }
+  return paths;
+}
+
+interface Props {
+  currentPage: number;
+  totalPages: number;
+  pageItems: ReturnType<typeof loadAllReleases>;
+  allReleases: ReturnType<typeof loadAllReleases>;
+}
+
+const { currentPage, totalPages, pageItems, allReleases } = Astro.props;
+const dateCounts = getDateCounts(allReleases);
+const availableDates = Object.keys(dateCounts).sort((a, b) => b.localeCompare(a));
+const months = getMonthList(allReleases);
+const groupedPageItems = groupByDate(pageItems);
+const vendors = getVendorList(allReleases);
+
+const today = getKstToday();
+const yesterday = new Date(Date.now() + 9 * 3600 * 1000 - 86400 * 1000).toISOString().slice(0, 10);
+const sevenDaysAgo = new Date(Date.now() + 9 * 3600 * 1000 - 7 * 86400 * 1000)
+  .toISOString()
+  .slice(0, 10);
+
+const todayCount = allReleases.filter((r) => r.date === today).length;
+const weekCount = allReleases.filter((r) => r.date >= sevenDaysAgo).length;
+
+const categoryCounts = Object.fromEntries(
+  (Object.keys(CATEGORIES) as CategoryKey[]).map((key) => [
+    key,
+    allReleases.filter((r) => r.category === key).length,
+  ])
+) as Record<CategoryKey, number>;
+---
+
+<Layout
+  title={`${currentPage}페이지 — ${SITE.name}`}
+  canonicalPath={`/page/${currentPage}/`}
+  todayCount={todayCount}
+  weekCount={weekCount}
+>
+  <TimelineFeed
+    initialMode="all"
+    initialDate={pageItems[0]?.date || today}
+    initialItems={pageItems}
+    groupedInitialItems={groupedPageItems}
+    dateCounts={dateCounts}
+    availableDates={availableDates}
+    months={months}
+    currentPage={currentPage}
+    totalPages={totalPages}
+    totalCount={allReleases.length}
+    categoryCounts={categoryCounts}
+    vendors={vendors}
+    today={today}
+    yesterday={yesterday}
+  />
+</Layout>

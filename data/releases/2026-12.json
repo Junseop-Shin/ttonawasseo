@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "2026-12-17-gh-trending-hindsight-agent-memory",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T21:00:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +7,890★] Hindsight — 스스로 학습하는 에이전트 메모리",
+    "summary": "이번 주 GitHub에서 가장 가파르게 뜬 오픈소스 프로젝트로, AI 에이전트가 과거 작업 경험을 장기 기억으로 쌓고 학습하게 해줍니다.",
+    "highlights": [
+      "세션이 끝나면 잊어버리는 기존 에이전트의 한계를 해결하는 학습형 메모리 레이어",
+      "일주일 만에 스타 7,890개 이상을 기록하며 에이전트 개발자들 사이에서 급부상"
+    ],
+    "category": "agent",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "에이전트 메모리",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hindsightai/hindsight",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-gh-trending-context-mode",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T20:30:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +6,499★] context-mode — 코딩 에이전트 컨텍스트 절약 플러그인",
+    "summary": "터미널·툴 실행 시 쏟아지는 긴 출력이 코딩 에이전트의 컨텍스트 윈도우를 잡아먹지 않게 샌드박스에서 걸러주는 무료 로컬 플러그인입니다.",
+    "highlights": [
+      "테스트 로그·빌드 출력으로 컨텍스트가 순식간에 차는 문제를 로컬 샌드박스에서 차단",
+      "토큰 비용 절감과 긴 세션 성능 유지에 직결돼 주간 6,400+ 스타를 기록"
+    ],
+    "category": "coding",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "스킬·플러그인",
+      "컨텍스트 최적화"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "무료 로컬 플러그인",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mksglu/context-mode",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-gh-trending-magnitude-inference",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T20:00:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +6,972★] Magnitude — GPU·RAM·SSD 분산 로컬 추론 엔진",
+    "summary": "VRAM이 부족한 PC에서도 초대형 오픈소스 모델을 GPU, 시스템 RAM, SSD에 나눠 올려 돌릴 수 있게 해주는 오픈소스 추론 엔진입니다.",
+    "highlights": [
+      "단일 GPU 메모리 한계를 넘어 대형 오픈웨이트 모델을 로컬 장비에서 실행 가능",
+      "주간 약 7,000개 스타를 기록하며 로컬 LLM 커뮤니티에서 큰 화제"
+    ],
+    "category": "tool",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "로컬 LLM",
+      "추론 엔진"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-gh-trending-openai-plugins",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T19:30:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "[주간 트렌딩] openai/plugins — OpenAI 공식 에이전트 플러그인·스킬 저장소",
+    "summary": "OpenAI가 공식으로 공개한 플러그인·스킬 레포지토리가 주간 트렌딩에 올라오며 Codex·에이전트 확장 생태계가 빠르게 커지고 있습니다.",
+    "highlights": [
+      "OpenAI 에이전트·Codex 워크플로우에서 재사용할 수 있는 공식 플러그인 모음",
+      "함께 트렌딩 중인 `NousResearch/hermes-agent`(+4,237★) 등 자율 에이전트·스킬 레포들도 동반 급상승"
+    ],
+    "category": "agent",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "OpenAI",
+      "스킬·플러그인"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 공개",
+    "links": [
+      {
+        "label": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "type": "github"
+      },
+      {
+        "label": "hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-show-hn-wisdomtable",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T08:02:25+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "WisdomTable — 80세 개발자가 AI로 만든 지혜·대화 놀이터",
+    "summary": "80세 개발자가 AI 도구를 활용해 직접 구축하고 공개한 인터랙티브 철학·지혜 대화 웹 앱으로 HN 커뮤니티에서 큰 화제를 모았습니다.",
+    "highlights": [
+      "다양한 주제를 두고 AI와 사유·대화를 나눌 수 있는 웹 기반 플레이그라운드",
+      "AI 빌더 도구를 활용한 고령 개발자의 실제 제작 사례로 375+ HN 추천 기록"
+    ],
+    "category": "tool",
+    "tags": [
+      "WisdomTable",
+      "AI 웹앱",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 웹 앱",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://wisdomtable.ai/",
+        "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50927560",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-google-deepmind-gemini-live-duplex-1",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T05:03:38+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Gemini Live 1 · Gemini Live Duplex 1 공개",
+    "summary": "사람처럼 말을 주고받으면서 중간에 끼어들거나 실시간 영상까지 함께 보며 대화하는 풀듀플렉스(양방향) 실시간 모델입니다.",
+    "highlights": [
+      "실시간 양방향(Full-Duplex) 음성·비디오 대화에 특화된 Gemini Live Duplex 1 출시",
+      "지연 시간을 줄이고 자연스러운 억양·타이밍으로 끊김 없는 대화 경험 강화"
+    ],
+    "category": "media",
+    "tags": [
+      "Gemini Live",
+      "음성 AI",
+      "멀티모달",
+      "Google DeepMind"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Gemini 플랫폼·API 순차 적용",
+    "links": [
+      {
+        "label": "DeepMind 블로그",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-anthropic-claude-code-v2-1-349",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T03:15:07+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Code v2.1.349 — MCP 이벤트 구독 & 내장 API 문서 플러그인",
+    "summary": "MCP 서버 이벤트를 실시간 구독하는 베타 기능과 개발 중 Claude API 문서를 바로 찾아주는 기본 플러그인이 들어왔습니다.",
+    "highlights": [
+      "MCP 서버 이벤트 구독(opt-in 베타) 및 툴 호출 중 인증 필요 시 즉시 로그인 프롬프트 표시",
+      "터미널에서 코딩하며 Claude API 문서를 바로 검색하는 'Claude Platform' 내장 플러그인 추가",
+      "웹 검색·요약 전용 모델을 따로 지정할 수 있는 `CLAUDE_CODE_WEB_SEARCH_MODEL` 환경변수 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "MCP",
+      "플러그인",
+      "Anthropic"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · Ultra",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-google-gemini-titanium",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T01:00:00+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google, 사이버 보안 특화 모델 'Gemini Titanium' 공개",
+    "summary": "보안 취약점 탐지부터 패치 작성, 모의 해킹(레드티밍)까지 사이버 방어에 특화해 설계한 Google의 프론티어 보안 모델입니다.",
+    "highlights": [
+      "소프트웨어 취약점 자동 발견 및 패치 생성에 특화된 최신 보안 추론 성능",
+      "기업·기관 보안팀의 방어 및 레드티밍 워크플로우 자동화를 목표로 설계"
+    ],
+    "category": "security",
+    "tags": [
+      "Gemini Titanium",
+      "사이버 보안",
+      "레드티밍",
+      "Google"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "보안 파트너·엔터프라이즈 중심",
+    "links": [
+      {
+        "label": "Google 공식 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-gh-trending-decepticon-redteam",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T22:30:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +7,756★] Decepticon — 레드팀 자율 모의해킹 에이전트",
+    "summary": "보안 점검·레드팀 테스트를 자율적으로 수행하는 오픈소스 AI 에이전트가 이번 주 GitHub 트렌딩 최상위권에 올랐습니다.",
+    "highlights": [
+      "취약점 탐색과 침투 테스트 시나리오를 자율 에이전트 워크플로우로 자동화",
+      "일주일 만에 7,700+ 스타를 모으며 AI 보안 에이전트 관심 급증"
+    ],
+    "category": "security",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "보안 에이전트",
+      "레드팀",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-gh-trending-ponytail-lazy-senior",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T22:00:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +7,014★] Ponytail — 과잉 설계 막아주는 코딩 에이전트 스킬",
+    "summary": "AI 코딩 에이전트가 불필요한 추상화와 과한 코드를 짜지 않고 시니어 개발자처럼 최소한으로 깔끔하게 짜게 유도하는 스킬·룰 프로젝트입니다.",
+    "highlights": [
+      "\"가장 좋은 코드는 안 쓴 코드\" 철학으로 에이전트의 오버엔지니어링 방지",
+      "주간 7,000+ 스타를 기록하며 Claude Code·Codex 사용자들 사이에서 빠르게 확산"
+    ],
+    "category": "coding",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "스킬·룰",
+      "코딩 에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-gh-trending-langbot-chat-agents",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T21:30:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +5,035★] LangBot — 메신저 안에서 일하는 AI 에이전트 플랫폼",
+    "summary": "채팅방에서 워크플로우·지식베이스·플러그인을 연결해 바로 일하는 오픈소스 에이전트 봇 프레임워크입니다.",
+    "highlights": [
+      "다양한 메신저 채널과 LLM·MCP·플러그인을 손쉽게 연결해 운영 가능",
+      "주간 5,000+ 스타를 기록하며 챗봇형 자동화 플랫폼으로 급부상"
+    ],
+    "category": "agent",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "에이전트 봇",
+      "워크플로우"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/langbot-app/LangBot",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-orca-v1-4-312",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T21:00:00+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.312 — 멀티 윈도우 · 플러그인 마켓플레이스 · Activity Center",
+    "summary": "멀티 에이전트 ADE인 Orca가 최근 3연속 업데이트(v1.4.310~312)로 멀티 윈도우, 플러그인 마켓, 채팅 내 `/usage` 확인, Antigravity 로그인 지원을 연달아 추가했습니다.",
+    "highlights": [
+      "App Rail · Activity Center · 크로스 머신 폴더 관리와 플러그인 마켓플레이스 추가(v1.4.312)",
+      "탭·워크스페이스를 별도 창으로 떼어내는 멀티 윈도우와 Codex 계정 자동 전환 지원(v1.4.310~311)",
+      "Antigravity 신규 로그인 및 텔레그램 커넥터 연동 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "ADE",
+      "멀티 에이전트",
+      "플러그인"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스 · BYOS",
+    "links": [
+      {
+        "label": "v1.4.312",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.312",
+        "type": "github"
+      },
+      {
+        "label": "v1.4.311",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.311",
+        "type": "github"
+      },
+      {
+        "label": "v1.4.310",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.310",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-google-gemini-decision-2",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T07:07:20+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google, 의사결정 특화 모델 'Gemini Decision 2' 공개",
+    "summary": "에이전트와 자동화 시스템의 고속 판단·라우팅·분류 정확도를 한층 끌어올린 차세대 Gemini Decision 2 모델이 발표됐습니다.",
+    "highlights": [
+      "복잡한 분기 판단과 툴 선택 워크플로우에 최적화된 Decision 2세대 업그레이드",
+      "HN 610+ 추천을 받으며 프로덕션 에이전트 라우팅 모델로 주목"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini Decision 2",
+      "Google DeepMind",
+      "의사결정 모델"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Gemini API",
+    "links": [
+      {
+        "label": "Google 공식 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50911482",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-comma-openpilot-1-0",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T04:14:36+09:00",
+    "vendor": "comma.ai",
+    "vendorSlug": "comma-ai",
+    "title": "comma.ai openpilot 1.0 정식 출시 — 엔드투엔드 자율주행",
+    "summary": "오랜 베타를 마치고 조향·가속·감속을 단일 엔드투엔드 주행 모델로 통합한 오픈소스 주행 보조 소프트웨어 1.0이 나왔습니다.",
+    "highlights": [
+      "Springbok·Scarab 등 엔드투엔드 신경망 기반 통합 주행 제어와 기본 오토스피드 탑재",
+      "오픈소스 기반 운전자 보조 시스템(ADAS)의 첫 정식 1.0 메이저 릴리즈"
+    ],
+    "category": "tool",
+    "tags": [
+      "openpilot",
+      "comma.ai",
+      "자율주행",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.comma.ai/openpilot1.0",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50909348",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-gh-trending-worldmonitor-mcp",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T21:00:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +3,507★] WorldMonitor — 실시간 글로벌 인텔리전스 대시보드 & MCP",
+    "summary": "전 세계 지정학·경제·뉴스 데이터를 실시간 대시보드와 REST API, MCP 서버로 한 번에 제공하는 오픈소스 프로젝트입니다.",
+    "highlights": [
+      "AI 에이전트가 MCP 서버로 실시간 글로벌 이슈 데이터를 바로 조회해 분석 가능",
+      "주간 3,500+ 스타를 모으며 실전 MCP 활용 사례로 주목"
+    ],
+    "category": "tool",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "MCP",
+      "대시보드",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/koala73/worldmonitor",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-gh-trending-skills-collections",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T20:00:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩] AI Skills 모음집 러시 — claude-code-best-practice · khazix-skills · sf-skills",
+    "summary": "에이전트에 바로 꽂아 쓰는 오픈소스 스킬(Skills)과 베스트 프랙티스 레포들이 이번 주 GitHub 트렌딩에 대거 진입했습니다.",
+    "highlights": [
+      "`claude-code-best-practice`(+1,319★): 바이브 코딩에서 에이전틱 엔지니어링으로 넘어가는 실전 스킬·패턴 정리",
+      "`khazix-skills`(+1,082★): 멀티모델 협업·핫트렌드·정리 자동화용 커뮤니티 스킬 모음",
+      "`forcedotcom/sf-skills`(+483★): Salesforce가 공식 공개한 앱 개발용 에이전트 스킬 컬렉션"
+    ],
+    "category": "agent",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "AI Skills",
+      "Claude Code",
+      "스킬 모음"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "type": "github"
+      },
+      {
+        "label": "khazix-skills",
+        "url": "https://github.com/KKKKhazix/khazix-skills",
+        "type": "github"
+      },
+      {
+        "label": "sf-skills",
+        "url": "https://github.com/forcedotcom/sf-skills",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-gh-trending-basalt-blackwell",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T19:00:00+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +2,714★] Basalt — NVIDIA Blackwell 최적화 로컬 추론 엔진",
+    "summary": "NVIDIA Blackwell 아키텍처 GPU의 성능을 최대한 뽑아내도록 설계된 오픈소스 로컬 LLM 추론 엔진입니다.",
+    "highlights": [
+      "차세대 Blackwell GPU 환경에서 FP4/FP8 가속과 저지연 추론에 특화",
+      "주간 2,700+ 스타를 기록하며 로컬 추론 엔진 생태계 경쟁 가열"
+    ],
+    "category": "tool",
+    "tags": [
+      "GitHub 주간 트렌딩",
+      "로컬 LLM",
+      "Blackwell",
+      "추론 엔진"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jesdga95/basalt",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-antigravity-app-v2-41-1",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T18:00:00+09:00",
+    "vendor": "Google Antigravity",
+    "vendorSlug": "google-antigravity",
+    "title": "Google Antigravity App v2.41 — Overview 브라우저 런처 & 파트너 플러그인",
+    "summary": "Overview 패널에서 바로 브라우저를 띄워 테스트하는 런처와 마켓플레이스 파트너 플러그인 4종, 수동 쿼터 새로고침이 추가됐습니다.",
+    "highlights": [
+      "Overview 패널 내장 브라우저 런처 및 인라인 위젯 'Add to Chat' 인용 기능 추가",
+      "마켓플레이스에 신규 파트너 플러그인 4종과 엔터프라이즈 브라우저 URL 허용 목록 지원",
+      "v2.41.2 핫픽스로 활성 세션 중 간헐적 로그아웃 버그까지 즉시 해결"
+    ],
+    "category": "coding",
+    "tags": [
+      "Antigravity",
+      "AGY",
+      "ADE",
+      "Google"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 · AI Pro · Ultra",
+    "links": [
+      {
+        "label": "공식 체인지로그",
+        "url": "https://antigravity.google/changelog",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-openai-skydive",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T04:02:44+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI Skydive 공개 — 실시간 화면 제어 데스크톱 에이전트",
+    "summary": "스크린샷 반복 방식 대신 실시간 데스크톱 영상을 보며 음성과 텍스트로 PC를 즉각 조작하는 인터페이스입니다.",
+    "highlights": [
+      "GPT-6.1 Terra 기반으로 기존 Computer Use 대비 작업 속도를 대폭 단축하고 화면 위 주석 표시 지원",
+      "macOS용 ChatGPT 데스크톱 앱에서 Pro 및 Business Premium 플랜부터 순차 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Skydive",
+      "Computer Use",
+      "OpenAI",
+      "데스크톱 에이전트"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Business Premium",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/meet-skydive",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50895017",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-google-gemini-agent",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T02:12:31+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google Gemini Agent 출시 — 백그라운드 자율 실행 에이전트",
+    "summary": "창을 닫아도 백그라운드에서 작업을 이어가며 Gmail·캘린더·드라이브 등 Google 앱을 넘나드는 선제적 에이전트입니다.",
+    "highlights": [
+      "이메일·일정·문서 정리를 비동기로 처리하고 모바일·웹·데스크톱 간 단일 컨텍스트 유지",
+      "개인 Google 계정 무료 티어부터 Workspace 팀용 커스텀 에이전트 'minis'까지 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Gemini Agent",
+      "Google",
+      "자율 에이전트"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "무료 계정 · Workspace",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://gemini.google/overview/agent",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50893169",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-deepseek-v4-1-flash-1214",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T23:40:00+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek-V4.1-Flash-1214 오픈소스 공개",
+    "summary": "DeepSeek가 연말을 맞아 V4.1 Flash의 최신 12월 스냅샷 가중치를 공개하며 오픈소스 경량 프론티어 성능을 다시 갱신했습니다.",
+    "highlights": [
+      "공개 며칠 만에 6.6만 다운로드·3,400+ 좋아요를 기록한 12월 핵심 오픈웨이트 모델",
+      "코딩·추론·에이전트 툴 호출 전반에서 10월 스냅샷(1017) 대비 품질 개선"
+    ],
+    "category": "model",
+    "tags": [
+      "DeepSeek-V4.1",
+      "DeepSeek",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50889013",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-show-hn-ai-era-timeline",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T10:34:36+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "AI Era — 1700년부터 이어진 인공지능 역사 오픈 타임라인",
+    "summary": "1700년대 초기 계산 아이디어부터 최신 AI 모델까지 인공지능의 주요 이정표를 정리해 탐색할 수 있는 오픈 타임라인 웹 앱입니다.",
+    "highlights": [
+      "시대별 핵심 논문·기술·모델 변천사를 한눈에 훑어볼 수 있는 인터랙티브 연표",
+      "누구나 참고·탐색할 수 있는 공개 웹 아카이브 프로젝트"
+    ],
+    "category": "tool",
+    "tags": [
+      "AI Era",
+      "AI 타임라인",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 오픈 타임라인",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://eraofai.org/",
+        "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50861666",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-openai-gpt-6-3-astra",
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-11T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-6.3 Astra 출시 — 최신 최상위 플래그십 & 헬스케어 특화 구성",
+    "summary": "고난도 추론·데이터 분석·복합 코딩을 겨냥한 OpenAI의 새 최상위 플래그십 GPT-6.3 Astra가 API에 정식 공개됐습니다.",
+    "highlights": [
+      "GPT-6.2 Astra 대비 복잡한 리서치·다중 파일 코딩·심층 분석 정확도 업그레이드",
+      "의료 근거 검색과 출처 인용에 특화된 'GPT-6.3 Astra Healthcare' 구성도 Responses API로 함께 출시"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-6.3 Astra",
+      "OpenAI",
+      "플래그십"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "API · 상위 플랜",
+    "links": [
+      {
+        "label": "OpenAI 뉴스",
+        "url": "https://openai.com/news/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50857431",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-openface-model-archive",
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-11T17:57:01+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "OpenFace — 오픈소스 AI 모델 영구 아카이브 플랫폼",
+    "summary": "중앙 허브 삭제나 규제 변화에 대비해 오픈웨이트 모델과 데이터셋을 P2P 스웜으로 영구 보존하는 아카이브입니다.",
+    "highlights": [
+      "BitTorrent v2와 WebSeeds 기반으로 검열·유실 없는 모델 가중치 분산 배포 지원",
+      "기존 Hugging Face 워크플로우와 호환되는 드롭인 미러링 방식 제공"
+    ],
+    "category": "tool",
+    "tags": [
+      "OpenFace",
+      "오픈소스 모델",
+      "아카이브"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 커뮤니티 아카이브",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openface.co/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50850418",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-google-gemini-transcribe-1",
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-11T02:17:34+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google, 음성 전사 전용 'Gemini Transcribe 1' 출시",
+    "summary": "정확한 다국어 음성 인식과 회의·미디어 전사에 특화된 Google DeepMind의 전용 ASR 모델 Gemini Transcribe 1이 공개됐습니다.",
+    "highlights": [
+      "전용 음성-텍스트 변환 라인업으로 긴 오디오와 잡음 환경 전사 정확도 강화",
+      "Google 공식 모델 블로그를 통해 API 지원 및 세부 특징 발표"
+    ],
+    "category": "media",
+    "tags": [
+      "Gemini Transcribe 1",
+      "ASR",
+      "Google DeepMind"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Gemini API",
+    "links": [
+      {
+        "label": "Google 공식 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50841026",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-qwen-qwen-svg",
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-10T21:50:21+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen-SVG 오픈소스 공개 — 순수 코드로 영상·음성 통합 생성",
+    "summary": "시각·텍스트·애니메이션·오디오를 잠재 공간 대신 브라우저에서 바로 재생되는 단일 SVG 코드로 통합 생성합니다.",
+    "highlights": [
+      "도형·모션·자막과 양자화된 오디오 계수를 하나의 표준 SVG 문서에 담아 즉시 편집 가능",
+      "별도 미디어 플레이어 없이 웹 브라우저만으로 동기화된 시청각 장면 렌더링"
+    ],
+    "category": "media",
+    "tags": [
+      "Qwen-SVG",
+      "Qwen",
+      "멀티모달",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50837516",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-google-nano-banana-3",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T02:03:55+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google Nano Banana 3 출시 — 다중 턴 정밀 이미지 생성·편집",
+    "summary": "장면 전체를 다시 그리지 않고 개별 객체만 선택해 이동·수정하는 정밀 다중 턴 편집에 특화된 이미지 모델입니다.",
+    "highlights": [
+      "텍스트 렌더링·캐릭터 일관성 강화와 함께 투명 배경·레이어 분해·최대 8K 해상도 지원",
+      "Gemini 앱과 Google AI Studio, Cloud API를 통해 순차 배포"
+    ],
+    "category": "media",
+    "tags": [
+      "Nano Banana 3",
+      "이미지 생성",
+      "Google DeepMind"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Gemini 앱 · AI Studio · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50810966",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-show-hn-minimail",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T21:47:36+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Minimail — 다중 계정과 AI 에이전트를 위한 Gmail 클라이언트",
+    "summary": "여러 Gmail 계정을 한 번에 관리하면서 AI 에이전트가 메일 분류·초안·자동화를 연동하기 쉽게 만든 오픈소스 클라이언트입니다.",
+    "highlights": [
+      "사람과 AI 에이전트가 함께 쓰기 좋은 간결한 멀티 계정 메일 워크플로우",
+      "GitHub 오픈소스로 공개되어 직접 빌드·확장 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Minimail",
+      "이메일 에이전트",
+      "오픈소스",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/riseandignite/minimail",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50807502",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-show-hn-frostbyte",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T08:38:36+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Frostbyte — 사람과 Claude Code가 함께 쓰는 경량 이슈 트래커",
+    "summary": "무거운 프로젝트 관리 툴 대신 개발자와 Claude Code가 가볍게 이슈·태스크를 공유할 수 있도록 만든 Linear 대안 서비스입니다.",
+    "highlights": [
+      "Claude Code 워크플로우에 맞춘 빠른 이슈 생성·상태 업데이트 구조",
+      "복잡한 설정 없이 에이전트 작업 단위를 정리할 수 있는 경량 트래커"
+    ],
+    "category": "coding",
+    "tags": [
+      "Frostbyte",
+      "Claude Code",
+      "이슈 트래커",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "웹 앱",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50802246",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-mistral-vibe",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T00:38:36+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral Vibe 공개 — 대규모 코드베이스용 코딩 에이전트",
+    "summary": "방대하고 복잡한 코드베이스('chonky codebases') 탐색과 수정에 특화해 Mistral AI가 선보인 공식 코딩 에이전트 Vibe입니다.",
+    "highlights": [
+      "대형 저장소 전체 맥락을 파악해 다중 파일 수정과 리팩토링을 수행",
+      "Mistral 모델 스택과 긴밀히 통합된 실전 엔지니어링 에이전트"
+    ],
+    "category": "coding",
+    "tags": [
+      "Mistral Vibe",
+      "Mistral AI",
+      "코딩 에이전트"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Mistral 제품군",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://mistral.ai/products/vibe",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50774578",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-anthropic-claude-explore-shared-artifacts",
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-05T23:00:00+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Explore & 팀 공유 Artifact 스페이스 출시",
+    "summary": "Team·Enterprise 조직 내부에서 동료가 만든 Artifacts와 미니 앱을 탐색하고 바로 재사용할 수 있는 Claude Explore 페이지가 출시됐습니다.",
+    "highlights": [
+      "사내에 흩어져 있던 유용한 Artifacts와 업무용 미니 앱을 Explore 허브에서 한눈에 검색",
+      "검증된 팀 내 프롬프트·앱 템플릿을 클릭 한 번으로 복제해 재활용 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "Claude Explore",
+      "Shared Artifacts",
+      "Anthropic",
+      "협업"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Team · Enterprise",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://claude.com",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-qwen-4-35b-a3b",
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-03T18:00:00+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen4-35B-A3B 오픈소스 공개 — 3B 활성 파라미터로 4세대 개막",
+    "summary": "추론 시 3B 파라미터만 활성화하는 초고효율 MoE 구조의 Qwen4 첫 모델이 공개 직후 좋아요 1만 개를 넘기며 폭발적 반응을 얻었습니다.",
+    "highlights": [
+      "35B 총 파라미터 중 3B만 활성화해 맥북·단일 GPU에서도 쾌적한 속도 구현",
+      "Cloudflare Clef 2 등 다양한 파생 모델의 베이스로 빠르게 채택"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen4",
+      "Qwen",
+      "MoE",
+      "로컬 LLM"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-google-gemini-4-audio",
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-02T23:00:00+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google Gemini 4 Audio(Live · Live Translate) 출시",
+    "summary": "실시간 음성 대화와 동시통역 품질을 4세대 아키텍처로 끌어올린 Gemini 4 Audio 계열 모델이 배포됐습니다.",
+    "highlights": [
+      "다국어 실시간 통역(Live Translate)의 자연스러움과 응답 지연 시간 개선",
+      "이후 공개된 Gemini Live Duplex 1과 함께 Google 실시간 음성 에이전트 기반 완성"
+    ],
+    "category": "media",
+    "tags": [
+      "Gemini 4 Audio",
+      "실시간 통역",
+      "음성 AI",
+      "Google"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Gemini 앱 · API",
+    "links": [
+      {
+        "label": "DeepMind Gemini",
+        "url": "https://deepmind.google/models/gemini/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-show-hn-gomodel",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T23:24:52+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "GoModel — LiteLLM 대안을 지향하는 오픈소스 AI 게이트웨이",
+    "summary": "여러 LLM API 공급자를 단일 엔드포인트로 통합 라우팅하고 가볍게 운영할 수 있는 오픈소스 AI 게이트웨이 GoModel입니다.",
+    "highlights": [
+      "LiteLLM의 대안으로 깔끔한 성능과 간편한 멀티 프로바이더 라우팅 지향",
+      "모델 전환·키 관리·API 호환 레이어를 자체 인프라에 손쉽게 구축"
+    ],
+    "category": "tool",
+    "tags": [
+      "GoModel",
+      "AI 게이트웨이",
+      "오픈소스",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스 AI 게이트웨이",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://gomodel.enterpilot.io/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50715415",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-show-hn-draftmux",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T20:29:50+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Draftmux — 코딩 에이전트가 쓴 텍스트를 다듬는 전용 GUI",
+    "summary": "코딩 에이전트가 작성한 문서·커밋·텍스트 초안을 사람이 빠르게 검수하고 매끄럽게 다듬을 수 있도록 돕는 GUI 도구입니다.",
+    "highlights": [
+      "터미널 출력 대신 편집 중심 GUI에서 에이전트 작성 문서를 직관적으로 수정",
+      "에이전트 협업 과정의 문구 검수·퇴고 속도를 높여주는 경량 툴"
+    ],
+    "category": "coding",
+    "tags": [
+      "Draftmux",
+      "코딩 에이전트",
+      "문서 편집",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "웹 · 개발자 도구",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://draftmux.raine.dev/",
+        "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50713581",
+        "type": "community"
+      }
+    ]
+  }
+]

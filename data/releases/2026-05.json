@@ -1,0 +1,976 @@
+[
+  {
+    "id": "2026-05-30-show-hn-tiny-vllm",
+    "date": "2026-05-30",
+    "publishedAt": "2026-05-30T04:38:27+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Tiny-vLLM — C++·CUDA 기반 경량 고성능 LLM 추론 엔진",
+    "summary": "C++와 CUDA로 직접 구현해 높은 추론 성능을 지향하는 오픈소스 경량 LLM 서빙 엔진입니다.",
+    "highlights": [
+      "Python 의존성을 덜어내고 C++·CUDA 네이티브로 구현한 고성능 추론 엔진",
+      "GitHub 오픈소스로 공개돼 Show HN에서 로컬·커스텀 서빙 도구로 주목"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "LLM 추론",
+      "CUDA",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jmaczan/tiny-vllm",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48328184",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-29-show-hn-aislop",
+    "date": "2026-05-29",
+    "publishedAt": "2026-05-29T22:37:38+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "AISlop — AI 생성 코드의 악취를 잡아내는 CLI 도구",
+    "summary": "AI 코딩 도구가 만들어낸 불필요한 패턴이나 코드 스멜을 터미널에서 자동으로 탐지해 주는 오픈소스 CLI입니다.",
+    "highlights": [
+      "AI가 생성한 코드에서 흔히 나타나는 품질 저하·코드 스멜 패턴을 CLI로 점검",
+      "GitHub 오픈소스로 공개돼 CI나 로컬 리뷰 전 정적 점검 용도로 활용 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "코드 품질",
+      "CLI",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/scanaislop/aislop",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48322956",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-29-show-hn-zot",
+    "date": "2026-05-29",
+    "publishedAt": "2026-05-29T14:48:21+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Zot — 새로운 경량 코딩 에이전트 하네스",
+    "summary": "개발 워크플로우에 맞춰 간결하게 동작하도록 설계된 신규 코딩 에이전트 하네스 프로젝트입니다.",
+    "highlights": [
+      "복잡한 에이전트 실행 루프를 간결한 하네스 형태로 제공하는 코딩 도구",
+      "전용 웹 페이지(zot.sh)를 통해 Show HN 커뮤니티에 공개"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "코딩 에이전트",
+      "하네스"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Show HN 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.zot.sh/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48319524",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-28-anthropic-claude-opus-4-8",
+    "date": "2026-05-28",
+    "publishedAt": "2026-05-28T23:00:00+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Opus 4.8 출시 — 4세대 Opus 최종 완성형",
+    "summary": "Claude 5 세대로 넘어가기 직전, Opus 4 계열의 추론 안정성과 코딩 품질을 극한까지 끌어올린 업데이트입니다.",
+    "highlights": [
+      "복잡한 리팩토링·아키텍처 설계에서 4.6 대비 지시 준수율과 정확도 개선",
+      "Claude Code 및 API 환경에서 기존 4세대 워크플로우 그대로 업그레이드 지원"
+    ],
+    "category": "model",
+    "tags": [
+      "Claude Opus 4.8",
+      "Anthropic",
+      "모델"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · API",
+    "links": [
+      {
+        "label": "Anthropic 뉴스",
+        "url": "https://www.anthropic.com/news",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48311647",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-28-youtube-ai-video-labels",
+    "date": "2026-05-28",
+    "publishedAt": "2026-05-28T05:00:51+09:00",
+    "vendor": "YouTube",
+    "vendorSlug": "youtube",
+    "title": "YouTube, AI 생성 영상 자동 라벨링 도입",
+    "summary": "YouTube가 시청자와 크리에이터의 투명성을 높이기 위해 AI로 생성된 영상을 자동으로 판별해 라벨링하는 기능을 도입했습니다.",
+    "highlights": [
+      "크리에이터가 별도로 표시하지 않아도 AI 생성 콘텐츠를 자동 감지해 안내 라벨 부여",
+      "시청자 보호와 플랫폼 내 생성형 미디어 신뢰도 개선에 초점"
+    ],
+    "category": "media",
+    "tags": [
+      "YouTube",
+      "AI 라벨링",
+      "미디어"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "YouTube 기본 적용",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48299753",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-24-open-source-deepseek-reasonix",
+    "date": "2026-05-24",
+    "publishedAt": "2026-05-24T22:02:06+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "DeepSeek-Reasonix — 캐싱 효율 높인 네이티브 코딩 에이전트",
+    "summary": "DeepSeek 모델에 최적화해 높은 프롬프트 캐싱 효율과 낮은 실행 비용을 내세운 오픈소스 코딩 에이전트입니다.",
+    "highlights": [
+      "DeepSeek API의 컨텍스트 캐싱 특성을 극대화해 반복 코딩 작업 비용 절감",
+      "에이전트 루프 전반을 DeepSeek 네이티브 환경에 맞춰 경량 설계"
+    ],
+    "category": "coding",
+    "tags": [
+      "DeepSeek",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스 에이전트",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://esengine.github.io/DeepSeek-Reasonix",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48256953",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-20-qwen-qwen3-7-max",
+    "date": "2026-05-20",
+    "publishedAt": "2026-05-20T19:35:02+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen3.7-Max 공개 — 에이전트 프론티어 공략",
+    "summary": "Qwen 팀이 '에이전트 프론티어'를 내걸고 도구 호출과 복합 작업 수행 능력을 강화한 플래그십 Qwen3.7-Max를 공개했습니다.",
+    "highlights": [
+      "자율 에이전트 워크플로우와 장기 추론 과제에 맞춘 Qwen 3.7 세대 최상위 모델",
+      "공식 블로그를 통해 차세대 에이전트 벤치마크 및 활용 방향 공개"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen3.7-Max",
+      "Qwen",
+      "에이전트"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Qwen Chat · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen3.7",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48205626",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-19-google-gemini-3-5-flash",
+    "date": "2026-05-19",
+    "publishedAt": "2026-05-19T23:00:00+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google I/O 2026 — Gemini 3.5 Flash 공개",
+    "summary": "Google I/O 2026 무대에서 공개된 차세대 경량 모델로, 응답 속도와 멀티모달 에이전트 실행 효율을 대폭 높였습니다.",
+    "highlights": [
+      "Flash 라인업 특유의 빠른 응답 속도를 유지하면서 코딩·에이전트 도구 호출 정확도 강화",
+      "AI Studio, Vertex AI, Gemini 앱 전반에 즉시 적용"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini 3.5 Flash",
+      "Google I/O",
+      "Google DeepMind"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "무료 티어 · API",
+    "links": [
+      {
+        "label": "DeepMind Gemini",
+        "url": "https://deepmind.google/models/gemini/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48196570",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-19-show-hn-forge-agent-guardrails",
+    "date": "2026-05-19",
+    "publishedAt": "2026-05-19T21:23:07+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Forge — 가드레일로 8B 모델 에이전트 성공률 99% 달성",
+    "summary": "소형 8B 모델에 구조화된 가드레일을 결합해 에이전트 작업 성공률을 53%에서 99%까지 끌어올린 오픈소스 도구입니다.",
+    "highlights": [
+      "가드레일 설계만으로 소형 오픈 모델의 에이전트 신뢰도를 대폭 개선한 사례",
+      "GitHub에 오픈소스로 공개돼 Show HN에서 큰 호응을 얻음"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "가드레일",
+      "에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/antoinezambelli/forge",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48192383",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-17-open-source-zerostack",
+    "date": "2026-05-17",
+    "publishedAt": "2026-05-17T07:23:50+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "Zerostack 1.0 — 순수 Rust로 만든 유닉스 철학 코딩 에이전트",
+    "summary": "유닉스 철학의 간결함과 조합성을 담아 순수 Rust로 작성한 오픈소스 코딩 에이전트 Zerostack 1.0이 공개됐습니다.",
+    "highlights": [
+      "단일 Rust 크레이트(v1.0.0)로 배포되어 빠르고 가볍게 설치·실행 가능",
+      "작고 조합 가능한 유닉스 스타일 도구 설계로 HN에서 570+ 포인트 기록"
+    ],
+    "category": "coding",
+    "tags": [
+      "Zerostack",
+      "Rust",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Crates.io 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://crates.io/crates/zerostack/1.0.0",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48164287",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-16-nvidia-sana-wm",
+    "date": "2026-05-16",
+    "publishedAt": "2026-05-16T21:06:21+09:00",
+    "vendor": "NVIDIA",
+    "vendorSlug": "nvidia",
+    "title": "NVIDIA SANA-WM — 1분 720p 영상 생성 2.6B 오픈 월드 모델",
+    "summary": "NVIDIA 연구진이 26억 파라미터의 가벼운 체급으로 1분 길이의 720p 영상을 생성하는 오픈소스 월드 모델을 공개했습니다.",
+    "highlights": [
+      "2.6B 파라미터 규모로 장시간(1분)·고해상도(720p) 비디오 월드 시뮬레이션 구현",
+      "NVIDIA SANA 프로젝트 페이지를 통해 오픈소스 모델로 공개"
+    ],
+    "category": "model",
+    "tags": [
+      "SANA-WM",
+      "NVIDIA",
+      "월드 모델",
+      "오픈소스"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://nvlabs.github.io/Sana/WM",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48159445",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-15-show-hn-whichllm",
+    "date": "2026-05-15",
+    "publishedAt": "2026-05-15T18:19:24+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "WhichLLM — 내 하드웨어 사양에 맞는 최적 로컬 LLM 추천 도구",
+    "summary": "보유한 PC·GPU 사양에 맞춰 구동 가능한 로컬 LLM을 벤치마크 순위별로 찾아주는 오픈소스 유틸리티입니다.",
+    "highlights": [
+      "하드웨어 조건에 맞는 로컬 모델을 벤치마크 점수 기준으로 비교 추천",
+      "GitHub 오픈소스로 공개돼 Show HN에서 280+ 포인트를 기록"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "로컬 LLM",
+      "벤치마크",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Andyyyy64/whichllm",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48146369",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-15-openai-codex-mobile-app",
+    "date": "2026-05-15",
+    "publishedAt": "2026-05-15T05:06:14+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI, ChatGPT 모바일 앱에 Codex 코딩 에이전트 탑재",
+    "summary": "OpenAI가 ChatGPT 모바일 앱에서도 Codex를 직접 실행하고 작업 진행 상황을 관리할 수 있는 모바일 지원 업데이트를 출시했습니다.",
+    "highlights": [
+      "이동 중에도 스마트폰 ChatGPT 앱에서 코딩 작업 요청 및 결과 확인 가능",
+      "데스크톱·웹 중심이던 Codex 에이전트 워크플로우를 모바일 환경으로 확장"
+    ],
+    "category": "coding",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "ChatGPT",
+      "모바일"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "ChatGPT 유료 플랜",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/work-with-codex-from-anywhere",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48140529",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-13-show-hn-torrix",
+    "date": "2026-05-13",
+    "publishedAt": "2026-05-13T21:14:26+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Torrix — Postgres·Redis 없이 띄우는 셀프호스팅 LLM 관측 도구",
+    "summary": "별도의 Postgres나 Redis 인프라 없이 가볍게 자체 호스팅할 수 있는 오픈소스 LLM 옵저버빌리티 플랫폼입니다.",
+    "highlights": [
+      "외부 데이터베이스 의존성을 없애 설치와 운영 부담을 크게 낮춘 모니터링 구조",
+      "LLM 호출 추적과 관측을 셀프호스팅 환경에서 간편하게 제공"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "옵저버빌리티",
+      "셀프호스팅",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/torrix-ai/install",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48120912",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-13-show-hn-needle-26m",
+    "date": "2026-05-13",
+    "publishedAt": "2026-05-13T03:03:11+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Needle — Gemini 도구 호출을 증류한 26M 초경량 모델",
+    "summary": "Cactus Compute가 Gemini의 도구 호출(Tool Calling) 역량을 2,600만 파라미터 크기 모델로 증류해 공개한 오픈소스 프로젝트입니다.",
+    "highlights": [
+      "26M 초경량 체급으로 온디바이스·저지연 함수 호출 시나리오에 특화",
+      "GitHub에 코드와 모델 워크플로우가 오픈소스로 공개됨"
+    ],
+    "category": "model",
+    "tags": [
+      "Show HN",
+      "경량 모델",
+      "Tool Calling",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/cactus-compute/needle",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48111896",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-13-show-hn-hopper-cobol",
+    "date": "2026-05-13",
+    "publishedAt": "2026-05-13T02:10:22+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Hopper — 메인프레임과 COBOL을 다루는 에이전트 인터페이스",
+    "summary": "레거시 메인프레임 환경과 COBOL 코드베이스를 AI 에이전트가 탐색하고 작업할 수 있게 연결하는 인터페이스입니다.",
+    "highlights": [
+      "현대 AI 에이전트 워크플로우를 전통적인 메인프레임·COBOL 시스템에 접목",
+      "레거시 코드 분석과 유지보수 자동화를 겨냥한 전용 에이전트 도구로 공개"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "COBOL",
+      "메인프레임",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Show HN 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.hypercubic.ai/hopper",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48111143",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-12-show-hn-statewright",
+    "date": "2026-05-12",
+    "publishedAt": "2026-05-12T23:24:55+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Statewright — 시각적 상태 머신으로 AI 에이전트 신뢰성 확보",
+    "summary": "자율 에이전트의 비결정적 흐름을 시각적 상태 머신으로 제어해 예측 가능성과 안정성을 높이는 오픈소스 도구입니다.",
+    "highlights": [
+      "에이전트 워크플로우의 상태 전이와 분기를 시각적으로 설계하고 제어",
+      "GitHub 오픈소스로 공개되어 안정적인 에이전트 오케스트레이션 대안 제시"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "상태 머신",
+      "에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/statewright/statewright",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48108778",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-12-show-hn-opengravity",
+    "date": "2026-05-12",
+    "publishedAt": "2026-05-12T05:23:25+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "OpenGravity — 설치 없이 바닐라 JS로 돌리는 BYOK 에이전트 환경",
+    "summary": "별도 설치 과정 없이 사용자 API 키(BYOK)만으로 실행하는 바닐라 JS 기반 오픈소스 에이전트 환경입니다.",
+    "highlights": [
+      "Antigravity 스타일의 에이전트 인터페이스를 무설치·바닐라 JS 구조로 경량 구현",
+      "BYOK(Bring Your Own Key) 방식으로 원하는 모델 키를 연결해 즉시 사용 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "BYOK",
+      "바닐라 JS",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ab-613/opengravity",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48100192",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-11-show-hn-adamsreview",
+    "date": "2026-05-11",
+    "publishedAt": "2026-05-11T11:06:29+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "adamsreview — Claude Code용 멀티 에이전트 PR 리뷰 도구",
+    "summary": "Claude Code 환경에서 여러 에이전트가 역할을 나누어 풀 리퀘스트를 심층 검토하도록 돕는 오픈소스 리뷰 도구입니다.",
+    "highlights": [
+      "단일 리뷰어 한계를 넘어 멀티 에이전트 관점으로 PR 변경사항을 교차 점검",
+      "Claude Code 워크플로우에 바로 붙여 쓸 수 있는 오픈소스 프로젝트로 공개"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "Claude Code",
+      "코드 리뷰",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/adamjgmiller/adamsreview",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48090276",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-08-show-hn-regent-vcs",
+    "date": "2026-05-08",
+    "publishedAt": "2026-05-08T23:15:36+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "re_gent — AI 에이전트를 위한 버전 관리 시스템",
+    "summary": "자율 에이전트가 코드를 수정하고 실험하는 과정을 추적·관리하기 위해 설계된 오픈소스 버전 관리 도구입니다.",
+    "highlights": [
+      "사람 중심의 Git 워크플로우를 AI 에이전트 작업 단위에 맞춰 재해석",
+      "에이전트의 빈번한 시도와 롤백을 안전하게 기록·관리하는 GitHub 오픈소스"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "버전 관리",
+      "에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/regent-vcs/re_gent",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48063548",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-08-open-source-ds4-metal",
+    "date": "2026-05-08",
+    "publishedAt": "2026-05-08T00:40:24+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "ds4 — Apple Metal용 DeepSeek 4 Flash 로컬 추론 엔진",
+    "summary": "Redis 창시자 antirez가 Apple Metal GPU 위에서 DeepSeek 4 Flash를 직접 구동하기 위해 개발한 초경량 오픈소스 추론 엔진입니다.",
+    "highlights": [
+      "외부 무거운 프레임워크 없이 Apple Silicon Metal에 직접 최적화해 구현",
+      "GitHub 오픈소스로 공개되어 HN에서 약 500 포인트를 기록하며 화제"
+    ],
+    "category": "tool",
+    "tags": [
+      "DeepSeek 4 Flash",
+      "Metal",
+      "로컬 LLM",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/antirez/ds4",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48050751",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-07-show-hn-agent-skills-eval",
+    "date": "2026-05-07",
+    "publishedAt": "2026-05-07T15:12:25+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Agent-skills-eval — 에이전트 스킬 적용 효과 검증 프레임워크",
+    "summary": "에이전트에 스킬(Skills)을 추가했을 때 실제 출력 품질이 개선되는지 정량적으로 테스트하는 오픈소스 평가 도구입니다.",
+    "highlights": [
+      "스킬 유무에 따른 에이전트 결과물 차이를 체계적으로 비교·검증",
+      "프롬프트·스킬 엔지니어링 효과를 평가로 확인하려는 GitHub 오픈소스"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "Agent Skills",
+      "평가",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/darkrishabh/agent-skills-eval",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48046023",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-07-show-hn-tilde-run",
+    "date": "2026-05-07",
+    "publishedAt": "2026-05-07T00:58:34+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Tilde.run — 트랜잭션·버전 관리 파일시스템 에이전트 샌드박스",
+    "summary": "트랜잭션과 버전 관리가 지원되는 파일시스템 위에서 AI 에이전트를 안전하게 실행·롤백할 수 있는 샌드박스 플랫폼입니다.",
+    "highlights": [
+      "에이전트의 파일 변경 작업을 트랜잭션 단위로 격리하고 즉시 되돌리기 지원",
+      "자율 실행 환경의 안정성을 확보하는 샌드박스 인프라로 200+ 포인트 획득"
+    ],
+    "category": "security",
+    "tags": [
+      "Show HN",
+      "샌드박스",
+      "에이전트 보안",
+      "파일시스템"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "웹 샌드박스 서비스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://tilde.run/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48037724",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-04-open-source-deepclaude",
+    "date": "2026-05-04",
+    "publishedAt": "2026-05-04T07:13:20+09:00",
+    "vendor": "Open Source",
+    "vendorSlug": "open-source",
+    "title": "DeepClaude — DeepSeek V4 Pro 기반 Claude Code 에이전트 루프",
+    "summary": "Claude Code의 에이전트 실행 루프를 DeepSeek V4 Pro 백엔드와 연결해 활용할 수 있게 만든 오픈소스 프로젝트입니다.",
+    "highlights": [
+      "Claude Code 스타일의 에이전트 워크플로우를 DeepSeek V4 Pro로 구동",
+      "GitHub 오픈소스로 공개돼 비용 효율적인 대안 코딩 루프로 주목"
+    ],
+    "category": "coding",
+    "tags": [
+      "DeepClaude",
+      "Claude Code",
+      "DeepSeek V4",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/aattaran/deepclaude",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48002136",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-04-show-hn-ableton-live-mcp",
+    "date": "2026-05-04",
+    "publishedAt": "2026-05-04T03:05:28+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Ableton Live MCP — AI로 DAW를 제어하는 오픈소스 MCP 서버",
+    "summary": "음악 제작 소프트웨어 Ableton Live를 MCP로 연결해 AI 에이전트가 트랙과 작업을 제어할 수 있게 해주는 오픈소스 서버입니다.",
+    "highlights": [
+      "Claude 등 MCP 호환 AI 클라이언트와 Ableton Live DAW를 직접 연동",
+      "GitHub 오픈소스로 공개돼 크리에이티브 음악 작업 자동화 사례로 주목"
+    ],
+    "category": "media",
+    "tags": [
+      "Show HN",
+      "MCP",
+      "Ableton Live",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/bschoepke/ableton-live-mcp",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47999656",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-02-show-hn-mljar-studio",
+    "date": "2026-05-02",
+    "publishedAt": "2026-05-02T19:21:31+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Mljar Studio — 분석 결과를 노트북으로 저장하는 로컬 AI 데이터 분석가",
+    "summary": "로컬 환경에서 AI가 데이터를 탐색·분석하고 그 과정을 재현 가능한 노트북 형태로 저장해 주는 데이터 분석 도구입니다.",
+    "highlights": [
+      "데이터 분석 과정을 일회성 답변이 아닌 실행 가능한 노트북 파일로 기록",
+      "로컬 환경 중심으로 동작해 민감한 데이터 분석 부담을 낮춘 Show HN 앱"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "데이터 분석",
+      "로컬 AI",
+      "노트북"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "로컬 앱 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://mljar.com/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47985077",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-02-show-hn-agent-desktop",
+    "date": "2026-05-02",
+    "publishedAt": "2026-05-02T11:18:24+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Agent-desktop — AI 에이전트용 네이티브 데스크톱 자동화 CLI",
+    "summary": "AI 에이전트가 네이티브 데스크톱 UI와 애플리케이션을 CLI 명령으로 직접 제어할 수 있도록 돕는 오픈소스 도구입니다.",
+    "highlights": [
+      "데스크톱 UI 조작을 에이전트 친화적인 CLI 인터페이스로 추상화해 제공",
+      "GitHub 오픈소스로 공개돼 컴퓨터 제어 에이전트 구축에 활용 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "데스크톱 자동화",
+      "CLI",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/lahfir/agent-desktop",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47982708",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-02-show-hn-ai-cad-harness",
+    "date": "2026-05-02",
+    "publishedAt": "2026-05-02T02:43:53+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "AI CAD Harness — AI 에이전트를 위한 3D CAD 연동 하네스",
+    "summary": "AI 에이전트가 CAD 환경과 상호작용하며 3D 설계 작업을 보조할 수 있도록 연결하는 하네스 도구입니다.",
+    "highlights": [
+      "에이전트 워크플로우를 실제 CAD 설계 도구 환경과 직접 연결",
+      "Show HN을 통해 공개돼 하드웨어·기계 설계 분야의 AI 자동화 가능성 제시"
+    ],
+    "category": "design",
+    "tags": [
+      "Show HN",
+      "CAD",
+      "3D 설계",
+      "하네스"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Show HN 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://fusion.adam.new/install",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=47977694",
+        "type": "community"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "2026-07-31-deepseek-v4-flash-0731",
+    "date": "2026-07-31",
+    "publishedAt": "2026-07-31T18:00:00+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek-V4-Flash-0731 업데이트 공개",
+    "summary": "빠른 응답과 저렴한 운영비로 인기 높았던 DeepSeek-V4-Flash의 추론·코딩 성능을 크게 끌어올린 여름 대규모 리프레시입니다.",
+    "highlights": [
+      "이전 V4-Flash 대비 코딩·수학·지시 준수 능력 전반 개선",
+      "오픈웨이트로 공개되어 사내·로컬 서빙 환경에 즉시 교체 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "DeepSeek-V4-Flash",
+      "DeepSeek",
+      "오픈소스 모델"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49119559",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-31-google-gemini-robotics-2",
+    "date": "2026-07-31",
+    "publishedAt": "2026-07-31T00:15:48+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google DeepMind, 전신 제어 'Gemini Robotics 2' 공개",
+    "summary": "Google DeepMind가 로봇의 전신(Whole-body) 움직임과 물리적 환경 인식을 통합 제어하는 Gemini Robotics 2를 발표했습니다.",
+    "highlights": [
+      "팔 조작을 넘어 전신 균형과 복합 동작까지 아우르는 피지컬 AI 모델로 확장",
+      "Gemini 기반 추론 능력을 실제 로봇 제어 워크플로우에 직접 통합"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini Robotics 2",
+      "Google DeepMind",
+      "로보틱스"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "로보틱스 연구 · 파트너십",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49111237",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-30-kimi-k3-256k",
+    "date": "2026-07-30",
+    "publishedAt": "2026-07-30T04:25:33+09:00",
+    "vendor": "Kimi",
+    "vendorSlug": "kimi",
+    "title": "Kimi K3-256k 공개 — 256K 컨텍스트 지원 Kimi Code 모델",
+    "summary": "Moonshot AI가 Kimi Code 환경을 위해 256K 긴 컨텍스트 윈도우를 지원하는 Kimi K3-256k 모델을 공식 문서에 공개했습니다.",
+    "highlights": [
+      "대규모 코드베이스와 긴 문맥을 한 번에 처리하는 256K 컨텍스트 모델 라인업",
+      "Kimi Code 공식 모델 문서 공개와 함께 490+ HN 포인트를 기록하며 주목"
+    ],
+    "category": "coding",
+    "tags": [
+      "Kimi K3-256k",
+      "Kimi Code",
+      "코딩 모델"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Kimi Code · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49101852",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-30-show-hn-turbo-fieldfare-gemma4",
+    "date": "2026-07-30",
+    "publishedAt": "2026-07-30T00:05:43+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Turbo-Fieldfare — M시리즈 맥 2GB RAM에서 Gemma 4 26B 구동",
+    "summary": "Apple Silicon 맥의 2GB 메모리 환경에서도 대형 Gemma 4 26B 모델을 실행할 수 있게 만든 오픈소스 로컬 추론 엔진입니다.",
+    "highlights": [
+      "극단적인 메모리 절감 기법으로 저사양 M시리즈 Mac에서 26B 모델 구동 실현",
+      "GitHub 오픈소스로 공개되어 로컬 LLM 커뮤니티에서 높은 관심을 모음"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "로컬 LLM",
+      "Gemma 4",
+      "Apple Silicon"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/drumih/turbo-fieldfare",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49098510",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-29-show-hn-qwen-scribe",
+    "date": "2026-07-29",
+    "publishedAt": "2026-07-29T23:47:22+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Qwen Scribe — Apple Silicon용 로컬 음성 받아쓰기·전사 도구",
+    "summary": "Qwen 모델을 활용해 Apple Silicon 맥에서 인터넷 연결 없이 실시간 음성 전사와 받아쓰기를 수행하는 오픈소스 도구입니다.",
+    "highlights": [
+      "클라우드 전송 없이 Apple Silicon 로컬 환경에서 프라이버시를 지키며 음성 전사",
+      "GitHub 오픈소스로 공개돼 맥 사용자를 위한 경량 받아쓰기 대안 제시"
+    ],
+    "category": "media",
+    "tags": [
+      "Show HN",
+      "Qwen",
+      "Apple Silicon",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/VladUZH/qwen-scribe",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49098260",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-29-show-hn-bullshit-detector",
+    "date": "2026-07-29",
+    "publishedAt": "2026-07-29T21:58:27+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Bullshit Detector — 영상·기사 팩트체크용 에이전트 스킬 모음",
+    "summary": "AI 에이전트가 영상이나 기사 속 주장과 근거를 자동으로 교차 검증하도록 설계된 오픈소스 에이전트 스킬 패키지입니다.",
+    "highlights": [
+      "에이전트 워크플로우에 바로 붙여 쓸 수 있는 팩트체크 특화 Skills 형태로 제공",
+      "GitHub 오픈소스로 공개돼 온라인 콘텐츠 검증 자동화 사례로 주목"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "Agent Skills",
+      "팩트체크",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/SerhiiKorniienko/bullshit-detector",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49096917",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-28-show-hn-feynobg",
+    "date": "2026-07-28",
+    "publishedAt": "2026-07-28T01:59:08+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "FeyNoBg — 자동 배경 제거 모델 및 학습 라이브러리 공개",
+    "summary": "이미지 배경 제거를 자동으로 수행하는 전용 모델과 직접 재학습할 수 있는 학습 라이브러리를 함께 공개한 프로젝트입니다.",
+    "highlights": [
+      "추론용 배경 제거 모델뿐 아니라 자체 데이터셋 학습 라이브러리까지 일괄 제공",
+      "Show HN을 통해 공개돼 이미지 미디어 파이프라인용 실용 도구로 호응"
+    ],
+    "category": "media",
+    "tags": [
+      "Show HN",
+      "배경 제거",
+      "비전 모델",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "모델·라이브러리 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://usefeyn.com/blog/feynobg",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49072462",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-24-anthropic-claude-opus-5",
+    "date": "2026-07-24",
+    "publishedAt": "2026-07-24T23:00:00+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Opus 5 출시 — 5세대 플래그십 심층 추론 모델",
+    "summary": "Sonnet 5에 이어 5세대 Opus가 정식 합류하며 대규모 아키텍처 설계와 장시간 자율 작업 성능을 한층 끌어올렸습니다.",
+    "highlights": [
+      "긴 문맥에서 복잡한 제약 조건을 끝까지 유지하는 플래그십 추론 성능",
+      "대형 코드베이스 리팩토링과 연구·문서 분석 전반에 최적화"
+    ],
+    "category": "model",
+    "tags": [
+      "Claude Opus 5",
+      "Anthropic",
+      "플래그십"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · API",
+    "links": [
+      {
+        "label": "Anthropic 뉴스",
+        "url": "https://www.anthropic.com/news",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49038433",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-24-show-hn-claude-thermos",
+    "date": "2026-07-24",
+    "publishedAt": "2026-07-24T02:06:22+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Claude-thermos — Claude 세션을 웜 상태로 유지해 주는 유틸리티",
+    "summary": "장시간 작업 중 프롬프트 캐시나 세션 상태가 식지 않도록 Claude 세션을 주기적으로 유지해 주는 오픈소스 도구입니다.",
+    "highlights": [
+      "세션·캐시 만료로 인한 지연과 재전송 비용을 줄이기 위한 실용 보조 유틸리티",
+      "GitHub 오픈소스로 공개돼 Claude 헤비 유저들 사이에서 높은 관심을 모음"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "Claude",
+      "세션 관리",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/izeigerman/claude-thermos",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49024882",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-24-show-hn-onecli",
+    "date": "2026-07-24",
+    "publishedAt": "2026-07-24T00:42:40+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "OneCLI — AI 에이전트로부터 비밀키를 격리하는 보안 게이트웨이",
+    "summary": "AI 에이전트가 외부 도구를 호출할 때 실제 시크릿 키에 직접 접근하지 못하도록 분리해 주는 오픈소스 자격 증명 게이트웨이입니다.",
+    "highlights": [
+      "에이전트 컨텍스트나 로그에 민감한 인증 토큰이 노출되는 위험을 구조적으로 차단",
+      "GitHub 오픈소스로 공개돼 에이전트 보안 인프라 도구로 주목"
+    ],
+    "category": "security",
+    "tags": [
+      "Show HN",
+      "보안 게이트웨이",
+      "에이전트 보안",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/onecli/onecli",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49023427",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-24-show-hn-palmier-pro",
+    "date": "2026-07-24",
+    "publishedAt": "2026-07-24T00:11:37+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Palmier Pro — AI 워크플로우용 오픈소스 macOS 영상 편집기",
+    "summary": "AI 기반 편집·자동화 흐름을 염두에 두고 처음부터 설계한 macOS용 오픈소스 비디오 에디터입니다.",
+    "highlights": [
+      "macOS 네이티브 환경에서 AI 도구와 자연스럽게 결합되는 영상 편집 워크플로우 제공",
+      "GitHub 오픈소스로 공개돼 Show HN에서 190+ 포인트를 기록"
+    ],
+    "category": "media",
+    "tags": [
+      "Show HN",
+      "macOS",
+      "영상 편집",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/palmier-io/palmier-pro",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=49022911",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-22-show-hn-diffui",
+    "date": "2026-07-22",
+    "publishedAt": "2026-07-22T02:55:01+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "DiffUI — 디퓨전 모델 기반의 차세대 UI 디자인 도구",
+    "summary": "Figma 출신 개발자가 디퓨전(Diffusion) 생성 모델을 핵심 엔진으로 삼아 새롭게 선보인 AI UI 디자인 도구입니다.",
+    "highlights": [
+      "디퓨전 모델 기반으로 인터페이스 디자인 시안을 생성하고 다듬는 전용 툴",
+      "Show HN에서 기존 벡터 툴과 다른 AI 네이티브 디자인 패러다임으로 소개"
+    ],
+    "category": "design",
+    "tags": [
+      "Show HN",
+      "UI 디자인",
+      "디퓨전",
+      "디자인 도구"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "웹 도구 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://diffui.ai/blog/show-hn",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48995754",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-22-google-gemini-3-6-flash-family",
+    "date": "2026-07-22",
+    "publishedAt": "2026-07-22T00:17:16+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Gemini 3.6 Flash · 3.5 Flash-Lite · 3.5 Flash Cyber 출시",
+    "summary": "Google이 주력 경량 모델 Gemini 3.6 Flash와 함께 초경량 Flash-Lite, 보안 특화 Flash Cyber 라인업을 동시에 출시했습니다.",
+    "highlights": [
+      "범용 고속 모델 3.6 Flash, 초저지연 3.5 Flash-Lite, 사이버 보안용 3.5 Flash Cyber 3종 동시 공개",
+      "용도와 비용·보안 요구사항에 맞춘 세분화된 Flash 포트폴리오 확장"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini 3.6 Flash",
+      "Flash-Lite",
+      "Flash Cyber",
+      "Google"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "무료 티어 · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48993414",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-21-qwen-image-3-0",
+    "date": "2026-07-21",
+    "publishedAt": "2026-07-21T17:44:23+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen-Image-3.0 공개 — 디테일·지식 표현 강화 3세대 이미지 모델",
+    "summary": "Alibaba Qwen 팀이 풍부한 콘텐츠 구성력과 정교한 디테일, 깊은 지식을 갖춘 차세대 이미지 생성 모델 Qwen-Image-3.0을 공개했습니다.",
+    "highlights": [
+      "복잡한 장면 구성과 사실적인 세부 묘사 품질을 3세대로 대폭 끌어올림",
+      "공식 블로그 발표와 함께 HN에서 570+ 포인트를 기록하며 큰 관심 집중"
+    ],
+    "category": "media",
+    "tags": [
+      "Qwen-Image-3.0",
+      "Qwen",
+      "이미지 생성"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "공식 플랫폼 · 오픈웨이트",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://qwen.ai/blog?id=qwen-image-3.0",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48989701",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-21-kimi-work",
+    "date": "2026-07-21",
+    "publishedAt": "2026-07-21T02:13:23+09:00",
+    "vendor": "Kimi",
+    "vendorSlug": "kimi",
+    "title": "Kimi Work 출시 — Moonshot AI의 업무용 에이전트 워크스페이스",
+    "summary": "Moonshot AI가 문서·리서치·실무 작업을 자율 수행하는 공식 업무용 AI 제품군 Kimi Work를 출시했습니다.",
+    "highlights": [
+      "단순 채팅을 넘어 실무 워크플로우 전반을 처리하는 Kimi 공식 에이전트 제품",
+      "출시 직후 HN에서 670+ 포인트를 기록하며 업무용 에이전트 시장 공략"
+    ],
+    "category": "agent",
+    "tags": [
+      "Kimi Work",
+      "Kimi",
+      "에이전트"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Kimi Work 서비스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://www.kimi.com/products/kimi-work",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48981703",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-19-qwen-qwen3-8-initial",
+    "date": "2026-07-19",
+    "publishedAt": "2026-07-19T17:44:57+09:00",
+    "vendor": "Qwen",
+    "vendorSlug": "qwen",
+    "title": "Qwen 3.8 공개 — 3.8 세대 모델 첫 등장",
+    "summary": "Alibaba Qwen 팀이 차세대 Qwen 3.8 모델 공개를 알리며 8월 Qwen3.8-Max·27B·2.4T로 이어지는 3.8 세대의 포문을 열었습니다.",
+    "highlights": [
+      "공식 X 채널을 통해 Qwen 3.8 세대 전환을 처음 발표",
+      "이후 8월 초 공개된 Qwen3.8-Max 및 27B·2.4T 오픈웨이트 시리즈의 출발점"
+    ],
+    "category": "model",
+    "tags": [
+      "Qwen 3.8",
+      "Qwen",
+      "오픈소스 모델"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "오픈웨이트 공개",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://twitter.com/Alibaba_Qwen/status/2078759124914098291",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48966120",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-16-mistral-shieldstral-1-0-3b",
+    "date": "2026-07-16",
+    "publishedAt": "2026-07-16T19:24:13+09:00",
+    "vendor": "Mistral AI",
+    "vendorSlug": "mistral-ai",
+    "title": "Mistral AI, 3B 보안 가드레일 모델 'Shieldstral-1.0-3B' 공개",
+    "summary": "Mistral AI가 LLM 입출력의 안전성과 정책 준수를 저지연으로 검증할 수 있는 3B 파라미터 오픈소스 가드레일 모델을 공개했습니다.",
+    "highlights": [
+      "3B 초경량 크기로 메인 모델 앞뒤에 부담 없이 배치할 수 있는 오픈웨이트 안전 필터",
+      "Hugging Face 공개 직후 300+ 좋아요를 받으며 실전 가드레일 모델로 채택"
+    ],
+    "category": "security",
+    "tags": [
+      "Mistral AI",
+      "Shieldstral",
+      "가드레일",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/Shieldstral-1.0-3B",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-14-show-hn-ai-trains-ai",
+    "date": "2026-07-14",
+    "publishedAt": "2026-07-14T21:41:25+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "AI-Trains-AI — 강화학습으로 모델을 학습시키는 RL 에이전트",
+    "summary": "다른 AI 모델을 강화학습(RL)으로 훈련시키는 작업 자체를 강화학습으로 학습해 약 1,300달러 비용으로 구현한 오픈소스 프로젝트입니다.",
+    "highlights": [
+      "모델 학습 파이프라인을 수행하는 에이전트를 실제 RL로 훈련한 실험 및 구현체",
+      "학습 코드와 실험 구성을 GitHub에 오픈소스로 공개"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "강화학습",
+      "메타 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Danau5tin/ai-trains-ai",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48905919",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-14-show-hn-jacquard-lang",
+    "date": "2026-07-14",
+    "publishedAt": "2026-07-14T00:56:02+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Jacquard — AI가 쓰고 사람이 리뷰하는 시대의 프로그래밍 언어",
+    "summary": "코드는 AI가 작성하고 사람은 검증·리뷰에 집중하는 개발 패러다임에 맞춰 문법과 구조를 설계한 오픈소스 프로그래밍 언어입니다.",
+    "highlights": [
+      "AI 생성 코드의 의도와 구조를 사람이 빠르게 감사할 수 있도록 설계한 신규 언어",
+      "GitHub 오픈소스로 공개돼 AI 네이티브 프로그래밍 언어 실험으로 주목"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "프로그래밍 언어",
+      "코드 리뷰",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jbwinters/jacquard-lang",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48894630",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-13-show-hn-juggler",
+    "date": "2026-07-13",
+    "publishedAt": "2026-07-13T03:28:15+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Juggler — JUCE 창시자가 만든 오픈소스 GUI 코딩 에이전트",
+    "summary": "C++ 프레임워크 JUCE의 개발자가 그래픽 인터페이스로 코딩 에이전트를 지휘할 수 있게 만든 오픈소스 GUI 에이전트입니다.",
+    "highlights": [
+      "네이티브 GUI 개발 경험을 살려 에이전트 작업 흐름을 시각적으로 관리",
+      "GitHub 오픈소스로 공개돼 Show HN에서 280 포인트를 기록"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "코딩 에이전트",
+      "GUI",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/juggler-ai/juggler",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48883305",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-12-show-hn-mindwalk",
+    "date": "2026-07-12",
+    "publishedAt": "2026-07-12T14:51:32+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Mindwalk — 코드베이스 3D 지도 위에서 코딩 에이전트 세션 리플레이",
+    "summary": "코딩 에이전트가 어떤 파일을 탐색하고 수정했는지를 코드베이스 3D 맵 위에서 시각적으로 재생해 보는 오픈소스 도구입니다.",
+    "highlights": [
+      "에이전트의 파일 탐색·수정 경로를 3차원 코드 지도로 직관적 추적 및 디버깅",
+      "GitHub 오픈소스로 공개돼 에이전트 행동 가시화 도구로 호응"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "3D 시각화",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/cosmtrek/mindwalk",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48878682",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-09-openai-gpt-5-6-family",
+    "date": "2026-07-09",
+    "publishedAt": "2026-07-09T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI GPT-5.6 패밀리(Sol · Terra · Luna) 정식 출시",
+    "summary": "OpenAI가 성능·속도·비용 구간별로 Sol, Terra, Luna 네이밍 체계를 처음 도입한 GPT-5.6 라인업을 공개했습니다.",
+    "highlights": [
+      "작업 성격에 맞춰 선택할 수 있는 3단 티어(Sol·Terra·Luna)로 모델 라인업 재편",
+      "프롬프트 캐싱·도구 호출 효율 개선과 함께 ChatGPT·API 전면 적용"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-5.6",
+      "OpenAI",
+      "Sol",
+      "Terra",
+      "Luna"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "OpenAI 뉴스",
+        "url": "https://openai.com/news/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48849066",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-09-show-hn-fablecut",
+    "date": "2026-07-09",
+    "publishedAt": "2026-07-09T22:23:10+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "FableCut — AI 에이전트가 제어하는 무의존성 브라우저 영상 편집기",
+    "summary": "외부 의존성 없이 브라우저에서 동작하며 AI 에이전트가 타임라인 편집과 컷 작업을 구동할 수 있는 오픈소스 편집기입니다.",
+    "highlights": [
+      "Zero-dependency 브라우저 구조로 별도 설치 없이 영상 편집 자동화 파이프라인 구축",
+      "AI 에이전트 워크플로우와 연동되는 웹 기반 미디어 편집 도구로 GitHub 공개"
+    ],
+    "category": "media",
+    "tags": [
+      "Show HN",
+      "영상 편집",
+      "에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ronak-create/FableCut",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48845422",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-09-show-hn-colibri-glm-local",
+    "date": "2026-07-09",
+    "publishedAt": "2026-07-09T17:05:04+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Colibri — 저사양 PC에서 GLM 5.2를 돌리는 오픈소스 도구",
+    "summary": "고성능 GPU가 없는 느린 개인용 컴퓨터에서도 GLM 5.2 모델을 로컬로 실행할 수 있게 해주는 오픈소스 프로젝트입니다.",
+    "highlights": [
+      "제한된 하드웨어 자원에서 대형 오픈 모델 GLM 5.2를 구동하는 실전 경량화 구현",
+      "GitHub 오픈소스로 공개돼 Show HN에서 930+ 포인트를 기록"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "GLM 5.2",
+      "로컬 LLM",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/JustVugg/colibri",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48842459",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-09-microsoft-flint",
+    "date": "2026-07-09",
+    "publishedAt": "2026-07-09T02:46:12+09:00",
+    "vendor": "Microsoft",
+    "vendorSlug": "microsoft",
+    "title": "Microsoft Flint — AI 에이전트용 데이터 시각화 언어 공개",
+    "summary": "Microsoft가 AI 에이전트가 차트와 데이터 시각화를 간결하고 오류 없이 생성할 수 있도록 설계한 시각화 언어 Flint를 공개했습니다.",
+    "highlights": [
+      "LLM이 장황한 코드 대신 정확한 차트를 출력하도록 최적화된 선언적 시각화 문법",
+      "Show HN을 통해 공식 데모와 함께 공개돼 350 포인트를 기록"
+    ],
+    "category": "design",
+    "tags": [
+      "Microsoft",
+      "Flint",
+      "시각화",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Microsoft 오픈소스",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://microsoft.github.io/flint-chart",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48834924",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-09-openai-gpt-live",
+    "date": "2026-07-09",
+    "publishedAt": "2026-07-09T02:03:19+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI, 실시간 인터랙티브 모델 'GPT-Live' 공개",
+    "summary": "OpenAI가 끊김 없는 실시간 상호작용 경험에 초점을 맞춘 신규 제품·모델 라인업 GPT-Live를 공식 발표했습니다.",
+    "highlights": [
+      "GPT-5.6 패밀리 출시와 같은 날 공개된 실시간 응답 특화 모델",
+      "OpenAI 공식 발표를 통해 즉각적인 대화·라이브 워크플로우 지원 강조"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-Live",
+      "OpenAI",
+      "실시간 AI"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT · API",
+    "links": [
+      {
+        "label": "원문/공식",
+        "url": "https://openai.com/index/introducing-gpt-live",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48834405",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-08-show-hn-rowboat",
+    "date": "2026-07-08",
+    "publishedAt": "2026-07-08T01:10:44+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Rowboat — Claude Desktop의 오픈소스 로컬 퍼스트 대안",
+    "summary": "클라우드 종속 없이 로컬 환경 우선으로 다양한 모델과 에이전트 워크플로우를 구동할 수 있는 오픈소스 데스크톱 앱입니다.",
+    "highlights": [
+      "Claude Desktop과 유사한 사용 경험을 오픈소스·로컬 퍼스트 아키텍처로 제공",
+      "GitHub 공개 직후 Show HN에서 219 포인트를 얻으며 로컬 워크스페이스 대안으로 주목"
+    ],
+    "category": "agent",
+    "tags": [
+      "Show HN",
+      "로컬 AI",
+      "데스크톱 앱",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/rowboatlabs/rowboat",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48819808",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-07-show-hn-frugon",
+    "date": "2026-07-07",
+    "publishedAt": "2026-07-07T21:20:54+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "Frugon — 저렴한 모델로 대체 가능한 LLM 호출 분석 도구",
+    "summary": "고가 모델로 보내던 LLM 호출 중 저렴한 경량 모델로도 충분한 요청을 로컬에서 분석해 찾아주는 MIT 오픈소스 도구입니다.",
+    "highlights": [
+      "로컬 실행 및 MIT 라이선스로 실제 운영 로그를 안전하게 비용 최적화 분석",
+      "품질 손실 없이 모델 다운그레이드 가능한 호출 지점을 식별해 API 비용 절감"
+    ],
+    "category": "tool",
+    "tags": [
+      "Show HN",
+      "비용 최적화",
+      "로컬 분석",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Rodiun/frugon",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48816724",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-03-show-hn-ctx",
+    "date": "2026-07-03",
+    "publishedAt": "2026-07-03T00:58:32+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "ctx — 내 PC에 쌓인 코딩 에이전트 작업 기록 통합 검색 CLI",
+    "summary": "로컬 머신에 흩어져 저장된 다양한 코딩 에이전트 세션 히스토리를 빠르게 검색하고 재활용할 수 있는 오픈소스 도구입니다.",
+    "highlights": [
+      "이미 PC에 저장된 에이전트 대화와 문제 해결 기록을 즉시 인덱싱해 검색",
+      "과거에 AI와 함께 해결한 버그나 결정 사항을 터미널에서 손쉽게 추적"
+    ],
+    "category": "coding",
+    "tags": [
+      "Show HN",
+      "CLI",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ctxrs/ctx",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=48763462",
+        "type": "community"
+      }
+    ]
+  }
+]
