@@ -26,5 +26,5 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://ttonawasseo.pages.dev/sitemap-index.xml
-# LLM Index: https://ttonawasseo.pages.dev/llms.txt
+Sitemap: https://aitrending.nuclearbomb6518.com/sitemap-index.xml
+# LLM Index: https://aitrending.nuclearbomb6518.com/llms.txt

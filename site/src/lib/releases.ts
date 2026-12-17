@@ -74,7 +74,7 @@ export const SITE = {
   tagline: '어제도 나오고 오늘도 나오는 AI 신기능·모델·툴 타임라인',
   description:
     '과장 빼고 핵심만! 매일 쏟아지는 AI 모델, 코딩·디자인 툴, 에이전트와 오픈소스 출시 소식을 사람이 5초 만에 훑어볼 수 있게 한국어로 정리합니다.',
-  url: (import.meta.env.SITE || 'https://ttonawasseo.pages.dev').replace(/\/$/, ''),
+  url: (import.meta.env.SITE || 'https://aitrending.nuclearbomb6518.com').replace(/\/$/, ''),
 };
 
 export const CATEGORIES: Record<

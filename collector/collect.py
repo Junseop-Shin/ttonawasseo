@@ -30,7 +30,7 @@ PENDING_PATH = DATA_DIR / "drafts" / "pending.json"
 RELEASES_DIR = DATA_DIR / "releases"
 
 KST = timezone(timedelta(hours=9))
-USER_AGENT = "ttonawasseo-collector/1.0 (+https://ttonawasseo.pages.dev)"
+USER_AGENT = "ttonawasseo-collector/1.0 (+https://aitrending.nuclearbomb6518.com)"
 HTTP_TIMEOUT = 15
 
 UTM_PARAMS = {
