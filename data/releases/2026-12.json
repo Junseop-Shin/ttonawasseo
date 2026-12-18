@@ -135,6 +135,11 @@
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50940325",
         "type": "community"
+      },
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+        "type": "article"
       }
     ]
   },
@@ -510,6 +515,47 @@
     ]
   },
   {
+    "id": "2026-12-17-meta-muse-ember-1-1",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T05:31:53+09:00",
+    "vendor": "Meta",
+    "vendorSlug": "meta",
+    "title": "Meta, 초고효율 멀티모달 모델 'Muse Ember 1.1' 공개",
+    "summary": "대규모 병렬 에이전트·서브에이전트 작업에 맞춰 설계한 Meta의 초경량 멀티모달 모델로, 작업당 비용을 전작 대비 절반으로 낮췄습니다.",
+    "highlights": [
+      "100만 토큰 컨텍스트와 텍스트·이미지·오디오·비디오 네이티브 입력 지원, Terminal-Bench 4.1 54.0점 기록",
+      "Artificial Analysis 지수 41점으로 전작(36점)·Haiku 5.5(37점)를 웃돌며 저지연·고처리량 실행에 최적화",
+      "입력 $0.07·출력 $0.35(100만 토큰당, 캐시 $0.002)로 Meta Model API·OpenRouter·Google Cloud 제공"
+    ],
+    "category": "model",
+    "tags": [
+      "Muse Ember 1.1",
+      "Meta",
+      "멀티모달",
+      "에이전트 모델"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "API ($0.07/$0.35) · OpenRouter",
+    "links": [
+      {
+        "label": "공식 페이지",
+        "url": "https://dev.meta.ai/models/muse-ember",
+        "type": "official"
+      },
+      {
+        "label": "기술 블로그",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50925648",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-google-deepmind-gemini-live-duplex-1",
     "date": "2026-12-17",
     "publishedAt": "2026-12-17T05:03:38+09:00",
@@ -542,6 +588,16 @@
         "label": "AI타임스 기사",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
         "type": "article"
+      },
+      {
+        "label": "Google 공식 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50925298",
+        "type": "community"
       }
     ]
   },
@@ -732,6 +788,42 @@
         "label": "v1.4.310",
         "url": "https://github.com/stablyai/orca/releases/tag/v1.4.310",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-b8grid-parallel-agent-vcs",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T13:57:09+09:00",
+    "vendor": "B8Grid",
+    "vendorSlug": "b8grid",
+    "title": "B8Grid 오픈 베타 — 병렬 AI 코딩 에이전트 전용 소스 관리",
+    "summary": "여러 코딩 에이전트가 동시에 코드를 고칠 때 충돌을 사전에 막고 CI를 묶어 처리하는 Git 호환 코드 호스팅 플랫폼입니다.",
+    "highlights": [
+      "수정 전 코드 그래프에서 함수·심볼을 선점(Symbol Claims)해 머지 시점이 아닌 계획 단계에서 충돌 차단",
+      "필요한 코드만 압축해 넘기는 컨텍스트 팩과 여러 변경을 한 번의 CI로 묶는 랜딩 트레인(Landing Trains) 지원",
+      "MCP로 Claude Code·Codex·Cursor와 바로 연동하며 오픈 베타 기간 무료(정식 출시 후에도 에이전트 시트 과금 없음)"
+    ],
+    "category": "coding",
+    "tags": [
+      "B8Grid",
+      "코딩 에이전트",
+      "MCP",
+      "버전 관리"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "오픈 베타 무료 (Free · Pro)",
+    "links": [
+      {
+        "label": "공식 사이트",
+        "url": "https://b8grid.cloud/",
+        "type": "official"
+      },
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/b8grid",
+        "type": "community"
       }
     ]
   },
@@ -1185,6 +1277,47 @@
     ]
   },
   {
+    "id": "2026-12-12-show-hn-no-slop-ui",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T21:34:40+09:00",
+    "vendor": "Show HN",
+    "vendorSlug": "show-hn",
+    "title": "No Slop UI — AI 코딩 에이전트용 프론트엔드 디자인 스킬",
+    "summary": "Claude Code·Codex·Cursor가 대시보드나 표를 뭉개지 않도록 실전 UI 설계 규칙과 검수 체크리스트를 넣어주는 무료 스킬입니다.",
+    "highlights": [
+      "모바일·태블릿·데스크톱 화면별 핵심 작업 동선과 빈 상태·에러 상태 누락 여부를 체크리스트로 자동 점검",
+      "npx skills add 명령이나 OpenClaw로 바로 설치해 초안 작성과 기존 화면 개선 모두에 적용 가능",
+      "웹사이트에서 전후 비교 슬라이더를 공개하며 HN 221추천·댓글 146개로 실용적인 에이전트 스킬로 호응"
+    ],
+    "category": "design",
+    "tags": [
+      "No Slop UI",
+      "AI Skills",
+      "프론트엔드",
+      "Show HN"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스 · 무료 스킬",
+    "links": [
+      {
+        "label": "공식 사이트",
+        "url": "https://no-slop-ui.dev/",
+        "type": "official"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/LeoStehlik/no-slop-ui",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50865101",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-show-hn-ai-era-timeline",
     "date": "2026-12-12",
     "publishedAt": "2026-12-12T10:34:36+09:00",
@@ -1228,7 +1361,8 @@
     "summary": "고난도 추론·데이터 분석·복합 코딩을 겨냥한 OpenAI의 새 최상위 플래그십 GPT-6.3 Astra가 API에 정식 공개됐습니다.",
     "highlights": [
       "GPT-6.2 Astra 대비 복잡한 리서치·다중 파일 코딩·심층 분석 정확도 업그레이드",
-      "의료 근거 검색과 출처 인용에 특화된 'GPT-6.3 Astra Healthcare' 구성도 Responses API로 함께 출시"
+      "의료 근거 검색과 출처 인용에 특화된 'GPT-6.3 Astra Healthcare' 구성도 Responses API로 함께 출시",
+      "Terminal-Bench 4.1에서 Gemini 4 Neon·Claude Fable 5.2를 앞섰으며 Fable 대비 작업당 1/10 비용 기록"
     ],
     "category": "model",
     "tags": [
@@ -1240,6 +1374,11 @@
     "pricing": "paid",
     "pricingNote": "API · 상위 플랜",
     "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "type": "official"
+      },
       {
         "label": "OpenAI 뉴스",
         "url": "https://openai.com/news/",
