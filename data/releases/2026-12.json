@@ -242,6 +242,83 @@
     ]
   },
   {
+    "id": "2026-12-18-opencode-v2-6-0-native-rune",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T00:01:06+09:00",
+    "vendor": "OpenCode",
+    "vendorSlug": "opencode",
+    "title": "OpenCode v2.6.0 — Electron 벗고 네이티브 전환",
+    "summary": "Chromium 없이 Rust·Rune 기반으로 앱을 새로 짜 속도를 최대 100배 높이고 메모리 점유율을 40MB 수준까지 낮췄습니다.",
+    "highlights": [
+      "설치 용량 최대 40% 절감, 데스크톱과 동일한 웹 앱 제공 및 기존 v2.5.1 설정·쿠키 자동 이전",
+      "빌드 없이 순수 JS로 기능을 붙이는 GUI 플러그인과 실시간 수정 가능한 자동화 워크벤치 추가",
+      "기본 2단계 서브에이전트 위임, 탭 창 분리(Tear-out), GPT-6.3 Astra 전용 프롬프트 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "OpenCode",
+      "코딩 에이전트",
+      "Rust",
+      "오픈소스"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스",
+    "links": [
+      {
+        "label": "공식 체인지로그",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "type": "official"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/anomalyco/opencode",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50936753",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-antigravity-app-v2-42-0",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T22:00:00+09:00",
+    "vendor": "Google Antigravity",
+    "vendorSlug": "google-antigravity",
+    "title": "Antigravity v2.42 — 브라우저 요소 첨부·자동화 카드",
+    "summary": "내장 브라우저에서 찍은 화면 요소를 채팅창으로 바로 넘기고, 예약된 자동화 일정을 대화형 카드로 관리할 수 있습니다.",
+    "highlights": [
+      "내장 브라우저 피커에 'Add to Chat' 추가로 선택한 페이지 요소 맥락을 프롬프트에 즉시 첨부",
+      "채팅 내 예약 자동화 대화형 카드, 트랙패드 이미지 핀치 줌, 3단 분리(Preferences·Agent·System) 설정 도입",
+      "마켓플레이스 신규 파트너 플러그인 16종 추가 및 사내 LLM 게이트웨이 모델 선택 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "Antigravity",
+      "AGY",
+      "ADE",
+      "Google"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 · AI Pro · Ultra",
+    "links": [
+      {
+        "label": "v2.42.0 릴리즈 노트",
+        "url": "https://antigravity.google/releases?tab=hub&version=2.42.0",
+        "type": "official"
+      },
+      {
+        "label": "공식 체인지로그",
+        "url": "https://antigravity.google/changelog",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-gh-trending-hindsight-agent-memory",
     "date": "2026-12-17",
     "publishedAt": "2026-12-17T21:00:00+09:00",
@@ -699,7 +776,8 @@
     "summary": "에이전트와 자동화 시스템의 고속 판단·라우팅·분류 정확도를 한층 끌어올린 차세대 Gemini Decision 2 모델이 발표됐습니다.",
     "highlights": [
       "복잡한 분기 판단과 툴 선택 워크플로우에 최적화된 Decision 2세대 업그레이드",
-      "HN 610+ 추천을 받으며 프로덕션 에이전트 라우팅 모델로 주목"
+      "HN 610+ 추천을 받으며 프로덕션 에이전트 라우팅 모델로 주목",
+      "텍스트·이미지·오디오·영상·PDF를 밀리초 단위로 채점하며 출력 토큰 과금 없이 100만 입력 토큰당 $0.10 유지"
     ],
     "category": "model",
     "tags": [
@@ -719,6 +797,11 @@
       {
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50911482",
+        "type": "community"
+      },
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/gemini-6",
         "type": "community"
       }
     ]
@@ -993,6 +1076,42 @@
       {
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50895017",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-gradiated-grad-post-training",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T02:25:06+09:00",
+    "vendor": "Gradiated",
+    "vendorSlug": "gradiated",
+    "title": "Grad — 운영 로그로 특화 소형 모델을 만드는 오픈소스 스택",
+    "summary": "실서비스 로그를 가져와 라우팅·분류처럼 한 가지 일만 빠르고 값싸게 처리하는 소형 모델을 학습·배포하는 도구입니다.",
+    "highlights": [
+      "Langfuse·Braintrust·PostHog·HF 데이터를 불러와 100M~27B 소형 모델을 SFT·RL 레시피로 학습",
+      "학습 전 예상 비용 계산(--plan)과 터미널 실시간 손실 그래프를 제공하는 CLI 지원",
+      "로컬 실행(grad local)·Kubernetes 셀프호스팅 및 Python·TS·Go·Rust SDK 모두 오픈소스로 공개"
+    ],
+    "category": "tool",
+    "tags": [
+      "Grad",
+      "포스트트레이닝",
+      "소형 LLM",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/gradiated/grad",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50893397",
         "type": "community"
       }
     ]
