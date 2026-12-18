@@ -1,5 +1,72 @@
 [
   {
+    "id": "2026-12-19-anthropic-claude-code-v2-1-353",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T05:34:55+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Code v2.1.353 — MCP 서버 스킬 정식 출시 · 썸네일",
+    "summary": "MCP 서버에서 제공하는 스킬을 정식 지원하고, Ghostty·kitty 풀스크린 터미널에 클릭 확대 이미지 썸네일과 링크 툴팁을 넣었습니다.",
+    "highlights": [
+      "MCP 서버 스킬 정식 출시(GA) 및 앱 전용 MCP 툴을 호출하는 $.mcp.call({ asApp: true }) 옵션 추가",
+      "Ghostty·kitty 풀스크린 대화창에 이미지 썸네일·링크 호버 툴팁·손가락 포인터와 ctrl+x d 빠른 거절 단축키 도입",
+      "claude -p --output-format json에 이전 턴 응답(earlier_results)과 웹 환경 시크릿 실행(with-network-secrets) 추가"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "MCP",
+      "AI Skills",
+      "Anthropic"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Pro · Max · Ultra · API",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-google-gemini-helium",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T01:33:12+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google, 고속·고효율 에이전트 모델 'Gemini Helium' 공개",
+    "summary": "병렬 서브에이전트와 대량 자동화에 맞춰 속도·비용을 확 줄이면서 Gemini Hydrogen급 지능을 넘어선 Google의 새 모델입니다.",
+    "highlights": [
+      "기본 추론에서 출력 토큰을 40% 이상 아끼며 Hydrogen 최고 점수를 맞추고, 라이브 코딩 비용 20~30% 절감·최대 2배 가속",
+      "Artificial Analysis v5.1 55점(xhigh)·Zapier AutomationBench v1.5 52.0% 달성, 100만 토큰 컨텍스트 지원",
+      "입력 $1.50·출력 $7.50(100만 토큰당)로 Gemini API·AI Studio·Antigravity 및 Gemini 앱(Gemini Agent 기본 모델) 출시"
+    ],
+    "category": "model",
+    "tags": [
+      "Gemini Helium",
+      "Google",
+      "에이전트 모델",
+      "코딩"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Gemini 앱 · API ($1.50/$7.50)",
+    "links": [
+      {
+        "label": "Google 공식 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50953587",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-gh-trending-cinetic-v3",
     "date": "2026-12-19",
     "publishedAt": "2026-12-19T00:03:09+09:00",
@@ -63,6 +130,37 @@
         "label": "GitHub",
         "url": "https://github.com/stablyai/orca",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-openai-gpt-live-1-2",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T17:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI 'GPT-Live-1.2' 출시 — 풀듀플렉스 실시간 비디오",
+    "summary": "카메라와 스마트폰 화면을 실시간으로 보며 동시에 듣고 말하는 양방향 멀티모달 음성·영상 모델이 ChatGPT와 API에 적용됐습니다.",
+    "highlights": [
+      "기존 양방향 음성에 라이브 비디오·화면 공유를 통합해 가구 조립 안내, 외국어 표지판 번역, 앱 조작 가이드를 실시간 처리",
+      "Plus·Pro·Business·Enterprise 기본 음성 모델로 탑재(Codex 음성 포함), 무료·Go 플랜엔 경량 'GPT-Live-1.2 Quip' 제공",
+      "OpenAI API에서 한국어 포함 신규 음성 10종(총 40종)과 응답 속도를 조절하는 speech_eagerness 파라미터 지원"
+    ],
+    "category": "model",
+    "tags": [
+      "GPT-Live-1.2",
+      "OpenAI",
+      "실시간 비디오",
+      "음성 AI"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "무료(Quip) · Plus 이상 · API",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "type": "official"
       }
     ]
   },
@@ -589,6 +687,47 @@
     ]
   },
   {
+    "id": "2026-12-17-openqodex-ai-code-review",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T16:37:07+09:00",
+    "vendor": "OpenQodex",
+    "vendorSlug": "openqodex",
+    "title": "OpenQodex — 내 AI 구독으로 돌리는 오픈소스 코드 리뷰",
+    "summary": "별도 SaaS 없이 로컬이나 GitHub Actions에서 기존 ChatGPT·Claude 구독으로 독립 AI 코드 리뷰를 돌려주는 오픈소스 도구입니다.",
+    "highlights": [
+      "코드를 작성한 에이전트와 분리된 독립 리뷰어 프로세스가 푸시 전 로컬(npx openqodex init)과 CI PR을 자동 검증",
+      "Semgrep·Gitleaks 등 약 22개 로컬 정적 스캐너를 먼저 돌리고 AI가 모든 경고 항목을 빠짐없이 확인",
+      "Claude Code·Codex·Cursor·Cline·Goose와 연동되며 Apache 2.0 오픈소스로 GitHub 1,650+ 스타 기록"
+    ],
+    "category": "coding",
+    "tags": [
+      "OpenQodex",
+      "코드 리뷰",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Apache 2.0 오픈소스 · 기존 구독 활용",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/openqodex/openqodex",
+        "type": "github"
+      },
+      {
+        "label": "공식 사이트",
+        "url": "https://openqodex.com/",
+        "type": "official"
+      },
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/openqodex",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-show-hn-wisdomtable",
     "date": "2026-12-17",
     "publishedAt": "2026-12-17T08:02:25+09:00",
@@ -973,6 +1112,47 @@
       {
         "label": "Product Hunt",
         "url": "https://www.producthunt.com/products/b8grid",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-voyage-ai-ilogs-compression",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T10:42:12+09:00",
+    "vendor": "Voyage AI",
+    "vendorSlug": "voyage-ai",
+    "title": "Voyage AI 'ilogs' — LLM 기반 에이전트 로그 무손실 압축",
+    "summary": "소형 오픈 LLM과 산술 코딩을 결합해 대용량 AI 에이전트 로그를 기존 신경망 압축보다 훨씬 빠르게 12~14배 무손실 압축하는 도구입니다.",
+    "highlights": [
+      "경량 오픈 모델(Qwen3-0.6B-Base 기반)과 산술 코더로 1GB 에이전트 로그를 약 69MB(gzip 대비 3배 이상 고압축)로 무손실 압축",
+      "기존 신경망 압축의 시간·주 단위 속도를 GPU 기준 기가바이트당 수 분대로 단축(기존 고압축 신경망 대비 최대 138배 가속)",
+      "Apache 2.0 오픈소스로 공개돼 pip install ilogs로 Linux·macOS에서 바로 설치 가능(HN 200+ 추천)"
+    ],
+    "category": "tool",
+    "tags": [
+      "ilogs",
+      "Voyage AI",
+      "로그 압축",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Apache 2.0 오픈소스 · PyPI",
+    "links": [
+      {
+        "label": "공식 블로그",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+        "type": "official"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/voyage-ai/ilogs",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50913660",
         "type": "community"
       }
     ]
