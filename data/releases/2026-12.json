@@ -1,5 +1,72 @@
 [
   {
+    "id": "2026-12-19-gh-trending-cinetic-v3",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T00:03:09+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "[주간 트렌딩 +1,093★] Cinetic v3 — 코딩 에이전트용 모션 영상 스킬",
+    "summary": "Claude Code·Codex에 브리프만 주면 대본·애니메이션·음악 컷편집까지 코드로 짜서 런칭 영상을 뽑아주는 오픈소스 스킬입니다.",
+    "highlights": [
+      "브리프 한 번으로 제품 런칭·데모·설명 영상(1080p60)을 생성하고 수정 가능한 코드까지 함께 제공",
+      "npx skills add 명령과 Claude Code·Codex CLI 공식 플러그인으로 바로 설치 가능",
+      "MIT 오픈소스로 공개돼 주간 1,093★·누적 3,500+ 스타를 기록하며 코딩 에이전트 스킬로 주목"
+    ],
+    "category": "media",
+    "tags": [
+      "Cinetic",
+      "AI Skills",
+      "모션 디자인",
+      "GitHub 주간 트렌딩"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스 · Claude Code·Codex",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-orca-v1-4-314",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T23:56:00+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.314 — 워크스페이스 22배 가속 · 백그라운드 컨텍스트 압축",
+    "summary": "대형 프로젝트 워크스페이스 생성을 최대 22배 빠르게 줄이고, 에이전트 작업 중 백그라운드에서 대화를 미리 압축해 줍니다.",
+    "highlights": [
+      "macOS 및 Linux(Btrfs·XFS)에서 신규 워크스페이스 생성 최대 22배 단축·디스크 용량 약 95% 절감",
+      "Codex·Claude·Pi·OpenCode 작업 중 컨텍스트 요약을 미리 준비하는 백그라운드 압축 기능 추가",
+      "모바일 앱 새 Home·Activity 개편 및 사용량 한도 도달 시 채팅창 즉시 계정 전환 지원(GitHub 주간 +19,640★)"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "멀티 에이전트",
+      "GitHub 주간 트렌딩",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스 · BYOS",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.314",
+        "type": "github"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/stablyai/orca",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-minimax-code-open-harness",
     "date": "2026-12-18",
     "publishedAt": "2026-12-18T06:03:00+09:00",
@@ -31,6 +98,47 @@
       {
         "label": "기술 보고서 (arXiv)",
         "url": "https://arxiv.org/abs/2612.13801",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-thinking-machines-inkling-interaction",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T05:08:10+09:00",
+    "vendor": "Thinking Machines Lab",
+    "vendorSlug": "thinking-machines-lab",
+    "title": "Thinking Machines, 실시간 멀티모달 'Inkling Interaction' 공개",
+    "summary": "음성·영상·화면을 계속 보며 끼어들 타이밍을 스스로 판단하고, 대화 도중 검색·코딩·3D 제작을 병렬 처리하는 풀듀플렉스 모델입니다.",
+    "highlights": [
+      "대화를 멈추지 않고 별도 스트림으로 웹 검색·MCP 툴 호출·차트·3D 모델·웹페이지 제작을 동시 수행",
+      "화면 공유 단계별 안내, 학생 오답 즉시 개입, 진료 중 조용한 기록 등 상황별 발화·대기 자동 판단",
+      "미국 만 18세 이상 대상 웹 플레이그라운드 무료 체험(일 15회·회당 6분) 개시 및 Interaction API 대기자 접수"
+    ],
+    "category": "model",
+    "tags": [
+      "Inkling Interaction",
+      "Thinking Machines",
+      "실시간 AI",
+      "멀티모달"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "미국 무료 체험 · API 대기자 명단",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+        "type": "official"
+      },
+      {
+        "label": "플레이그라운드",
+        "url": "https://playground.thinkingmachines.ai/",
+        "type": "official"
+      },
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
         "type": "article"
       }
     ]
@@ -243,6 +351,42 @@
         "label": "Hugging Face",
         "url": "https://huggingface.co/google/embeddinggemma-biomed",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-hebbian-robotics-rua",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T00:17:01+09:00",
+    "vendor": "Hebbian Robotics",
+    "vendorSlug": "hebbian-robotics",
+    "title": "Hebbian RUA — LLM으로 로봇 팔 제어하는 오픈소스 툴킷",
+    "summary": "카메라로 주변을 보며 OpenAI·Claude·Gemini 모델로 SO-101 로봇 팔에 안전한 정형 작업을 시키는 오픈소스 런타임입니다.",
+    "highlights": [
+      "에이전트가 제출한 작업을 컴파일러가 사전 검증하고, 런타임이 실시간 센서 피드백을 대조해 안전 실행",
+      "Python·TypeScript·Rust SDK와 Rust 서버·LiveKit 카메라 연동, 주요 LLM 예제 기본 제공",
+      "YC S26 팀이 MIT 오픈소스로 공개해 컴퓨터 제어(CUA)를 물리 로봇 제어(RUA)로 확장"
+    ],
+    "category": "agent",
+    "tags": [
+      "Hebbian RUA",
+      "로봇 에이전트",
+      "오픈소스",
+      "Physical AI"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Hebbian-Robotics/rua",
+        "type": "github"
+      },
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/hebbian-rua",
+        "type": "community"
       }
     ]
   },
@@ -642,7 +786,8 @@
     "summary": "보안 취약점 탐지부터 패치 작성, 모의 해킹(레드티밍)까지 사이버 방어에 특화해 설계한 Google의 프론티어 보안 모델입니다.",
     "highlights": [
       "소프트웨어 취약점 자동 발견 및 패치 생성에 특화된 최신 보안 추론 성능",
-      "기업·기관 보안팀의 방어 및 레드티밍 워크플로우 자동화를 목표로 설계"
+      "기업·기관 보안팀의 방어 및 레드티밍 워크플로우 자동화를 목표로 설계",
+      "Chrome 보안팀 평가에서 경쟁 모델 대비 검증된 취약점 5배·신규 140건 발견 및 97%+ 고품질 패치 생성, 신뢰 파트너 전용 Fairwind Beacon 티어 제공"
     ],
     "category": "security",
     "tags": [
@@ -658,6 +803,11 @@
       {
         "label": "Google 공식 블로그",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "type": "official"
+      },
+      {
+        "label": "DeepMind 블로그",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
         "type": "official"
       }
     ]
@@ -966,6 +1116,37 @@
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50909348",
         "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-google-deepmind-lyria-4",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T03:01:30+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google DeepMind, 음악 공동 프로듀싱 모델 'Lyria 4' 출시",
+    "summary": "내 녹음이나 허밍을 바탕으로 곡 구조를 먼저 설계하고, 원하는 구간과 악기 스템만 골라 수정하는 스튜디오급 음악 모델입니다.",
+    "highlights": [
+      "생성 전 인트로·벌스·코러스·BPM·악기 구성을 타임스탬프 단위로 계획해 45초~5분 트랙 완성",
+      "직접 녹음한 보컬·리프·허밍을 앵커로 편곡하거나 특정 구간 가사 수정·악기 스템 교체·장르 전환 지원",
+      "Google Flow Music·AI Studio·Gemini API 및 Gemini 앱(AI Ultra)에 순차 배포"
+    ],
+    "category": "media",
+    "tags": [
+      "Lyria 4",
+      "음악 생성",
+      "Google DeepMind",
+      "오디오 AI"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Flow Music · AI Studio · API · Ultra",
+    "links": [
+      {
+        "label": "DeepMind 블로그",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "type": "official"
       }
     ]
   },
