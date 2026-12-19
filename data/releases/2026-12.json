@@ -1,5 +1,98 @@
 [
   {
+    "id": "2026-12-19-noetra-frontia-llm",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T19:51:57+09:00",
+    "vendor": "Noetra",
+    "vendorSlug": "noetra",
+    "title": "Noetra, 일본 독자 LLM 2종(110B·226B) 공개",
+    "summary": "일본 경제산업성·NEDO의 프론티어 프로젝트 첫 성과로 1100억·2260억 매개변수 대형언어모델 2종이 나왔습니다.",
+    "highlights": [
+      "소니·소프트뱅크·NEC·혼다 등이 참여한 일본 노에트라(Noetra)가 착수 5개월 만에 첫 LLM 2종 공개",
+      "110B·226B 매개변수 구성으로 자체 종합 평가에서 오픈AI GPT-OSS와 알리바바 큐원3를 앞섰다고 발표"
+    ],
+    "category": "model",
+    "tags": [
+      "Noetra",
+      "LLM",
+      "일본 AI"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "기업·연구용",
+    "links": [
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-openai-chatgpt-skydive-windows",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T08:04:08+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "ChatGPT Windows 앱에도 'Skydive' 음성 제어 출시",
+    "summary": "macOS에 이어 Windows용 ChatGPT 데스크톱 앱에서도 Skydive 음성 제어 모드를 쓸 수 있고 저렴한 요금제로도 확대됩니다.",
+    "highlights": [
+      "Windows용 ChatGPT 데스크톱 앱에 컴퓨터를 음성으로 제어하는 Skydive 모드 지원 추가",
+      "기존 Pro 요금제 전용에서 더 저렴한 ChatGPT 요금제 이용자까지 임시로 사용 범위 확대"
+    ],
+    "category": "agent",
+    "tags": [
+      "ChatGPT",
+      "Skydive",
+      "OpenAI",
+      "음성 제어"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "유료 플랜 중심 (확대 적용)",
+    "links": [
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-meta-muse-glimmer-1-5",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T06:24:54+09:00",
+    "vendor": "Meta",
+    "vendorSlug": "meta",
+    "title": "Meta, 새 AI 모델 'Muse Glimmer 1.5' 공개",
+    "summary": "Meta가 개발자 포털을 통해 Muse 시리즈의 최신 모델 Muse Glimmer 1.5를 공개해 HN에서 큰 관심을 모았습니다.",
+    "highlights": [
+      "Meta AI 개발자 사이트(dev.meta.ai)에 Muse Glimmer 1.5 모델 페이지 정식 공개",
+      "Hacker News에서 343점·댓글 106개를 기록하며 커뮤니티 주목"
+    ],
+    "category": "model",
+    "tags": [
+      "Meta",
+      "Muse Glimmer 1.5",
+      "AI 모델"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "Meta AI 개발자 포털",
+    "links": [
+      {
+        "label": "공식 페이지",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50957517",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-anthropic-claude-code-v2-1-353",
     "date": "2026-12-19",
     "publishedAt": "2026-12-19T05:34:55+09:00",
@@ -161,6 +254,11 @@
         "label": "공식 발표",
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "type": "official"
+      },
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
+        "type": "article"
       }
     ]
   },
@@ -449,6 +547,35 @@
         "label": "Hugging Face",
         "url": "https://huggingface.co/google/embeddinggemma-biomed",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-sprocket-hardware-agent",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T01:57:41+09:00",
+    "vendor": "Sprocket",
+    "vendorSlug": "sprocket",
+    "title": "Sprocket — 하드웨어 제품 개발용 AI 에이전트",
+    "summary": "하드웨어 제품 설계와 제작 과정을 돕는 전용 AI 에이전트 Sprocket이 Product Hunt에 출시됐습니다.",
+    "highlights": [
+      "소프트웨어가 아닌 물리적 하드웨어 제품 개발 워크플로우에 특화된 AI 에이전트",
+      "Product Hunt AI 카테고리에 신규 등록"
+    ],
+    "category": "agent",
+    "tags": [
+      "Sprocket",
+      "하드웨어",
+      "AI 에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/sprocket-2",
+        "type": "article"
       }
     ]
   },
@@ -916,6 +1043,35 @@
     ]
   },
   {
+    "id": "2026-12-17-mao-multi-agent-coding",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T01:06:52+09:00",
+    "vendor": "MAO",
+    "vendorSlug": "mao",
+    "title": "MAO — 멀티 에이전트 코딩 데스크톱 앱",
+    "summary": "여러 코딩 에이전트를 한 화면에서 오케스트레이션하며 개발할 수 있는 데스크톱 앱 MAO가 공개됐습니다.",
+    "highlights": [
+      "멀티 에이전트 코딩(Multi-Agentic Orchestration) 작업에 맞춘 전용 데스크톱 앱",
+      "Product Hunt AI 카테고리에 신규 출시"
+    ],
+    "category": "coding",
+    "tags": [
+      "MAO",
+      "멀티 에이전트",
+      "코딩 툴"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "데스크톱 앱",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
+        "type": "article"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-google-gemini-titanium",
     "date": "2026-12-17",
     "publishedAt": "2026-12-17T01:00:00+09:00",
@@ -948,6 +1104,36 @@
         "label": "DeepMind 블로그",
         "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
         "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-tandem-for-mac",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T23:28:30+09:00",
+    "vendor": "Tandem",
+    "vendorSlug": "tandem",
+    "title": "Tandem for Mac — 오픈소스 맥용 음성 에이전트",
+    "summary": "OpenAI Skydive의 오픈소스 대안으로, Mac에서 음성으로 작업을 지시할 수 있는 무료 음성 에이전트입니다.",
+    "highlights": [
+      "OpenAI Skydive를 대체하는 오픈소스 맥용 음성 에이전트",
+      "Product Hunt AI 카테고리에 공개"
+    ],
+    "category": "agent",
+    "tags": [
+      "Tandem",
+      "음성 에이전트",
+      "오픈소스",
+      "Mac"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/tandem-for-mac",
+        "type": "article"
       }
     ]
   },
@@ -1358,6 +1544,41 @@
         "label": "Google 공식 블로그",
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
         "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-openai-chatgpt-shared-limits",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T01:30:49+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "ChatGPT, Chat·Work·Codex 사용량 한도 통합",
+    "summary": "OpenAI가 ChatGPT 릴리즈 노트를 통해 Chat, Work, Codex 세 기능의 사용량 한도를 하나로 합쳤다고 공지했습니다.",
+    "highlights": [
+      "ChatGPT 내 Chat, Work, Codex가 별도 한도가 아닌 통합 사용량 한도를 공유하도록 변경",
+      "Hacker News에서 160점·댓글 109개로 개발자·사용자 토론 이어짐"
+    ],
+    "category": "tool",
+    "tags": [
+      "ChatGPT",
+      "Codex",
+      "OpenAI",
+      "사용량 한도"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT 전 플랜",
+    "links": [
+      {
+        "label": "릴리즈 노트",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50906936",
+        "type": "community"
       }
     ]
   },
