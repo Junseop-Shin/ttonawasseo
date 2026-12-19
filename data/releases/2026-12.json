@@ -190,6 +190,36 @@
     ]
   },
   {
+    "id": "2026-12-19-orca-android-v0-0-79",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T00:04:37+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca 안드로이드 v0.0.79 — 채팅창 에이전트 전환 · 봇 @멘션",
+    "summary": "모바일 채팅 입력창에서 에이전트·모델을 바로 바꾸고 @멘션으로 봇을 호출할 수 있습니다.",
+    "highlights": [
+      "채팅 옵션 시트에서 다음 메시지에 쓸 에이전트·모델·추론 강도를 즉시 전환",
+      "채팅 및 아이템 댓글에서 @ 입력으로 봇 멘션 지원(최근 멘션 봇 우선 표시)"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "Android",
+      "에이전트",
+      "모바일"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료·유료 플랜",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.79",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-gh-trending-cinetic-v3",
     "date": "2026-12-19",
     "publishedAt": "2026-12-19T00:03:09+09:00",
@@ -1807,6 +1837,35 @@
     ]
   },
   {
+    "id": "2026-12-15-google-deepmind-gemini-decision-2",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T18:55:26+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google DeepMind, 프론티어 의사결정 모델 'Gemini Decision 2' 공개",
+    "summary": "Google DeepMind가 복잡한 추론과 의사결정에 특화된 차세대 프론티어 모델 Gemini Decision 2를 발표했습니다.",
+    "highlights": [
+      "Google DeepMind의 프론티어 의사결정 특화 모델 Gemini Decision 2 공식 공개",
+      "복잡한 상황 판단과 에이전트 의사결정 워크플로우에 맞춘 차세대 모델"
+    ],
+    "category": "model",
+    "tags": [
+      "Google DeepMind",
+      "Gemini Decision 2",
+      "AI 모델"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "DeepMind 공식 발표",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-antigravity-app-v2-41-1",
     "date": "2026-12-15",
     "publishedAt": "2026-12-15T18:00:00+09:00",
@@ -1839,6 +1898,37 @@
         "label": "v2.41.1 릴리즈 노트",
         "url": "https://antigravity.google/releases?tab=hub&version=2.41.1",
         "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-anthropic-claude-code-v2-1-347",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T04:55:28+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Code v2.1.347 — /eval-builder 베타 및 안전장치 강화",
+    "summary": "과거 PR로 코드 리뷰 규칙을 검증하는 /eval-builder 베타와 위험한 rm 명령 차단 기능이 추가됐습니다.",
+    "highlights": [
+      "유료 플랜 대상 /eval-builder 베타 추가 — 과거 PR에 /code-review를 테스트해 REVIEW.md 효과 검증",
+      "auto 모드에서 차단된 명령을 터미널에서 단축키(ctrl+x y/o)로 즉시 허용 가능",
+      "macOS·Linux·WSL에서 홈 폴더·전체 디스크·시스템 상위 폴더 rm 실행 차단"
+    ],
+    "category": "coding",
+    "tags": [
+      "Claude Code",
+      "Anthropic",
+      "코드리뷰",
+      "CLI"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "유료 플랜(/eval-builder)",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+        "type": "github"
       }
     ]
   },
@@ -1944,6 +2034,37 @@
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50893169",
         "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-orca-v1-4-309",
+    "date": "2026-12-14",
+    "publishedAt": "2026-12-14T08:45:34+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.309 — 에디터 코드 탐색·Vim 모드 및 모바일 채팅 개선",
+    "summary": "내장 에디터에 정의 이동·참조 찾기·Vim 모드가 추가되고 모바일 채팅 가독성과 Antigravity 연동이 개선됐습니다.",
+    "highlights": [
+      "에디터에 별도 설정 없이 정의 이동(Go to Definition)·참조 찾기·호버 정보와 선택형 Vim 모드 지원",
+      "Antigravity agy 1.5 로그인 인식 및 Gemini API 키 과금 여부 표시",
+      "모바일 채팅 텍스트 확대 및 본인 메시지 롱프레스 메뉴 추가"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "에디터",
+      "Vim",
+      "모바일"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료·유료 플랜",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.309",
+        "type": "github"
       }
     ]
   },
