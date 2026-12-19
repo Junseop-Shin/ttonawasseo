@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-20-google-gemini-skills",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T06:03:03+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google, Gemini API·에이전트용 공식 스킬 모음 공개",
+    "summary": "Gemini API와 SDK, 모델·에이전트 상호작용을 돕는 공식 스킬 저장소가 GitHub 주간 트렌딩에 올랐습니다.",
+    "highlights": [
+      "Gemini API 및 SDK 활용과 에이전트 워크플로우를 위한 공식 스킬 세트 제공",
+      "GitHub 주간 스타 +1,173개를 기록하며 개발자 커뮤니티에서 빠른 주목"
+    ],
+    "category": "agent",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Skills",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-orca-mobile-android-v0-0-81",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T02:49:34+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca Mobile Android v0.0.81, 봇 폴더 그룹화 지원",
+    "summary": "데스크톱 사이드바의 봇 폴더 구조를 모바일 홈 화면에도 그대로 반영하고 긴 채팅 스크롤 성능을 개선했습니다.",
+    "highlights": [
+      "데스크톱 사이드바와 동일한 폴더 기준으로 홈 화면 봇 그룹화 지원",
+      "파일 끝 줄바꿈 추가·삭제 여부를 리뷰 디프에서 명확히 표시",
+      "긴 채팅 및 대용량 디프 스크롤 시 렌더링 부하 감소"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "Android",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "모바일 앱 업데이트",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.81",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-orca-v1-4-315",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T00:08:13+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.315, 봇 폴더 정리 및 비디오 노트 전송 추가",
+    "summary": "봇과 그룹 채팅을 폴더로 묶어 관리하고, 일시정지한 영상에 메모를 남겨 에이전트에게 바로 보낼 수 있습니다.",
+    "highlights": [
+      "사이드바에 새 폴더를 만들어 봇과 그룹 채팅을 깔끔하게 분류하는 Bot Folders 도입",
+      "일시정지된 비디오에 마크업과 노트를 달아 에이전트에게 즉시 전달 가능",
+      "에이전트 작업 중에도 대기열에 쌓인 메시지를 한꺼번에 전송하는 기능 추가"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "봇 폴더",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "데스크톱 앱",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.315",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-noetra-frontia-llm",
     "date": "2026-12-19",
     "publishedAt": "2026-12-19T19:51:57+09:00",
