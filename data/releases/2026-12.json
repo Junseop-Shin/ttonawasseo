@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026-12-21-deepseek-3fs",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T03:22:56+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek 3FS — AI 학습·추론용 고성능 분산 파일 시스템 공개",
+    "summary": "AI 학습과 추론 워크로드의 병목을 줄여주는 고성능 분산 파일 시스템을 오픈소스로 공개했습니다.",
+    "highlights": [
+      "AI 학습·추론 워크로드에 최적화된 고성능 분산 파일 시스템",
+      "GitHub 1.1만★ 이상을 기록하며 Hacker News AI 톱에 올라 주목",
+      "MIT 라이선스 오픈소스로 공개되어 누구나 도입 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "DeepSeek",
+      "3FS",
+      "분산파일시스템",
+      "AI인프라"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/deepseek-ai/3fs",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50979897",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-21-mattpocock-skills",
     "date": "2026-12-21",
     "publishedAt": "2026-12-21T00:03:18+09:00",
