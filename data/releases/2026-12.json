@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-20-google-embeddinggemma-biomedicine",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T19:37:52+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "구글, 생물의학 특화 온디바이스 모델 '임베딩젬마' 공개",
+    "summary": "스마트폰에서 외부 서버 전송 없이 의료 영상과 진료 기록을 통합 검색할 수 있는 생물의학 특화 오픈 모델이 나왔습니다.",
+    "highlights": [
+      "기존 소형 멀티모달 임베딩 모델 '임베딩젬마 2'를 생물의학 분야로 확장",
+      "환자 정보를 기기 밖으로 보내지 않고 유사 사례와 의료 지침 검색 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Google",
+      "EmbeddingGemma",
+      "온디바이스",
+      "의료 AI"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈 모델",
+    "links": [
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218655",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-meta-muse-interests",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T19:28:42+09:00",
+    "vendor": "Meta",
+    "vendorSlug": "meta",
+    "title": "메타, AI 비서 '뮤즈' 대화 기반 광고 연동 기능 도입",
+    "summary": "개인용 AI 에이전트 '뮤즈'와의 대화에서 파악한 관심사와 구매 성향을 페이스북·인스타그램 광고에 활용하는 '인터레스트' 기능이 추가됐습니다.",
+    "highlights": [
+      "대화 내용을 바탕으로 관심사와 구매 선호도를 요약해 SNS 광고 타기팅에 반영",
+      "기존 SNS 계정 연결 신규 이용자에게는 기본 적용되며 이전 대화까지 분석 포함"
+    ],
+    "category": "agent",
+    "tags": [
+      "Meta",
+      "Muse",
+      "에이전트",
+      "광고"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 (광고 연동)",
+    "links": [
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
+        "type": "article"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-google-gemini-skills",
     "date": "2026-12-20",
     "publishedAt": "2026-12-20T06:03:03+09:00",
