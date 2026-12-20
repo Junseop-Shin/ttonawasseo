@@ -1,5 +1,93 @@
 [
   {
+    "id": "2026-12-20-google-finance-ios",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T18:00:00+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google, AI 인사이트 탑재한 Google Finance iOS 앱 출시",
+    "summary": "실시간 시장 데이터와 포트폴리오 추적에 AI 즉각 분석을 결합한 iOS 전용 금융 앱을 선보였다.",
+    "highlights": [
+      "실시간 주가·시장 데이터 및 개인 포트폴리오 추적 지원",
+      "종목·시장 흐름에 대한 즉각적인 AI 인사이트 제공"
+    ],
+    "category": "tool",
+    "tags": [
+      "Google",
+      "iOS",
+      "금융AI"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 앱",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-perplexity-hydra-1-flash",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T18:00:00+09:00",
+    "vendor": "Perplexity",
+    "vendorSlug": "perplexity",
+    "title": "Perplexity, 다중 에이전트 연구용 오픈 모델 Hydra 1 Flash 공개",
+    "summary": "여러 AI 에이전트가 검색과 코드 실행을 분담해 복잡한 리서치를 수행하는 321B 오픈웨이트 모델을 공개했다.",
+    "highlights": [
+      "GLM-5.3 플래시(321B) 기반 대규모 강화학습 적용",
+      "다중 에이전트가 웹 검색·코드 실행 작업을 협업 처리",
+      "연구용 오픈웨이트로 공개"
+    ],
+    "category": "model",
+    "tags": [
+      "Perplexity",
+      "오픈웨이트",
+      "멀티에이전트"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "오픈웨이트",
+    "links": [
+      {
+        "label": "관련 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-tarry-pc-assistant",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T18:00:00+09:00",
+    "vendor": "Tarry",
+    "vendorSlug": "tarry",
+    "title": "Tarry, 내 PC에서 로컬로 실행되는 AI 개인 비서 공개",
+    "summary": "클라우드 대신 사용자 PC에서 직접 AI를 구동해 프라이버시를 지키는 개인 비서 툴이 나왔다.",
+    "highlights": [
+      "외부 서버 전송 없이 로컬 PC 환경에서 AI 모델 실행",
+      "개인 데이터 보호에 초점을 맞춘 데스크톱 비서"
+    ],
+    "category": "tool",
+    "tags": [
+      "로컬AI",
+      "개인비서",
+      "ProductHunt"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "로컬 실행",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/tarry",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-google-embeddinggemma-biomedicine",
     "date": "2026-12-20",
     "publishedAt": "2026-12-20T19:37:52+09:00",
