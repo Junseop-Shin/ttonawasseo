@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-22-fastrepl-anarlog",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T00:03:18+09:00",
+    "vendor": "fastrepl",
+    "vendorSlug": "fastrepl",
+    "title": "Anarlog — 로컬 우선 오픈소스 AI 회의록 메모장",
+    "summary": "봇을 회의에 초대하지 않고 내 PC의 SQLite에 회의 내용을 저장·정리하는 Rust 기반 오픈소스 AI 메모장입니다.",
+    "highlights": [
+      "외부 봇 없이 로컬 환경에서 동작하는 프라이버시 중심 AI 회의 노트(Granola 대안)",
+      "로컬 SQLite 저장 및 BYOK(본인 API 키 사용) 지원",
+      "Rust/GPUI 네이티브 앱으로 GitHub 주간 스타 +1,326개 기록"
+    ],
+    "category": "tool",
+    "tags": [
+      "오픈소스",
+      "AI회의록",
+      "로컬AI",
+      "Rust"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fastrepl/anarlog",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-openai-voyager",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T23:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI, 차세대 AI 연구·기업용 프로그램 Voyager 공개",
+    "summary": "기업과 연구자가 차세대 AI 역량을 활용해 난제를 해결할 수 있도록 지원하는 신규 프로그램 OpenAI Voyager를 발표했습니다.",
+    "highlights": [
+      "기업 및 연구자에게 차세대 AI 기능에 대한 우선 접근권 제공",
+      "기존에 해결하기 어려웠던 장기 난제 돌파를 목표로 설계된 프로그램"
+    ],
+    "category": "model",
+    "tags": [
+      "OpenAI",
+      "Voyager",
+      "AI연구"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "기업·연구자 프로그램",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://openai.com/index/voyager",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-21-voithru-madlen",
     "date": "2026-12-21",
     "publishedAt": "2026-12-21T20:44:01+09:00",
