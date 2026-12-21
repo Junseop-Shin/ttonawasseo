@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-21-voithru-madlen",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T20:44:01+09:00",
+    "vendor": "보이스루",
+    "vendorSlug": "voithru",
+    "title": "보이스루, AI 캐릭터챗 '매들랭' 한·일 동시 출시",
+    "summary": "캐릭터와의 대화로 이야기 전개와 결말을 바꿀 수 있는 웹 기반 AI 캐릭터챗 서비스 '매들랭'을 한국과 일본에 출시했습니다.",
+    "highlights": [
+      "대화가 진행될수록 새로운 사건과 인물이 등장하며 세계관이 확장되는 인터랙티브 서사",
+      "장면별 기록을 저장하는 '다이어리'로 장시간 대화에서도 맥락 유지",
+      "본편과 별개로 같은 캐릭터와 다른 설정으로 대화하는 '오프더레코드' 모드 지원"
+    ],
+    "category": "tool",
+    "tags": [
+      "보이스루",
+      "매들랭",
+      "AI캐릭터챗"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "웹 서비스",
+    "links": [
+      {
+        "label": "관련 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218673",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-konantech-embedding-21",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T20:43:40+09:00",
+    "vendor": "코난테크놀로지",
+    "vendorSlug": "konantech",
+    "title": "코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개",
+    "summary": "텍스트 질의로 문서와 이미지까지 검색할 수 있는 1.55B 규모의 다국어 멀티모달 임베딩 모델 '코난 임베딩 21'을 공개했습니다.",
+    "highlights": [
+      "15억 5,000만(1.55B) 매개변수 경량 모델로 최대 3만 2,768토큰 문서 처리",
+      "텍스트 질의로 텍스트와 문서 페이지 이미지 등을 함께 검색하는 멀티모달 RAG 지원",
+      "허깅페이스에 공개되어 누구나 내려받아 활용 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "코난테크놀로지",
+      "임베딩",
+      "멀티모달",
+      "RAG"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "Hugging Face 공개",
+    "links": [
+      {
+        "label": "관련 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218672",
+        "type": "article"
+      }
+    ]
+  },
+  {
     "id": "2026-12-21-deepseek-3fs",
     "date": "2026-12-21",
     "publishedAt": "2026-12-21T03:22:56+09:00",
