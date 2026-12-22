@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-23-amazon-instinct-ai-shopping",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T02:47:31+09:00",
+    "vendor": "Amazon",
+    "vendorSlug": "amazon",
+    "title": "아마존, 외부 AI 에이전트 ‘인스팅트’에 상품 검색 첫 허용",
+    "summary": "외부 AI 에이전트의 접근을 막아오던 아마존이 개인용 AI 비서 인스팅트와 제휴해 상품 검색과 추천을 열었습니다.",
+    "highlights": [
+      "문자·전화로 쇼핑·예약을 돕는 AI 에이전트 인스팅트에서 아마존 상품 검색·추천 지원",
+      "상품 탐색은 외부 AI가 맡고 실제 구매와 결제는 아마존 플랫폼에서 진행"
+    ],
+    "category": "agent",
+    "tags": [
+      "Amazon",
+      "AI에이전트",
+      "쇼핑",
+      "인스팅트"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "아마존 제휴 서비스",
+    "links": [
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218748",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-anthropic-claude-3d-builds",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T02:43:33+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "클로드 3D 빌즈 — 대화만으로 3D 물체 설계·제작",
+    "summary": "CAD 지식 없이도 자연어 대화로 3D 물체를 설계하고 물리 시뮬레이션과 3D 프린팅 파일까지 만드는 기능입니다.",
+    "highlights": [
+      "자연어 설명이나 사진·스케치·기존 CAD 파일 입력으로 3D 모델 생성 및 수정",
+      "물리 시뮬레이션과 3D 프린팅용 실제 제작 파일 출력까지 한 번에 지원"
+    ],
+    "category": "design",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "3D설계",
+      "아티팩트"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "클로드 아티팩트 베타",
+    "links": [
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-mistral-voxtral-3-1",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T02:37:26+09:00",
+    "vendor": "Mistral",
+    "vendorSlug": "mistral",
+    "title": "미스트랄, 음성 모델 ‘복스트랄 3.1’ 4종 공개 프리뷰",
+    "summary": "54개 언어 음성 인식과 고품질 음성 생성을 일레븐랩스 대비 약 6분의 1 가격에 제공하는 음성 모델군입니다.",
+    "highlights": [
+      "복스트랄 스몰·미니 트랜스크라이브 3.1: 54개 언어 지원 및 다자간 대화 화자 분리",
+      "음성 생성 모델 포함 총 4종 공개 프리뷰, 기존 가격 유지로 가성비 강화"
+    ],
+    "category": "media",
+    "tags": [
+      "Mistral",
+      "Voxtral",
+      "음성AI",
+      "STT"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "API 공개 프리뷰",
+    "links": [
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218768",
+        "type": "article"
+      }
+    ]
+  },
+  {
     "id": "2026-12-22-openai-gpt-6-2-cyber",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T20:42:08+09:00",
@@ -27,6 +117,36 @@
         "label": "AI타임스 기사",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218734",
         "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-producthunt-prohostings",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T16:25:54+09:00",
+    "vendor": "Prohostings",
+    "vendorSlug": "prohostings",
+    "title": "Prohostings — 에어비앤비·단기임대용 AI 코호스트",
+    "summary": "에어비앤비와 단기 임대 숙소 호스트의 게스트 응대와 운영을 대신 처리해 주는 가상 AI 코호스트 툴입니다.",
+    "highlights": [
+      "숙소별 맞춤 게스트 문의 자동 응대 및 체크인·운영 지원",
+      "Product Hunt AI 카테고리 신규 등록"
+    ],
+    "category": "tool",
+    "tags": [
+      "Prohostings",
+      "에어비앤비",
+      "AI비서",
+      "ProductHunt"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 등록",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/prohostings",
+        "type": "official"
       }
     ]
   },
@@ -618,6 +738,37 @@
       {
         "label": "GitHub 릴리즈",
         "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.81",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-orca-android-v0-0-80",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T00:47:06+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca Android v0.0.80 — 모바일 채팅 성능 개선·일괄 전송",
+    "summary": "안드로이드 앱에서 긴 채팅 스크롤과 대용량 디프의 메모리 사용량을 줄이고, 에이전트 작업 중 대기 메시지 일괄 전송을 지원합니다.",
+    "highlights": [
+      "긴 채팅 스크롤 및 스트리밍 응답 부드러워지고 대용량 디프 메모리 사용량 감소",
+      "에이전트가 작업 중일 때도 대기 중인 메시지를 한 번에 모두 전송 가능",
+      "폰 페어링과 첫 봇 설정 UI를 작은 화면에 맞춰 개선"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "Android",
+      "모바일앱",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "모바일 앱 업데이트",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.80",
         "type": "github"
       }
     ]
