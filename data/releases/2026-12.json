@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-23-openai-chatgpt-financial-services-gpt-6-3-astra",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T04:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "금융용 ChatGPT, GPT-6.3 Astra 탑재로 대폭 강화",
+    "summary": "금융 특화 ChatGPT에 GPT-6.3 Astra를 적용해 금융 추론, 기업 스크리닝, 데이터 검색 기능을 한층 높였습니다.",
+    "highlights": [
+      "GPT-6.3 Astra 기반의 고도화된 금융 추론 및 금융 검색 기능 제공",
+      "기업 스크리닝 도구 추가 및 활용 가능한 금융 데이터 범위 확대"
+    ],
+    "category": "model",
+    "tags": [
+      "OpenAI",
+      "GPT-6.3",
+      "ChatGPT",
+      "금융AI"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "금융 서비스용 ChatGPT",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-hexstrike-ai-mcp",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T06:03:05+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "HexStrike AI — 150여 개 보안 툴을 다루는 MCP 서버",
+    "summary": "Claude나 GPT 같은 AI 에이전트가 150개 이상의 사이버보안 도구를 자율 실행해 모의해킹과 취약점 탐지를 수행합니다.",
+    "highlights": [
+      "주간 스타 +1,794개를 기록한 오픈소스 보안 자동화 MCP 서버",
+      "모의해킹, 취약점 탐지, 버그 바운티 자동화 등 실전 보안 연구 지원"
+    ],
+    "category": "security",
+    "tags": [
+      "MCP",
+      "사이버보안",
+      "모의해킹",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub 저장소",
+        "url": "https://github.com/0x4m4/hexstrike-ai",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-vibe-trading-agent",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T06:03:05+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "Vibe-Trading — 개인용 AI 트레이딩 에이전트",
+    "summary": "홍콩대 연구실(HKUDS)에서 공개한 개인용 AI 트레이딩 에이전트로 주간 스타 1,450여 개를 모았습니다.",
+    "highlights": [
+      "주간 스타 +1,452개를 기록한 오픈소스 개인 트레이딩 에이전트",
+      "시장 분석부터 매매 전략 실행까지 지원하는 에이전트 워크플로우 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "AI에이전트",
+      "트레이딩",
+      "HKUDS",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub 저장소",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-23-google-deepmind-agent-security-oversight",
     "date": "2026-12-23",
     "publishedAt": "2026-12-22T23:02:46+09:00",
