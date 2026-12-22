@@ -1,5 +1,97 @@
 [
   {
+    "id": "2026-12-22-openai-gpt-6-2-cyber",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T20:42:08+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI, 사이버 보안 특화 모델 GPT-6.2 Cyber 출시",
+    "summary": "소프트웨어·펌웨어의 보안 취약점 발견부터 수정, 검증까지 자율적으로 수행하는 보안 특화 모델입니다.",
+    "highlights": [
+      "소스 코드가 없는 소프트웨어와 펌웨어까지 분석해 직접 패치 수행",
+      "보안 평가 ExploitBench Plus에서 82.7% 기록",
+      "검증된 보안 전문가 및 기업 대상으로 제한적 제공 시작"
+    ],
+    "category": "security",
+    "tags": [
+      "OpenAI",
+      "GPT-6.2",
+      "사이버보안",
+      "취약점분석"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "검증된 보안 전문가·기업 제한 제공",
+    "links": [
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218734",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-deepseek-3fs",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T12:03:28+09:00",
+    "vendor": "DeepSeek",
+    "vendorSlug": "deepseek",
+    "title": "DeepSeek 3FS — AI 학습·추론용 고성능 분산 파일 시스템",
+    "summary": "대규모 AI 학습과 추론 워크로드의 데이터 병목을 해결하기 위해 설계된 고성능 분산 파일 시스템입니다.",
+    "highlights": [
+      "AI 학습·추론 환경에 최적화된 고대역폭 분산 스토리지 아키텍처",
+      "GitHub 주간 트렌딩 +830스타를 기록하며 오픈소스로 주목"
+    ],
+    "category": "tool",
+    "tags": [
+      "DeepSeek",
+      "오픈소스",
+      "분산스토리지",
+      "AI인프라"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-orca-v1-4-318",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T11:42:58+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.318 — 모바일 채팅 개편·쿼터 리셋 자동 전송",
+    "summary": "모바일 채팅 UI를 읽기 쉽게 개편하고, 쿼터가 리셋되면 대기 중이던 봇 메시지를 즉시 전송합니다.",
+    "highlights": [
+      "모바일 채팅 타이포그래피·레이아웃 개편 및 턴 종료 시 변경 파일 카드 표시",
+      "쿼터 리셋 시 대기 중인 봇 메시지 자동 전송 및 태스크 폴더 내 저장소 선택 지원",
+      "Find in Files 정규식 look-around·역참조 및 Telegram·Feishu/Lark 봇 도구 추가"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "에이전트",
+      "모바일채팅",
+      "개발도구"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "데스크톱·모바일 앱",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.318",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-22-anthropic-claude-5-6",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T04:35:06+09:00",
@@ -37,6 +129,11 @@
         "label": "The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
         "type": "article"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50999227",
+        "type": "community"
       }
     ]
   },
