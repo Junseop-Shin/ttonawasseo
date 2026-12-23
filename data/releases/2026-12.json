@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-24-hn-lab-sentiment",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T02:46:50+09:00",
+    "vendor": "Community",
+    "vendorSlug": "community",
+    "title": "HN Lab Sentiment — AI 연구소·모델 해커뉴스 여론 추적기",
+    "summary": "OpenAI, Anthropic, Google 등 주요 AI 연구소와 모델에 대한 Hacker News 커뮤니티의 실시간 감성·여론 변화를 추적해 보여줍니다.",
+    "highlights": [
+      "HN 게시글·댓글 데이터를 기반으로 주요 AI 랩과 모델별 호감도 추이 시각화",
+      "모델 출시나 이슈 발생 시 개발자 커뮤니티의 반응 변화를 한눈에 비교"
+    ],
+    "category": "tool",
+    "tags": [
+      "HackerNews",
+      "여론분석",
+      "AI모델",
+      "트렌드"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료 웹 툴",
+    "links": [
+      {
+        "label": "웹사이트",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51026332",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-agentic-awesome-skills",
     "date": "2026-12-24",
     "publishedAt": "2026-12-24T00:03:44+09:00",
