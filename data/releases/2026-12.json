@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-23-moonshot-kimi-k3-2-flash",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T18:00:00+09:00",
+    "vendor": "Moonshot AI",
+    "vendorSlug": "moonshot-ai",
+    "title": "문샷 AI, 출력 가격 8분의 1 ‘키미 K3.2 플래시’ 출시",
+    "summary": "플래그십급 지능 지수를 유지하면서 토큰당 출력 가격을 8분의 1로 낮춘 고속·저비용 모델입니다.",
+    "highlights": [
+      "100만 토큰 컨텍스트 창과 이미지·동영상 멀티모달 입력 지원",
+      "문서 처리, 정보 추출, 코딩, 브라우저 자동화 등 빠른 응답 작업에 최적화"
+    ],
+    "category": "model",
+    "tags": [
+      "MoonshotAI",
+      "Kimi",
+      "멀티모달",
+      "경량모델"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "API 종량제 (출력가 1/8)",
+    "links": [
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218816",
+        "type": "article"
+      }
+    ]
+  },
+  {
     "id": "2026-12-23-openai-codex-cli-v0-180-0",
     "date": "2026-12-23",
     "publishedAt": "2026-12-23T10:49:09+09:00",
@@ -267,6 +297,11 @@
         "label": "공식 발표",
         "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
         "type": "official"
+      },
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+        "type": "article"
       }
     ]
   },
