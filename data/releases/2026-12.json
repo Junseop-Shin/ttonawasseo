@@ -1,5 +1,98 @@
 [
   {
+    "id": "2026-12-24-agentic-awesome-skills",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T00:03:44+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github-trending",
+    "title": "agentic-awesome-skills — 에이전트 스킬 3,900여 개 모음",
+    "summary": "Claude Code, Codex, Cursor, Gemini CLI에서 바로 쓸 수 있는 재사용 가능한 AI 에이전트 스킬 모음과 로컬 카탈로그 CLI입니다.",
+    "highlights": [
+      "주간 스타 +2,515개를 기록한 3,913개 이상의 AI 에이전트 스킬 저장소",
+      "로컬 카탈로그 탐색, 에이전트별 스킬 선택, 플랜 미리보기 기능 제공",
+      "CLI, MCP 서버, 플러그인 형태로 다양한 코딩 에이전트와 연동"
+    ],
+    "category": "agent",
+    "tags": [
+      "AI에이전트",
+      "스킬",
+      "MCP",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub 저장소",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-orca-v1-4-321",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T21:06:37+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.321 — 사이드바 맞춤 설정·터미널 탭 드래그",
+    "summary": "사이드바 섹션 표시 여부를 직접 고르고, 터미널 팬을 세션 유지 상태로 다른 탭에 드래그해 옮길 수 있습니다.",
+    "highlights": [
+      "설정에서 Projects, Bots, Threads 사이드바 섹션 표시/숨김 지원",
+      "터미널 팬을 같은 창의 다른 탭으로 세션 끊김 없이 드래그 이동",
+      "CLI에서 최대 100개 봇 사이드 챗을 한 번에 닫는 기능 추가"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "에이전트",
+      "터미널",
+      "생산성"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.321",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-orca-mobile-android-v0-0-82",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T07:27:23+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca Android v0.0.82 — 봇 폴더 모바일 미러링",
+    "summary": "데스크톱의 커스텀 봇 폴더와 아이콘·색상이 모바일 Bots 탭에 그대로 미러링되며 주요 화면 UI가 개선되었습니다.",
+    "highlights": [
+      "페어링된 컴퓨터의 봇을 데스크톱 폴더 구조 그대로 모바일에서 한눈에 조회",
+      "메인 탭 바에서 Activity 바로 이동 및 Sessions·Workspaces·Tasks UI 개선",
+      "페어링된 컴퓨터 간 @ 멘션으로 다른 봇 호출 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "모바일",
+      "Android",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.82",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-23-moonshot-kimi-k3-2-flash",
     "date": "2026-12-23",
     "publishedAt": "2026-12-23T18:00:00+09:00",
