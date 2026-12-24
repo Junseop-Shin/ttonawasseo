@@ -31,6 +31,66 @@
     ]
   },
   {
+    "id": "2026-12-24-nvidia-supersonic",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T18:00:00+09:00",
+    "vendor": "NVIDIA",
+    "vendorSlug": "nvidia",
+    "title": "엔비디아, 휴머노이드 통합 제어 ‘슈퍼소닉’ 공개",
+    "summary": "엔비디아 GEAR가 휴머노이드 로봇의 이동과 물체 조작을 하나의 AI 모델로 통합 제어하는 시스템 ‘슈퍼소닉(SuperSONIC)’을 공개했습니다.",
+    "highlights": [
+      "이동과 물체 조작을 단일 AI 모델로 통합해 한 번의 지시로 여러 장소를 오가며 운반·분류 수행",
+      "오픈AI ‘GPT-6 아스트라’, ‘스카이다이브’ 등 범용 AI 에이전트와 연동 제어 시연"
+    ],
+    "category": "agent",
+    "tags": [
+      "NVIDIA",
+      "휴머노이드",
+      "로보틱스",
+      "SuperSONIC"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "연구 프로젝트 공개",
+    "links": [
+      {
+        "label": "관련 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218832",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-openai-dots-meeting",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T17:50:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI ‘닷츠’, 회의 실시간 기록·후속 업무 초안 지원",
+    "summary": "개인용 AI 에이전트 ‘닷츠(Dots)’가 맥 오디오로 회의를 실시간 파악하고 비공개 질의응답 및 후속 업무 초안 작성까지 지원합니다.",
+    "highlights": [
+      "Mac 마이크·시스템 오디오를 활용해 온라인과 대면 회의를 모두 실시간 기록",
+      "회의 중 약속한 후속 업무를 별도 지시 없이 파악해 미리 초안 작성"
+    ],
+    "category": "agent",
+    "tags": [
+      "OpenAI",
+      "Dots",
+      "AI에이전트",
+      "회의록"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Mac 앱 업데이트",
+    "links": [
+      {
+        "label": "관련 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218833",
+        "type": "article"
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-reverse-api-engineer",
     "date": "2026-12-24",
     "publishedAt": "2026-12-24T12:03:38+09:00",
@@ -158,37 +218,6 @@
     ]
   },
   {
-    "id": "2026-12-23-orca-mobile-android-v0-0-82",
-    "date": "2026-12-23",
-    "publishedAt": "2026-12-23T07:27:23+09:00",
-    "vendor": "Orca",
-    "vendorSlug": "orca",
-    "title": "Orca Android v0.0.82 — 봇 폴더 모바일 미러링",
-    "summary": "데스크톱의 커스텀 봇 폴더와 아이콘·색상이 모바일 Bots 탭에 그대로 미러링되며 주요 화면 UI가 개선되었습니다.",
-    "highlights": [
-      "페어링된 컴퓨터의 봇을 데스크톱 폴더 구조 그대로 모바일에서 한눈에 조회",
-      "메인 탭 바에서 Activity 바로 이동 및 Sessions·Workspaces·Tasks UI 개선",
-      "페어링된 컴퓨터 간 @ 멘션으로 다른 봇 호출 지원"
-    ],
-    "category": "agent",
-    "tags": [
-      "Orca",
-      "모바일",
-      "Android",
-      "에이전트"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "무료 플랜 포함",
-    "links": [
-      {
-        "label": "GitHub 릴리즈",
-        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.82",
-        "type": "github"
-      }
-    ]
-  },
-  {
     "id": "2026-12-23-moonshot-kimi-k3-2-flash",
     "date": "2026-12-23",
     "publishedAt": "2026-12-23T18:00:00+09:00",
@@ -245,6 +274,72 @@
       {
         "label": "GitHub 릴리즈",
         "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-openai-gpt-ada-animating-worlds",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T09:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI, ‘GPT-에이다’ 기반 편집 가능 3D 애니메이션 공개",
+    "summary": "차세대 모델 ‘GPT-에이다(GPT-Ada)’로 캐릭터와 배경·움직임을 개별 수정할 수 있는 편집 가능한 애니메이션·게임 제작 사례를 공개했습니다.",
+    "highlights": [
+      "단순 영상 생성을 넘어 캐릭터·배경·동작을 따로 수정 가능한 3D 세계 구축",
+      "인간 제작진과 GPT-에이다가 협업한 약 2분 분량의 애니메이션 및 제작 실험 공개"
+    ],
+    "category": "media",
+    "tags": [
+      "OpenAI",
+      "GPT-Ada",
+      "애니메이션",
+      "3D"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "일부 기업·연구기관 제공",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://openai.com/index/animating-worlds",
+        "type": "official"
+      },
+      {
+        "label": "관련 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218848",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-orca-mobile-android-v0-0-82",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T07:27:23+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca Android v0.0.82 — 봇 폴더 모바일 미러링",
+    "summary": "데스크톱의 커스텀 봇 폴더와 아이콘·색상이 모바일 Bots 탭에 그대로 미러링되며 주요 화면 UI가 개선되었습니다.",
+    "highlights": [
+      "페어링된 컴퓨터의 봇을 데스크톱 폴더 구조 그대로 모바일에서 한눈에 조회",
+      "메인 탭 바에서 Activity 바로 이동 및 Sessions·Workspaces·Tasks UI 개선",
+      "페어링된 컴퓨터 간 @ 멘션으로 다른 봇 호출 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "모바일",
+      "Android",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.82",
         "type": "github"
       }
     ]
