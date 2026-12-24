@@ -31,6 +31,67 @@
     ]
   },
   {
+    "id": "2026-12-25-rabbit-r1-os3",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T01:13:17+09:00",
+    "vendor": "Rabbit",
+    "vendorSlug": "rabbit",
+    "title": "Rabbit R1, 에이전틱 OS3 대규모 소프트웨어 업데이트",
+    "summary": "전용 AI 기기 Rabbit R1에 에이전틱 운영체제 OS3를 적용해 소프트웨어 전반을 새롭게 개편했습니다.",
+    "highlights": [
+      "지난 9월 macOS·Windows·Linux에 먼저 출시됐던 OS3를 R1 기기에 정식 탑재",
+      "에이전틱 운영체제 기반의 새로운 인터페이스와 작업 수행 경험 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Rabbit",
+      "R1",
+      "OS3",
+      "AI기기"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "기존 기기 무료 업데이트",
+    "links": [
+      {
+        "label": "The Verge 기사",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-orca-v1-4-322",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T00:12:41+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.322 — 창 간 드래그·닫은 채팅 복구·Muse Code 지원",
+    "summary": "다른 Orca 창으로 봇·프로젝트를 드래그해 옮기고 단축키로 닫은 채팅을 복구하며 Muse Code 모델도 바로 쓸 수 있습니다.",
+    "highlights": [
+      "봇·워크스페이스·프로젝트·탭을 다른 Orca 창으로 드래그해 이동 가능",
+      "⌘⇧T(Mac) / Ctrl+Shift+T(Win·Linux)로 닫은 채팅과 핀·탭 색상 복구",
+      "채팅·봇에서 Muse Code 선택 지원 및 설정 내 프롬프트 제안 기능 추가"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "MuseCode",
+      "멀티창",
+      "업데이트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.322",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-nvidia-garak",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T00:03:36+09:00",
@@ -305,6 +366,36 @@
         "label": "AI타임스 기사",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218816",
         "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-orca-v1-4-320",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T13:57:15+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.320 — 사이드바 섹션 설정·터미널 탭 간 드래그",
+    "summary": "왼쪽 사이드바에 표시할 섹션을 직접 고르고 실행 중인 터미널 페인을 세션을 유지한 채 다른 탭으로 드래그할 수 있습니다.",
+    "highlights": [
+      "Settings → Appearance에서 Projects·Bots·Threads 섹션 표시 여부 선택 가능",
+      "터미널 페인을 아이콘이나 그립으로 잡아 같은 창 내 다른 터미널 탭으로 드래그 이동"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "터미널",
+      "사이드바",
+      "업데이트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.320",
+        "type": "github"
       }
     ]
   },
