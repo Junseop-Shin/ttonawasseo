@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-25-google-gnm-3d-human",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T20:47:08+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "구글, 3D 디지털 휴먼 모델 ‘GNM’ 오픈소스 공개",
+    "summary": "사진이나 영상만으로 사람의 3D 얼굴과 전신 움직임을 재현·제어할 수 있는 디지털 휴먼 기반 기술을 상업적 활용이 가능한 오픈소스로 공개했습니다.",
+    "highlights": [
+      "사진·영상 기반 3D 얼굴 재구성에 이어 전신 모델 프로젝트 ‘GNM’ 공개",
+      "표정과 신체 움직임을 정밀하게 제어하며 상업적 서비스 개발에 활용 가능"
+    ],
+    "category": "model",
+    "tags": [
+      "Google",
+      "GNM",
+      "3D디지털휴먼",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스 공개",
+    "links": [
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-orca-android-v0-0-83",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T06:52:14+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca Android v0.0.83 — 채팅 내 봇 질문 답변·화면 복구",
+    "summary": "채팅방 안에서 봇 질문에 바로 답하고 도구를 설정할 수 있으며, 앱이 종료돼도 마지막 화면으로 즉시 복귀할 수 있습니다.",
+    "highlights": [
+      "채팅 내에서 대기 중인 봇 질문에 문맥과 함께 바로 답변하고 원본 대화로 이동 가능",
+      "Google, Composio, 웹훅 등 연동 설정을 깔끔한 통합 카드로 개선",
+      "안드로이드 OS가 앱을 종료한 뒤에도 마지막으로 보던 화면을 그대로 복구"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "Android",
+      "모바일",
+      "업데이트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.83",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-worldlabs-martel",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T01:34:19+09:00",
