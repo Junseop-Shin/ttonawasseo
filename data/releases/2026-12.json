@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-26-jcode-rust-agent-harness",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T00:03:28+09:00",
+    "vendor": "jcode",
+    "vendorSlug": "jcode",
+    "title": "jcode, Rust 기반 고성능 멀티 에이전트 코딩 하네스",
+    "summary": "무거운 멀티 에이전트 개발 워크플로우를 빠르게 처리하기 위해 Rust로 구현한 고성능 코딩 에이전트 하네스입니다.",
+    "highlights": [
+      "Rust 기반의 빠른 실행 속도와 낮은 오버헤드로 멀티 에이전트 워크플로우 지원",
+      "GitHub 주간 트렌딩 1,400+ 스타를 기록하며 개발자 주목"
+    ],
+    "category": "agent",
+    "tags": [
+      "jcode",
+      "Rust",
+      "코딩에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/1jehuang/jcode",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-transitions-dev-ui-motion-agent",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T00:03:28+09:00",
+    "vendor": "transitions.dev",
+    "vendorSlug": "transitions-dev",
+    "title": "transitions.dev, 66종 UI 모션 라이브러리·에이전트 스킬",
+    "summary": "66개 이상의 정교한 UI 트랜지션 라이브러리와 개발 워크플로우에 바로 붙는 모션 에이전트 스킬을 제공합니다.",
+    "highlights": [
+      "바로 적용 가능한 66종 이상의 UI 트랜지션 프리셋 제공",
+      "코딩 에이전트 워크플로우에 통합할 수 있는 UI 모션 스킬 지원"
+    ],
+    "category": "design",
+    "tags": [
+      "transitions.dev",
+      "UI모션",
+      "에이전트스킬",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Jakubantalik/transitions.dev",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-google-gnm-3d-human",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T20:47:08+09:00",
@@ -1152,6 +1212,11 @@
       {
         "label": "릴리즈 노트",
         "url": "https://antigravity.google/releases?tab=hub&version=2.43.0",
+        "type": "official"
+      },
+      {
+        "label": "앱 릴리즈 노트",
+        "url": "https://antigravity.google/releases?tab=app&version=2.43.0",
         "type": "official"
       }
     ]
