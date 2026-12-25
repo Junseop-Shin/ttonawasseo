@@ -61,6 +61,37 @@
     ]
   },
   {
+    "id": "2026-12-25-heymint-voice-assistant",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T06:16:34+09:00",
+    "vendor": "Hey Mint",
+    "vendorSlug": "hey-mint",
+    "title": "Hey Mint, 맥 노치에 상주하는 오픈소스 AI 음성 비서",
+    "summary": "맥북 노치 영역에 상주하며 음성 명령으로 받아쓰기, 회의록 작성, macOS 앱 제어까지 처리하는 오픈소스 AI 비서입니다.",
+    "highlights": [
+      "맥북 노치에 자연스럽게 녹아드는 UI로 언제든 음성 호출 가능",
+      "로컬 받아쓰기와 회의록 정리는 물론 클릭·타이핑 등 macOS 앱 자동화 지원",
+      "MCP(Model Context Protocol) 연동을 통한 다양한 외부 도구 확장 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "HeyMint",
+      "macOS",
+      "음성비서",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스 무료",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/hey-mint",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-worldlabs-martel",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T01:34:19+09:00",
@@ -88,6 +119,37 @@
         "label": "AI타임스 기사",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218851",
         "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-vercel-drives",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T01:22:47+09:00",
+    "vendor": "Vercel",
+    "vendorSlug": "vercel",
+    "title": "Vercel Drives, AI 에이전트용 영구 파일 스토리지 출시",
+    "summary": "샌드박스가 종료돼도 에이전트의 작업 파일이 사라지지 않도록 유지하고, API·CLI로 직접 접근할 수 있는 영구 스토리지입니다.",
+    "highlights": [
+      "Vercel Sandbox에 마운트해 컨테이너가 종료돼도 작업 파일 영구 보존",
+      "기본 1TiB부터 최대 16TiB까지 확장 가능한 대용량 에이전트 워크스페이스 제공",
+      "REST API, SDK, CLI를 통해 샌드박스 실행 없이도 파일 사전 주입·조회 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "Vercel",
+      "VercelDrives",
+      "에이전트",
+      "스토리지"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Vercel 플랫폼 제공",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/vercel",
+        "type": "community"
       }
     ]
   },
