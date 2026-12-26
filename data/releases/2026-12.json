@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-27-mlflow-ai-platform",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T06:03:57+09:00",
+    "vendor": "MLflow",
+    "vendorSlug": "mlflow",
+    "title": "MLflow — 에이전트·LLM용 오픈소스 AI 엔지니어링 플랫폼",
+    "summary": "AI 에이전트와 LLM 애플리케이션의 디버깅·평가·모니터링을 통합 지원하는 오픈소스 플랫폼입니다.",
+    "highlights": [
+      "GitHub 주간 트렌딩 +934★ 기록",
+      "에이전트·LLM·ML 모델의 디버깅, 평가, 모니터링 및 비용 제어 지원",
+      "모델과 데이터 접근 관리를 포함한 프로덕션 AI 운영 환경 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "MLflow",
+      "에이전트",
+      "LLMOps",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mlflow/mlflow",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-thysrael-horizon",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T00:02:56+09:00",
