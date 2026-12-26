@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-27-thysrael-horizon",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T00:02:56+09:00",
+    "vendor": "Thysrael",
+    "vendorSlug": "thysrael",
+    "title": "Horizon — 나만의 AI 뉴스 레이더 오픈소스",
+    "summary": "관심 주제의 뉴스를 AI로 수집·요약해 영어와 중국어 일일 브리핑을 만들어주는 오픈소스 도구입니다.",
+    "highlights": [
+      "GitHub 주간 트렌딩 +2,685★ 기록",
+      "AI 기반 맞춤형 뉴스 수집 및 일일 브리핑 자동 생성",
+      "영어·중국어 다국어 브리핑 출력 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Horizon",
+      "뉴스브리핑",
+      "오픈소스",
+      "GitHub트렌딩"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Thysrael/Horizon",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-ant-group-ling-3-3-flash",
     "date": "2026-12-26",
     "publishedAt": "2026-12-27T01:48:14+09:00",
@@ -87,6 +118,11 @@
         "label": "Product Hunt",
         "url": "https://www.producthunt.com/products/google",
         "type": "official"
+      },
+      {
+        "label": "Product Hunt (Flow)",
+        "url": "https://www.producthunt.com/products/google-flow",
+        "type": "community"
       }
     ]
   },
