@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-26-microsoft-agensh-1-5",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T19:49:14+09:00",
+    "vendor": "Microsoft",
+    "vendorSlug": "microsoft",
+    "title": "MS, 탈중앙화 멀티 에이전트 코딩 프레임워크 Agensh 1.5 공개",
+    "summary": "중앙 관리자 없이 여러 코딩 에이전트가 자율 협업해 단일 에이전트보다 적은 비용으로 높은 성능을 내는 오픈소스 프레임워크입니다.",
+    "highlights": [
+      "에이전트 16개를 6시간씩 병렬 가동해 1개 96시간 가동 대비 더 높은 성능 달성",
+      "작업을 마친 에이전트가 스스로 은퇴하고 새 에이전트가 컨텍스트를 이어받는 구조 도입",
+      "GitHub Copilot, Codex, Claude Code 등 주요 코딩 하네스 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Microsoft",
+      "Agensh",
+      "멀티에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-typesafe-ai-jev-1-16",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T04:15:02+09:00",
+    "vendor": "TypeSafe AI",
+    "vendorSlug": "typesafe-ai",
+    "title": "TypeSafe AI, 자동화용 System One 모델 Jev 1.16 공개",
+    "summary": "소프트웨어 내부 의사결정과 자동화를 위해 설계된 TypeSafe AI의 System One 모델 Jev 1.16이 얼리 액세스로 공개되었습니다.",
+    "highlights": [
+      "소프트웨어 내 기계 친화적 의사결정과 자동화 인프라를 위한 System One 모델",
+      "프로덕션 환경 적용을 목표로 개선된 1.16 버전 얼리 액세스 제공"
+    ],
+    "category": "model",
+    "tags": [
+      "TypeSafe AI",
+      "Jev",
+      "자동화",
+      "모델"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "얼리 액세스",
+    "links": [
+      {
+        "label": "공식 블로그",
+        "url": "https://typesafe.ai/blog/jev-1-16",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51052794",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-orca-v1-4-323",
     "date": "2026-12-26",
     "publishedAt": "2026-12-26T02:23:00+09:00",
