@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-27-orca-v1-4-324",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T18:53:31+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.324 — GitHub 태스크 봇 실행·에이전트 브라우저 탭 표시",
+    "summary": "Tasks 페이지에서 GitHub 이슈나 PR에 봇을 바로 투입하고, 에이전트가 조작 중인 브라우저 탭을 한눈에 구분할 수 있습니다.",
+    "highlights": [
+      "Tasks 페이지에서 GitHub 이슈·PR 작업을 봇에게 즉시 위임",
+      "에이전트가 제어 중인 브라우저 탭을 시각적으로 바로 식별",
+      "Android 앱에서 워크스페이스 영상을 기기 갤러리에 저장 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "GitHub",
+      "에이전트",
+      "브라우저"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.324",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-t3-code-v0-1-18",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T17:41:55+09:00",
+    "vendor": "T3 Code",
+    "vendorSlug": "t3-code",
+    "title": "T3 Code v0.1.18 — 코딩 에이전트를 한곳에서 실행하는 오픈소스 앱",
+    "summary": "다양한 코딩 에이전트를 하나의 오픈소스 데스크톱 앱에서 통합 실행할 수 있는 도구입니다.",
+    "highlights": [
+      "여러 코딩 에이전트를 단일 인터페이스에서 실행 및 관리",
+      "Product Hunt AI 카테고리에서 v0.1.18 공개"
+    ],
+    "category": "coding",
+    "tags": [
+      "T3 Code",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/t3-code",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-orca-android-v0-0-85",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T09:23:27+09:00",
