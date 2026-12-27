@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-27-orca-android-v0-0-85",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T09:23:27+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca 모바일 Android v0.0.85 — 워크스페이스 영상 갤러리 저장 지원",
+    "summary": "안드로이드 앱에서 워크스페이스 영상을 기기 갤러리에 바로 저장하고 최근 컴퓨터를 우선 자동 연결하는 기능이 추가됐습니다.",
+    "highlights": [
+      "Android 10+에서 워크스페이스 영상 미리보기 메뉴로 Movies/Orca 갤러리 저장 지원",
+      "홈 화면에서 최근 연 컴퓨터를 상단에 배치하고 우선 자동 연결",
+      "Sessions > Workspaces 목록이 데스크톱의 수동 프로젝트 순서를 그대로 반영"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "모바일",
+      "Android",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.85",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-mlflow-ai-platform",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T06:03:57+09:00",
@@ -26,37 +57,6 @@
       {
         "label": "GitHub",
         "url": "https://github.com/mlflow/mlflow",
-        "type": "github"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-27-thysrael-horizon",
-    "date": "2026-12-27",
-    "publishedAt": "2026-12-27T00:02:56+09:00",
-    "vendor": "Thysrael",
-    "vendorSlug": "thysrael",
-    "title": "Horizon — 나만의 AI 뉴스 레이더 오픈소스",
-    "summary": "관심 주제의 뉴스를 AI로 수집·요약해 영어와 중국어 일일 브리핑을 만들어주는 오픈소스 도구입니다.",
-    "highlights": [
-      "GitHub 주간 트렌딩 +2,685★ 기록",
-      "AI 기반 맞춤형 뉴스 수집 및 일일 브리핑 자동 생성",
-      "영어·중국어 다국어 브리핑 출력 지원"
-    ],
-    "category": "agent",
-    "tags": [
-      "Horizon",
-      "뉴스브리핑",
-      "오픈소스",
-      "GitHub트렌딩"
-    ],
-    "importance": "notable",
-    "pricing": "opensource",
-    "pricingNote": "오픈소스",
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/Thysrael/Horizon",
         "type": "github"
       }
     ]
@@ -93,97 +93,33 @@
     ]
   },
   {
-    "id": "2026-12-26-google-stitch-skills",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T04:48:52+09:00",
-    "vendor": "Google",
-    "vendorSlug": "google",
-    "title": "Google Stitch Skills — 코딩 에이전트용 Stitch 연동 스킬",
-    "summary": "AI 코딩 에이전트가 Google Stitch의 UI 디자인·생성 기능을 직접 활용할 수 있게 해주는 스킬 패키지입니다.",
+    "id": "2026-12-27-thysrael-horizon",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T00:02:56+09:00",
+    "vendor": "Thysrael",
+    "vendorSlug": "thysrael",
+    "title": "Horizon — 나만의 AI 뉴스 레이더 오픈소스",
+    "summary": "관심 주제의 뉴스를 AI로 수집·요약해 영어와 중국어 일일 브리핑을 만들어주는 오픈소스 도구입니다.",
     "highlights": [
-      "AI 코딩 에이전트 워크플로우에 Google Stitch 기능 통합",
-      "Product Hunt AI 카테고리에 공식 등록"
+      "GitHub 주간 트렌딩 +2,685★ 기록",
+      "AI 기반 맞춤형 뉴스 수집 및 일일 브리핑 자동 생성",
+      "영어·중국어 다국어 브리핑 출력 지원"
     ],
-    "category": "design",
+    "category": "agent",
     "tags": [
-      "Google",
-      "Stitch",
-      "코딩에이전트",
-      "디자인"
-    ],
-    "importance": "notable",
-    "pricing": "free",
-    "pricingNote": "무료",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/stitch-by-google",
-        "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-25-google-flow-agent",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T21:39:59+09:00",
-    "vendor": "Google",
-    "vendorSlug": "google",
-    "title": "Google Flow Agent — 대화 한 번으로 60초 영상 제작",
-    "summary": "채팅 한 번으로 음성과 배경음악이 포함된 60초 분량의 영상을 생성해주는 Google의 AI 영상 에이전트입니다.",
-    "highlights": [
-      "단일 채팅 인터페이스에서 영상·음성·음악을 통합 생성",
-      "최대 60초 길이의 완성형 비디오 제작 지원"
-    ],
-    "category": "media",
-    "tags": [
-      "Google",
-      "Flow Agent",
-      "영상생성",
-      "에이전트"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "부분 유료",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/google",
-        "type": "official"
-      },
-      {
-        "label": "Product Hunt (Flow)",
-        "url": "https://www.producthunt.com/products/google-flow",
-        "type": "community"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-25-solidcraft-3d-cad",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T13:18:39+09:00",
-    "vendor": "SolidCraft",
-    "vendorSlug": "solidcraft",
-    "title": "SolidCraft — 코딩 에이전트와 함께 쓰는 오픈소스 3D CAD",
-    "summary": "개발자와 AI 코딩 에이전트가 함께 3D 모델을 설계하고 편집할 수 있도록 만든 오픈소스 3D CAD 도구입니다.",
-    "highlights": [
-      "AI 코딩 에이전트 친화적인 오픈소스 3D CAD 워크플로우",
-      "Product Hunt AI 카테고리에 신규 출시"
-    ],
-    "category": "design",
-    "tags": [
-      "SolidCraft",
-      "3D CAD",
+      "Horizon",
+      "뉴스브리핑",
       "오픈소스",
-      "코딩에이전트"
+      "GitHub트렌딩"
     ],
     "importance": "notable",
     "pricing": "opensource",
     "pricingNote": "오픈소스",
     "links": [
       {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/solidcraft",
-        "type": "official"
+        "label": "GitHub",
+        "url": "https://github.com/Thysrael/Horizon",
+        "type": "github"
       }
     ]
   },
@@ -215,6 +151,36 @@
         "label": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
         "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-google-stitch-skills",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T04:48:52+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google Stitch Skills — 코딩 에이전트용 Stitch 연동 스킬",
+    "summary": "AI 코딩 에이전트가 Google Stitch의 UI 디자인·생성 기능을 직접 활용할 수 있게 해주는 스킬 패키지입니다.",
+    "highlights": [
+      "AI 코딩 에이전트 워크플로우에 Google Stitch 기능 통합",
+      "Product Hunt AI 카테고리에 공식 등록"
+    ],
+    "category": "design",
+    "tags": [
+      "Google",
+      "Stitch",
+      "코딩에이전트",
+      "디자인"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "무료",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/stitch-by-google",
+        "type": "official"
       }
     ]
   },
@@ -376,6 +342,41 @@
     ]
   },
   {
+    "id": "2026-12-25-google-flow-agent",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T21:39:59+09:00",
+    "vendor": "Google",
+    "vendorSlug": "google",
+    "title": "Google Flow Agent — 대화 한 번으로 60초 영상 제작",
+    "summary": "채팅 한 번으로 음성과 배경음악이 포함된 60초 분량의 영상을 생성해주는 Google의 AI 영상 에이전트입니다.",
+    "highlights": [
+      "단일 채팅 인터페이스에서 영상·음성·음악을 통합 생성",
+      "최대 60초 길이의 완성형 비디오 제작 지원"
+    ],
+    "category": "media",
+    "tags": [
+      "Google",
+      "Flow Agent",
+      "영상생성",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "부분 유료",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/google",
+        "type": "official"
+      },
+      {
+        "label": "Product Hunt (Flow)",
+        "url": "https://www.producthunt.com/products/google-flow",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-google-gnm-3d-human",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T20:47:08+09:00",
@@ -402,6 +403,36 @@
         "label": "AI타임스 기사",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
         "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-solidcraft-3d-cad",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T13:18:39+09:00",
+    "vendor": "SolidCraft",
+    "vendorSlug": "solidcraft",
+    "title": "SolidCraft — 코딩 에이전트와 함께 쓰는 오픈소스 3D CAD",
+    "summary": "개발자와 AI 코딩 에이전트가 함께 3D 모델을 설계하고 편집할 수 있도록 만든 오픈소스 3D CAD 도구입니다.",
+    "highlights": [
+      "AI 코딩 에이전트 친화적인 오픈소스 3D CAD 워크플로우",
+      "Product Hunt AI 카테고리에 신규 출시"
+    ],
+    "category": "design",
+    "tags": [
+      "SolidCraft",
+      "3D CAD",
+      "오픈소스",
+      "코딩에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/solidcraft",
+        "type": "official"
       }
     ]
   },
