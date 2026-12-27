@@ -31,35 +31,6 @@
     ]
   },
   {
-    "id": "2026-12-26-t3-code-v0-1-18",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T17:41:55+09:00",
-    "vendor": "T3 Code",
-    "vendorSlug": "t3-code",
-    "title": "T3 Code v0.1.18 — 코딩 에이전트를 한곳에서 실행하는 오픈소스 앱",
-    "summary": "다양한 코딩 에이전트를 하나의 오픈소스 데스크톱 앱에서 통합 실행할 수 있는 도구입니다.",
-    "highlights": [
-      "여러 코딩 에이전트를 단일 인터페이스에서 실행 및 관리",
-      "Product Hunt AI 카테고리에서 v0.1.18 공개"
-    ],
-    "category": "coding",
-    "tags": [
-      "T3 Code",
-      "코딩 에이전트",
-      "오픈소스"
-    ],
-    "importance": "notable",
-    "pricing": "opensource",
-    "pricingNote": "오픈소스",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/t3-code",
-        "type": "community"
-      }
-    ]
-  },
-  {
     "id": "2026-12-27-orca-android-v0-0-85",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T09:23:27+09:00",
@@ -118,6 +89,36 @@
         "label": "GitHub",
         "url": "https://github.com/mlflow/mlflow",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-learning-loop-lab",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T03:28:51+09:00",
+    "vendor": "Learning Loop Lab",
+    "vendorSlug": "learning-loop-lab",
+    "title": "Learning Loop Lab — 움직이는 다이어그램을 그려주는 AI 툴",
+    "summary": "복잡한 개념이나 프로세스를 이해하기 쉬운 애니메이션 다이어그램으로 시각화해 주는 AI 도구입니다.",
+    "highlights": [
+      "AI 기반으로 움직이는 다이어그램을 손쉽게 생성",
+      "Product Hunt AI 카테고리에 신규 공개"
+    ],
+    "category": "design",
+    "tags": [
+      "Learning Loop Lab",
+      "다이어그램",
+      "시각화",
+      "AI툴"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "웹 서비스",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/learning-loop-lab",
+        "type": "community"
       }
     ]
   },
@@ -211,6 +212,65 @@
         "label": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
         "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-t3-code-v0-1-18",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T17:41:55+09:00",
+    "vendor": "T3 Code",
+    "vendorSlug": "t3-code",
+    "title": "T3 Code v0.1.18 — 코딩 에이전트를 한곳에서 실행하는 오픈소스 앱",
+    "summary": "다양한 코딩 에이전트를 하나의 오픈소스 데스크톱 앱에서 통합 실행할 수 있는 도구입니다.",
+    "highlights": [
+      "여러 코딩 에이전트를 단일 인터페이스에서 실행 및 관리",
+      "Product Hunt AI 카테고리에서 v0.1.18 공개"
+    ],
+    "category": "coding",
+    "tags": [
+      "T3 Code",
+      "코딩 에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/t3-code",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-elevenlabs-voice-design-v4",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T17:17:42+09:00",
+    "vendor": "ElevenLabs",
+    "vendorSlug": "elevenlabs",
+    "title": "ElevenLabs, 텍스트 설명으로 음성을 만드는 Voice Design v4 공개",
+    "summary": "간단한 텍스트 프롬프트만으로 원하는 톤과 분위기의 사실적인 AI 음성을 생성할 수 있습니다.",
+    "highlights": [
+      "텍스트 설명만으로 맞춤형 AI 보이스를 즉시 생성",
+      "Voice Design v4로 한층 자연스럽고 사실적인 음성 품질 지원"
+    ],
+    "category": "media",
+    "tags": [
+      "ElevenLabs",
+      "음성생성",
+      "Voice Design",
+      "오디오"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/elevenlabs",
+        "type": "community"
       }
     ]
   },
