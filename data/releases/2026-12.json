@@ -1,5 +1,127 @@
 [
   {
+    "id": "2026-12-29-nextlevelbuilder-ui-ux-pro-max-skill",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T00:03:31+09:00",
+    "vendor": "nextlevelbuilder",
+    "vendorSlug": "nextlevelbuilder",
+    "title": "ui-ux-pro-max-skill — 멀티 플랫폼 UI/UX 설계 AI 스킬",
+    "summary": "에이전트가 다양한 플랫폼에 맞는 전문 UI/UX 디자인을 설계하도록 돕는 오픈소스 AI 스킬입니다.",
+    "highlights": [
+      "웹·모바일 등 멀티 플랫폼 환경에 맞춘 UI/UX 디자인 인텔리전스 제공",
+      "GitHub 주간 트렌딩 +7,935★를 기록하며 에이전트 스킬로 높은 인기"
+    ],
+    "category": "design",
+    "tags": [
+      "AI스킬",
+      "UI/UX",
+      "디자인",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-0x0funky-agent-sprite-forge",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T00:03:31+09:00",
+    "vendor": "0x0funky",
+    "vendorSlug": "0x0funky",
+    "title": "agent-sprite-forge — 요청만으로 2D 게임 아트·플레이 게임 생성 스킬",
+    "summary": "캐릭터·동작·맵부터 브라우저에서 바로 실행할 수 있는 2D 게임까지 만들어주는 AI 에이전트 스킬입니다.",
+    "highlights": [
+      "텍스트 요청만으로 2D 게임 캐릭터 스프라이트, 모션, 맵 에셋 자동 생성",
+      "브라우저에서 바로 플레이 가능한 전체 게임 빌드까지 지원 (주간 +1,780★)"
+    ],
+    "category": "agent",
+    "tags": [
+      "AI스킬",
+      "2D게임",
+      "스프라이트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-orca-v1-4-325",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T23:59:16+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.325 — 통합 사이드바·봇 위임 제어 및 Muse Code 지원",
+    "summary": "스레드와 워크스페이스를 한 목록에 모은 통합 사이드바와 봇별 즉답 제어, Muse Code·ZCode 네이티브 지원을 추가했습니다.",
+    "highlights": [
+      "프로젝트 선택 없이 바로 대화를 시작할 수 있는 통합 사이드바 도입",
+      "봇별로 위임·태스크 추적을 꺼서 즉시 답변받는 제어 옵션 추가",
+      "Muse Code·ZCode 네이티브 지원 및 모바일 속도 개선"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "에이전트",
+      "사이드바",
+      "MuseCode"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "GitHub 릴리즈",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.325",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-orca-android-v0-0-86",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T22:45:30+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca 모바일 Android v0.0.86 — 푸시 프리페칭·봇 태스크 전송·답장 인용",
+    "summary": "백그라운드 푸시 프리페칭으로 연결 속도를 높이고, 새 채팅으로 봇에 태스크를 바로 보내거나 답장을 인용할 수 있습니다.",
+    "highlights": [
+      "푸시 알림 시 호스트 상태를 미리 불러와 앱 시작 및 Relay 재연결 단축",
+      "태스크에서 새 채팅으로 봇 바로 실행 및 Claude Code·OpenCode 뷰 원탭 전환",
+      "전체 답변이나 특정 구절 인용 답장 기능 추가"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "Android",
+      "모바일",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "GitHub 릴리즈",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.86",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-cmu-flashcua",
     "date": "2026-12-28",
     "publishedAt": "2026-12-28T18:00:00+09:00",
