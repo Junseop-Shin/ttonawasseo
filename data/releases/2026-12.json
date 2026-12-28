@@ -770,6 +770,41 @@
     ]
   },
   {
+    "id": "2026-12-25-pixelart-studio-harness",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T20:34:31+09:00",
+    "vendor": "pixelart.studio",
+    "vendorSlug": "pixelart-studio",
+    "title": "pixelart.studio — 코딩 에이전트용 픽셀 아트 게임 하네스",
+    "summary": "코딩 에이전트를 MCP로 연결해 일관된 스타일의 픽셀 아트 게임을 만들 수 있는 오픈소스 하네스입니다.",
+    "highlights": [
+      "MCP를 통해 에이전트에 픽셀 아트 레퍼런스 북 제공",
+      "에이전트가 일관된 비주얼의 픽셀 아트 게임을 직접 구축하도록 지원"
+    ],
+    "category": "coding",
+    "tags": [
+      "MCP",
+      "픽셀아트",
+      "게임개발",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "공식 사이트",
+        "url": "https://pixelart.studio/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51048456",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-solidcraft-3d-cad",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T13:18:39+09:00",
