@@ -1,5 +1,126 @@
 [
   {
+    "id": "2026-12-28-cmu-flashcua",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T18:00:00+09:00",
+    "vendor": "CMU",
+    "vendorSlug": "cmu",
+    "title": "CMU, 0.1초 만에 PC 조작하는 오픈소스 FlashCUA 공개",
+    "summary": "기존 오픈 비전언어모델을 추가 학습 없이 0.1초대 실시간 PC 제어 에이전트로 쓰는 오픈소스 기술입니다.",
+    "highlights": [
+      "시스템 최적화만으로 OpenAI 스카이다이브 대비 2.3배 빠른 반응 속도 구현",
+      "추가 학습 없이 기존 VLM(Qwen4-35B-A3B 등)을 실시간 컴퓨터 제어에 활용",
+      "오픈소스로 공개되어 로컬 및 GPU 환경에서 바로 적용 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "CMU",
+      "FlashCUA",
+      "컴퓨터제어",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218939",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-claude-cross-project-messaging",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T03:41:48+09:00",
+    "vendor": "Anthropic",
+    "vendorSlug": "anthropic",
+    "title": "Claude Cross-Project Messaging — 프로젝트 간 대화 연동",
+    "summary": "서로 다른 Claude 프로젝트끼리 직접 메시지를 주고받으며 협업할 수 있는 기능입니다.",
+    "highlights": [
+      "여러 Claude 프로젝트 간 컨텍스트와 작업 내용을 직접 전달",
+      "Product Hunt AI 카테고리에 신규 등록"
+    ],
+    "category": "agent",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "프로젝트연동",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "유료 플랜 포함",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/claude",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-google-deepmind-gemini-cryptanalysis-safeguards",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T23:50:31+09:00",
+    "vendor": "Google DeepMind",
+    "vendorSlug": "google-deepmind",
+    "title": "Google DeepMind, Gemini 전용 암호해독 안전장치 도입",
+    "summary": "Gemini가 악의적인 암호 해독이나 보안 우회 용도로 악용되지 않도록 전용 안전장치를 적용했습니다.",
+    "highlights": [
+      "Gemini 모델에 특화된 암호해독(cryptanalysis) 방어 가드레일 구축",
+      "고위험 보안 위협에 대한 선제적 탐지 및 차단 강화"
+    ],
+    "category": "security",
+    "tags": [
+      "Google DeepMind",
+      "Gemini",
+      "보안",
+      "안전장치"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "모델 기본 적용",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-visiongrep",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T21:51:26+09:00",
+    "vendor": "visiongrep",
+    "vendorSlug": "visiongrep",
+    "title": "visiongrep — AI 에이전트용 이미지 검색 grep 툴",
+    "summary": "AI 에이전트가 코드베이스나 폴더 속 이미지를 grep처럼 빠르게 검색·탐색할 수 있는 도구입니다.",
+    "highlights": [
+      "AI 에이전트 워크플로우에 맞춘 이미지 전용 검색 인터페이스 제공",
+      "Product Hunt AI 카테고리에 신규 공개"
+    ],
+    "category": "tool",
+    "tags": [
+      "visiongrep",
+      "이미지검색",
+      "AI에이전트",
+      "개발도구"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 공개",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/visiongrep",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-orca-v1-4-324",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T18:53:31+09:00",
