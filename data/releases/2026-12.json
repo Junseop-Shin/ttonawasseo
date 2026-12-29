@@ -1,5 +1,129 @@
 [
   {
+    "id": "2026-12-29-openai-codex-ios-preview",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T18:00:00+09:00",
+    "vendor": "OpenAI",
+    "vendorSlug": "openai",
+    "title": "OpenAI, 코덱스 클라우드에 iOS 앱 제작·실시간 테스트 추가",
+    "summary": "맥이나 Xcode 없이 아이폰·아이패드만으로 iOS 앱을 만들고 실시간으로 미리보기·테스트할 수 있습니다.",
+    "highlights": [
+      "코덱스 클라우드에 iOS 앱 실시간 미리보기 기능 도입",
+      "별도 맥이나 개발 도구 없이 스마트폰만으로 앱 제작 및 수정 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "iOS",
+      "앱개발"
+    ],
+    "importance": "major",
+    "pricing": "freemium",
+    "pricingNote": "ChatGPT 유료 플랜",
+    "links": [
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218955",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-nvidia-noca",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T13:33:00+09:00",
+    "vendor": "NVIDIA",
+    "vendorSlug": "nvidia",
+    "title": "NVIDIA Open Computer Agent (NOCA) — 오픈소스 컴퓨터 자동화 에이전트",
+    "summary": "안전한 컴퓨터 자동화 작업을 수행하는 NVIDIA의 오픈소스 AI 에이전트입니다.",
+    "highlights": [
+      "보안을 고려한 컴퓨터 조작 및 작업 자동화 지원",
+      "오픈소스로 공개되어 다양한 환경에 적용 가능"
+    ],
+    "category": "agent",
+    "tags": [
+      "NVIDIA",
+      "NOCA",
+      "컴퓨터제어",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/nvidia",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-stepfun-step-code",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T12:06:07+09:00",
+    "vendor": "StepFun",
+    "vendorSlug": "stepfun",
+    "title": "Step Code — StepFun의 장시간 작업용 코딩 에이전트",
+    "summary": "복잡하고 오래 걸리는 개발 작업을 처리하는 데 특화된 StepFun의 코딩 에이전트입니다.",
+    "highlights": [
+      "장시간 실행되는(long-running) 코딩 태스크에 최적화",
+      "Step 3.5 Flash 기반으로 빠른 코드 생성 및 작업 수행"
+    ],
+    "category": "coding",
+    "tags": [
+      "StepFun",
+      "StepCode",
+      "코딩에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 공개",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/step-3-5-flash",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-meta-stem-fission",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T06:28:47+09:00",
+    "vendor": "Meta",
+    "vendorSlug": "meta",
+    "title": "Meta, 음악 음원 분리 모델 'Stem Fission' 오픈소스 공개",
+    "summary": "노래를 입력하면 보컬, 베이스, 드럼, 기타 악기 트랙으로 정교하게 분리해 주는 최신 오픈소스 모델입니다.",
+    "highlights": [
+      "보컬·베이스·드럼·기타 악기 4개 스템으로 고품질 음원 분리",
+      "facebookresearch GitHub에 코드 및 모델 공개"
+    ],
+    "category": "media",
+    "tags": [
+      "Meta",
+      "StemFission",
+      "음원분리",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/facebookresearch/stem-fission",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51094636",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-nextlevelbuilder-ui-ux-pro-max-skill",
     "date": "2026-12-29",
     "publishedAt": "2026-12-29T00:03:31+09:00",
