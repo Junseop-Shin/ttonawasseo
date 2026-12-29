@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-30-panniantong-agent-reach",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T00:04:23+09:00",
+    "vendor": "Panniantong",
+    "vendorSlug": "panniantong",
+    "title": "Agent-Reach — API 비용 없이 웹을 탐색하는 AI 에이전트 CLI",
+    "summary": "트위터, 레딧, 유튜브, 깃허브 등을 API 비용 없이 하나의 CLI로 검색하고 읽을 수 있는 오픈소스 도구입니다.",
+    "highlights": [
+      "트위터·레딧·유튜브·깃허브·빌리빌리 등 주요 플랫폼 통합 지원",
+      "별도 API 키나 비용 없이 AI 에이전트에 웹 탐색 기능 부여"
+    ],
+    "category": "agent",
+    "tags": [
+      "AI에이전트",
+      "CLI",
+      "웹검색",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-sergebulaev-linkedin-skills",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T00:04:23+09:00",
+    "vendor": "sergebulaev",
+    "vendorSlug": "sergebulaev",
+    "title": "linkedin-skills — 클로드 코드·코덱스용 링크드인 작성 스킬 12종",
+    "summary": "터미널에서 자연스러운 링크드인 게시글과 댓글을 작성하고 피드를 분석해 주는 오픈소스 에이전트 스킬 모음입니다.",
+    "highlights": [
+      "클로드 코드(Claude Code)와 코덱스(Codex)에서 바로 쓰는 12가지 스킬 제공",
+      "게시글·댓글 초안 작성부터 피드 분석 및 발행 주기 관리까지 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "ClaudeCode",
+      "Codex",
+      "AI스킬",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "MIT 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-openai-codex-ios-preview",
     "date": "2026-12-29",
     "publishedAt": "2026-12-29T18:00:00+09:00",
@@ -56,6 +116,11 @@
         "label": "Product Hunt",
         "url": "https://www.producthunt.com/products/nvidia",
         "type": "official"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "type": "github"
       }
     ]
   },
@@ -85,6 +150,35 @@
         "label": "Product Hunt",
         "url": "https://www.producthunt.com/products/step-3-5-flash",
         "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-orca-v1-4-326",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T06:40:40+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.326 — 통합 사이드바 및 봇 위임 제어 기능 추가",
+    "summary": "프로젝트 선택 없이 바로 대화를 시작할 수 있는 통합 사이드바와 봇별 즉답 제어 기능이 추가되었습니다.",
+    "highlights": [
+      "스레드와 워크스페이스를 한눈에 보는 통합 사이드바(Unified sidebar) 도입",
+      "봇별로 위임·작업 추적을 꺼서 즉각 응답을 받는 설정과 Muse Code·ZCode 기본 지원 추가"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "AI에이전트",
+      "워크스페이스"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "데스크톱·모바일 앱",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.326",
+        "type": "github"
       }
     ]
   },
