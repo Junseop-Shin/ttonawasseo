@@ -1,5 +1,130 @@
 [
   {
+    "id": "2026-12-30-orca-v1-4-327",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T03:31:55+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.327 — 빠른 봇 채팅과 Threads V2·ARM64 지원",
+    "summary": "프로젝트나 워크트리 없이 봇과 바로 채팅하고, Threads V2로 에이전트를 관리할 수 있습니다.",
+    "highlights": [
+      "워크트리 없이 봇·에이전트와 즉시 채팅하는 빠른 실행 뷰 및 Threads V2(스누즈·완료 표시) 추가",
+      "Windows on ARM64 네이티브 설치 파일(orca-windows-setup-arm64.exe) 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "AI에이전트",
+      "ThreadsV2",
+      "ARM64"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "GitHub 릴리즈",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.327",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-orca-android-v0-0-87",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T02:51:54+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca 모바일 Android v0.0.87 — 통합 작업 입력창과 봇 목록 정리",
+    "summary": "+ 버튼 하나로 컴퓨터·모델을 골라 새 작업을 시작하고 홈 화면의 봇 알림을 깔끔하게 관리합니다.",
+    "highlights": [
+      "+ 버튼 내 통합 입력창에서 컴퓨터와 실시간 모델 목록을 선택해 즉시 작업 시작",
+      "홈 화면 'Needs you' 목록을 최대 3개로 정리하고 전체 보기 버튼 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "Android",
+      "모바일",
+      "AI에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "모바일 앱 업데이트",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.87",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-opendatalab-mineru",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T06:03:14+09:00",
+    "vendor": "OpenDataLab",
+    "vendorSlug": "opendatalab",
+    "title": "MinerU — PDF·오피스 문서를 LLM용 마크다운으로 변환하는 오픈소스",
+    "summary": "복잡한 PDF와 오피스 문서를 AI 에이전트 워크플로우에 바로 쓸 수 있는 마크다운·JSON으로 바꿔줍니다.",
+    "highlights": [
+      "복잡한 레이아웃의 PDF·오피스 문서를 LLM 친화적인 마크다운/JSON으로 정밀 변환",
+      "GitHub 주간 트렌딩 +2,587★를 기록하며 에이전트 문서 파싱 도구로 주목"
+    ],
+    "category": "agent",
+    "tags": [
+      "MinerU",
+      "PDF파싱",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/opendatalab/MinerU",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-kanti-tts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-29T23:34:56+09:00",
+    "vendor": "Kanti AI",
+    "vendorSlug": "kanti-ai",
+    "title": "Kanti TTS — 254KB 초경량 CPU 전용 오픈소스 음성 합성 모델",
+    "summary": "GPU 없이 CPU만으로 동작하는 254KB 크기의 초경량 오픈소스 신경망 TTS 모델입니다.",
+    "highlights": [
+      "모델 용량이 254KB에 불과해 엣지 디바이스나 저사양 CPU 환경에서도 실행 가능",
+      "Show HN에서 공개된 오픈소스 신경망 TTS 모델"
+    ],
+    "category": "media",
+    "tags": [
+      "KantiTTS",
+      "TTS",
+      "초경량모델",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "공식 사이트",
+        "url": "https://kantiai.com/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51104266",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-panniantong-agent-reach",
     "date": "2026-12-30",
     "publishedAt": "2026-12-30T00:04:23+09:00",
