@@ -1,5 +1,162 @@
 [
   {
+    "id": "2026-12-31-orca-v1-4-328",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-30T23:57:45+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.328 — 커스텀 ACP·CLI 에이전트와 모바일 워크스페이스 탭",
+    "summary": "설정에서 커스텀 ACP 및 CLI 에이전트를 바로 설치해 쓸 수 있고, 모바일 홈에 워크스페이스 전용 탭이 추가됐습니다.",
+    "highlights": [
+      "공식 ACP 레지스트리 또는 커스텀 ACP·CLI 에이전트를 채팅·터미널·봇에 바로 연동",
+      "커스텀 ACP 에이전트에서도 서브에이전트(subagents) 실행 현황 표시 지원",
+      "모바일 하단 바에 Workspaces 전용 탭을 추가해 작업 공간 접근성 개선"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "ACP",
+      "커스텀에이전트",
+      "모바일"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "데스크톱·모바일 업데이트",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-anhao-ai-pose-gallery-zh",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T00:03:25+09:00",
+    "vendor": "GitHub Trending",
+    "vendorSlug": "github",
+    "title": "ai-pose-gallery-zh — AI 캐릭터 레퍼런스·포즈 워크벤치 오픈소스",
+    "summary": "1,000여 종의 캐릭터 시트·포즈·의상 레퍼런스와 ComfyUI·GPT Image·Gemini·Qwen 연동을 지원하는 오픈소스입니다.",
+    "highlights": [
+      "3면도·의상·포즈(Depth)·초상화 등 4-in-1 AI 캐릭터 레퍼런스 갤러리 제공",
+      "GPT Image, Gemini, Qwen, Doubao, PixAI 및 ComfyUI Studio 플러그인 연동",
+      "GitHub 주간 트렌딩 2,195스타 이상 기록"
+    ],
+    "category": "media",
+    "tags": [
+      "ComfyUI",
+      "캐릭터레퍼런스",
+      "오픈소스",
+      "이미지생성"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-workflou",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-30T06:55:23+09:00",
+    "vendor": "workflou",
+    "vendorSlug": "workflou",
+    "title": "workflou — AI가 짠 앱의 구조와 동작을 한눈에 보는 시각화 툴",
+    "summary": "AI 코딩 도구로 만든 애플리케이션이 실제로 어떻게 연결되고 동작하는지 흐름을 파악하게 해주는 도구입니다.",
+    "highlights": [
+      "AI가 생성한 앱 코드의 실행 흐름과 구조를 시각적으로 탐색",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "coding",
+    "tags": [
+      "workflou",
+      "코드시각화",
+      "AI코딩",
+      "ProductHunt"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/workflou",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-trapman",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-29T20:30:35+09:00",
+    "vendor": "Trapman",
+    "vendorSlug": "trapman",
+    "title": "Trapman — AI 공격 에이전트를 가두는 무한 허니팟 미로 오픈소스",
+    "summary": "ARTEX 같은 자율 AI 공격 에이전트가 시스템에 침투할 때 무한 미로로 유인해 시간을 끄는 보안 허니팟 도구입니다.",
+    "highlights": [
+      "AI 기반 자동화 공격 에이전트를 탐지하고 끝없는 가짜 경로로 유도",
+      "Show HN에서 160점 이상 호응을 얻은 오픈소스 보안 프로젝트"
+    ],
+    "category": "security",
+    "tags": [
+      "Trapman",
+      "AI보안",
+      "허니팟",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/colombo-77/trapman",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51102137",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-github-copilot-automations-jetbrains",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-29T16:13:40+09:00",
+    "vendor": "GitHub",
+    "vendorSlug": "github",
+    "title": "GitHub Copilot Automations for JetBrains — 반복 코딩 작업 예약",
+    "summary": "JetBrains IDE 안에서 반복적인 AI 코딩 작업을 스케줄링해 자동으로 실행할 수 있는 기능입니다.",
+    "highlights": [
+      "IntelliJ·WebStorm 등 JetBrains IDE에서 주기적 AI 코딩 태스크 예약 지원",
+      "테스트·리팩토링 등 반복 작업을 백그라운드 자동화로 처리"
+    ],
+    "category": "coding",
+    "tags": [
+      "GitHubCopilot",
+      "JetBrains",
+      "자동화",
+      "코딩에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Copilot 구독",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/github-copilot",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-orca-android-v0-0-88",
     "date": "2026-12-30",
     "publishedAt": "2026-12-30T11:37:00+09:00",
