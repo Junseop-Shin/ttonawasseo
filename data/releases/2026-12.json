@@ -1,5 +1,126 @@
 [
   {
+    "id": "2026-12-31-tencent-hy-hypa",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-28T22:25:05+09:00",
+    "vendor": "Tencent",
+    "vendorSlug": "tencent",
+    "title": "Tencent Hy Hypa — 로봇 제어에 맞춘 코딩 에이전트 하네스",
+    "summary": "코딩 에이전트 하네스 구조를 로봇 제어 영역으로 확장해 적용한 텐센트의 신기능입니다.",
+    "highlights": [
+      "코딩 에이전트용 하네스를 로봇 제어 태스크에 맞게 적응",
+      "Product Hunt AI 카테고리 신규 공개"
+    ],
+    "category": "agent",
+    "tags": [
+      "Tencent",
+      "로보틱스",
+      "코딩에이전트",
+      "하네스"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 공개",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/hunyuan-a13b",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-ideogram-canvas",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-29T18:56:25+09:00",
+    "vendor": "Ideogram",
+    "vendorSlug": "ideogram",
+    "title": "Ideogram Canvas — 이미지·영상·3D용 재사용 AI 워크플로우",
+    "summary": "이미지, 비디오, 3D 생성 작업을 재사용 가능한 AI 워크플로우로 구성할 수 있는 캔버스 도구입니다.",
+    "highlights": [
+      "이미지·영상·3D 생성 파이프라인을 노드형 워크플로우로 저장 및 재사용",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "media",
+    "tags": [
+      "Ideogram",
+      "AI워크플로우",
+      "이미지생성",
+      "3D"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/ideogram",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-tesser",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-30T06:38:16+09:00",
+    "vendor": "Tesser",
+    "vendorSlug": "tesser",
+    "title": "Tesser — 코딩 에이전트와 워크트리마다 띄우는 클라우드 머신",
+    "summary": "각 코딩 에이전트와 Git 워크트리별로 독립된 클라우드 개발 환경을 제공하는 도구입니다.",
+    "highlights": [
+      "코딩 에이전트 및 워크트리 단위로 격리된 클라우드 머신 할당",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "coding",
+    "tags": [
+      "Tesser",
+      "코딩에이전트",
+      "워크트리",
+      "클라우드"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/tesser-2",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-orca-android-v0-0-89",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T00:51:15+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca 모바일 Android v0.0.89 — 하단 워크스페이스 탭과 빠른 생성",
+    "summary": "모바일 홈 하단 바에 워크스페이스 탭이 기본 배치되고, 새 워크스페이스 입력창이 더 빨라졌습니다.",
+    "highlights": [
+      "하단 바가 Feed·Bots·Threads·Workspaces·More 구성으로 개편",
+      "타이핑 시작과 동시에 프로젝트를 찾아주는 빠른 새 워크스페이스 입력창 지원",
+      "Chat UI 설정 시 에이전트가 채팅 화면으로 바로 열리도록 개선"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "모바일",
+      "워크스페이스",
+      "에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "모바일 앱 업데이트",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.89",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-orca-v1-4-328",
     "date": "2026-12-31",
     "publishedAt": "2026-12-30T23:57:45+09:00",
