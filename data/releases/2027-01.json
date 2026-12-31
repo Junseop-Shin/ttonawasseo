@@ -1,0 +1,185 @@
+[
+  {
+    "id": "2027-01-01-orca-v1-4-329",
+    "date": "2027-01-01",
+    "publishedAt": "2026-12-31T21:06:43+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.329 — 채팅 내 diff 확인 및 모바일 UI 개편",
+    "summary": "에이전트 승인 전 수정 diff를 채팅에서 바로 확인하고 모바일 앱과 리눅스 서버 자동 업데이트를 강화했습니다.",
+    "highlights": [
+      "에이전트 파일 수정 승인 전 채팅 창에서 변경 diff 직접 확인",
+      "iOS 27 스타일의 모바일 앱 UI 개편 및 Linux x64 서버 자동 업데이트 지원",
+      "텔레그램·Feishu/Lark 봇 기능 강화 및 !new·!compact 명령어 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "에이전트",
+      "모바일",
+      "diff"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "GitHub 릴리즈",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-raea-render-anything-engine",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T00:03:36+09:00",
+    "vendor": "GitHub",
+    "vendorSlug": "github",
+    "title": "raea — AI 지시로 영상·3D·게임 만드는 로컬 GPU 엔진",
+    "summary": "AI에게 지시해 TypeScript와 Three.js 기반의 영상·모션 그래픽·3D·게임을 로컬 GPU로 렌더링하는 오픈소스 엔진입니다.",
+    "highlights": [
+      "TypeScript, Solid, Three.js 기반으로 영상·3D·게임 제작 지원",
+      "클라우드 없이 macOS·Linux·Windows 로컬 GPU에서 직접 렌더링",
+      "GitHub 주간 트렌딩 스타 +2,202개 기록"
+    ],
+    "category": "media",
+    "tags": [
+      "raea",
+      "3D",
+      "Three.js",
+      "로컬GPU"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub 저장소",
+        "url": "https://github.com/shinyobjectz/raea",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-dsh-go-mobile-agent",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T00:03:36+09:00",
+    "vendor": "GitHub",
+    "vendorSlug": "github",
+    "title": "dsh-Go — 폰에서 실행·원격 제어하는 코딩 에이전트 하네스",
+    "summary": "Claude Code, Codex, DeepSeek 등 코딩 에이전트를 스마트폰 로컬에서 실행하거나 PC를 원격 제어하는 도구입니다.",
+    "highlights": [
+      "DeepSeek, Claude Code, Codex, Antigravity 등 주요 에이전트 통합 지원",
+      "모바일 기기 로컬 실행 및 PC 원격 제어 기능 제공",
+      "GitHub 주간 트렌딩 스타 +15,456개 급상승"
+    ],
+    "category": "agent",
+    "tags": [
+      "dsh-Go",
+      "코딩에이전트",
+      "모바일",
+      "원격제어"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub 저장소",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-unsloth-creative-studio",
+    "date": "2027-01-01",
+    "publishedAt": "2026-12-31T13:02:02+09:00",
+    "vendor": "Unsloth",
+    "vendorSlug": "unsloth",
+    "title": "Unsloth Creative Studio — 로컬 AI 기반 이미지·영상·오디오 제작",
+    "summary": "외부 클라우드 없이 로컬 AI 모델을 활용해 이미지, 비디오, 오디오를 한곳에서 생성하는 크리에이티브 스튜디오입니다.",
+    "highlights": [
+      "로컬 환경에서 이미지·비디오·오디오 멀티모달 콘텐츠 생성 지원",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "media",
+    "tags": [
+      "Unsloth",
+      "로컬AI",
+      "멀티모달",
+      "콘텐츠생성"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/unsloth",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-firecrawl-people-search",
+    "date": "2027-01-01",
+    "publishedAt": "2026-12-30T03:03:33+09:00",
+    "vendor": "Firecrawl",
+    "vendorSlug": "firecrawl",
+    "title": "Firecrawl People Search — ChatGPT·Claude 내 2.5억 명 인물 검색",
+    "summary": "ChatGPT와 Claude 대화창 안에서 2억 5천만 명 이상의 인물 정보를 바로 검색할 수 있는 기능입니다.",
+    "highlights": [
+      "2억 5천만 명 이상의 인물 데이터베이스를 AI 챗봇에서 직접 조회",
+      "ChatGPT 및 Claude 연동 지원"
+    ],
+    "category": "tool",
+    "tags": [
+      "Firecrawl",
+      "인물검색",
+      "ChatGPT",
+      "Claude"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-meta-actionmesh-v2",
+    "date": "2027-01-01",
+    "publishedAt": "2026-12-29T21:12:23+09:00",
+    "vendor": "Meta",
+    "vendorSlug": "meta",
+    "title": "ActionMeshV2 by Meta — 영상을 움직이는 3D 모델로 변환",
+    "summary": "일반 비디오 영상을 입력하면 움직이는 3D 모델로 변환해 주는 Meta의 신규 AI 도구입니다.",
+    "highlights": [
+      "비디오 속 객체와 움직임을 3D 메쉬 모델로 자동 변환",
+      "Product Hunt AI 카테고리 신규 공개"
+    ],
+    "category": "media",
+    "tags": [
+      "Meta",
+      "ActionMeshV2",
+      "3D생성",
+      "비디오"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "Product Hunt 공개",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/meta",
+        "type": "official"
+      }
+    ]
+  }
+]
