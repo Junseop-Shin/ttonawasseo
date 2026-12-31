@@ -1,5 +1,41 @@
 [
   {
+    "id": "2027-01-01-river-river-1-base",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T03:35:42+09:00",
+    "vendor": "River",
+    "vendorSlug": "river",
+    "title": "River-1-Base — 2.66T 파라미터 오픈웨이트 모델 공개",
+    "summary": "토큰당 52.8B 파라미터만 활성화하고 1M 컨텍스트를 지원하는 초고효율 2.66T 오픈웨이트 파운데이션 모델입니다.",
+    "highlights": [
+      "전체 2.66T 파라미터 중 토큰당 52.8B만 활성화(50배 희소성)",
+      "네이티브 1M 토큰 컨텍스트 윈도우 및 Hugging Face 가중치 공개",
+      "NVIDIA GB300 기반 57% MFU 학습 효율로 2~10배 연산량 모델 상회"
+    ],
+    "category": "model",
+    "tags": [
+      "오픈웨이트",
+      "파운데이션 모델",
+      "1M 컨텍스트",
+      "MoE"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "오픈웨이트(Hugging Face)",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://river.ai/river-1-base",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51136885",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-orca-v1-4-329",
     "date": "2027-01-01",
     "publishedAt": "2026-12-31T21:06:43+09:00",
