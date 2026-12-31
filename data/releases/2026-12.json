@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-31-naver-bird-smartplace",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T20:34:40+09:00",
+    "vendor": "Naver",
+    "vendorSlug": "naver",
+    "title": "네이버 버드 — 스마트플레이스 연동으로 매장·리뷰 AI 관리",
+    "summary": "네이버 AI 비서 버드와 대화만으로 매장 정보 수정부터 리뷰 요약, 답글 초안 작성까지 처리할 수 있습니다.",
+    "highlights": [
+      "스마트플레이스 API 연동으로 업체 정보 등록·수정 및 마케팅·통계 확인 지원",
+      "매장 리뷰 반응 요약 및 미답변 신규 리뷰 답글 초안 생성 기능 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Naver",
+      "네이버버드",
+      "스마트플레이스",
+      "AI비서"
+    ],
+    "importance": "notable",
+    "pricing": "free",
+    "pricingNote": "스마트플레이스 사업주 무료 연동",
+    "links": [
+      {
+        "label": "AI타임스 기사",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219046",
+        "type": "article"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-tencent-hy-hypa",
     "date": "2026-12-31",
     "publishedAt": "2026-12-28T22:25:05+09:00",
