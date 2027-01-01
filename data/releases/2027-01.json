@@ -1,5 +1,36 @@
 [
   {
+    "id": "2027-01-02-bytedance-deer-flow",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T00:04:45+09:00",
+    "vendor": "ByteDance",
+    "vendorSlug": "bytedance",
+    "title": "DeerFlow — 장시간 리서치·코딩을 수행하는 오픈소스 에이전트 하네스",
+    "summary": "샌드박스, 메모리, 서브에이전트를 결합해 수 분에서 수 시간 걸리는 복합 작업을 처리하는 오픈소스 슈퍼에이전트 하네스입니다.",
+    "highlights": [
+      "리서치·코딩·콘텐츠 생성을 아우르는 장시간(long-horizon) 에이전트 워크플로우 지원",
+      "샌드박스 실행 환경과 메모리·스킬·서브에이전트·메시지 게이트웨이 기본 탑재",
+      "GitHub 주간 트렌딩 1,368스타를 기록하며 빠르게 주목받는 오픈소스 프로젝트"
+    ],
+    "category": "agent",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "ByteDance",
+      "하네스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/bytedance/deer-flow",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-grumbo",
     "date": "2027-01-01",
     "publishedAt": "2027-01-01T02:44:21+09:00",
