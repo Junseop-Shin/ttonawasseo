@@ -31,6 +31,103 @@
     ]
   },
   {
+    "id": "2027-01-01-tesla-optimus-gen-3",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T20:55:06+09:00",
+    "vendor": "Tesla",
+    "vendorSlug": "tesla",
+    "title": "옵티머스 3세대 — 원격 조종 없이 자율 주행·축구하는 휴머노이드",
+    "summary": "테슬라가 내장 카메라와 AI 연산만으로 야외에서 축구하고 물체를 운반하는 휴머노이드 로봇 3세대를 공개했습니다.",
+    "highlights": [
+      "원격 조종 없이 내장 카메라와 온보드 AI만으로 완전 자율 동작",
+      "야외 잔디 구장에서 달리며 축구공을 몰고 상대 움직임에 실시간 대응",
+      "작업 실패 상황에도 스스로 복구·대응하는 자율 제어 기술 강화"
+    ],
+    "category": "agent",
+    "tags": [
+      "Tesla",
+      "옵티머스",
+      "휴머노이드",
+      "로보틱스"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "하드웨어 제품",
+    "links": [
+      {
+        "label": "AI타임스 보도",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-xiaomi-robotics-2",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T05:38:58+09:00",
+    "vendor": "Xiaomi",
+    "vendorSlug": "xiaomi",
+    "title": "Xiaomi-Robotics-2 — 200여 개 로봇 작업을 수행하는 단일 AI 모델",
+    "summary": "하나의 AI 모델로 200가지 이상의 실제 물리적 로봇 작업을 처리하는 범용 로보틱스 모델입니다.",
+    "highlights": [
+      "단일 모델로 200개 이상의 실세계 로봇 제어 작업 수행",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "model",
+    "tags": [
+      "Xiaomi",
+      "로보틱스",
+      "AI모델",
+      "ProductHunt"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/xiaomi",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-river-river-1-base",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T03:35:42+09:00",
+    "vendor": "River",
+    "vendorSlug": "river",
+    "title": "River-1-Base — 2.66T 파라미터 오픈웨이트 모델 공개",
+    "summary": "토큰당 52.8B 파라미터만 활성화하고 1M 컨텍스트를 지원하는 초고효율 2.66T 오픈웨이트 파운데이션 모델입니다.",
+    "highlights": [
+      "전체 2.66T 파라미터 중 토큰당 52.8B만 활성화(50배 희소성)",
+      "네이티브 1M 토큰 컨텍스트 윈도우 및 Hugging Face 가중치 공개",
+      "NVIDIA GB300 기반 57% MFU 학습 효율로 2~10배 연산량 모델 상회"
+    ],
+    "category": "model",
+    "tags": [
+      "오픈웨이트",
+      "파운데이션 모델",
+      "1M 컨텍스트",
+      "MoE"
+    ],
+    "importance": "major",
+    "pricing": "opensource",
+    "pricingNote": "오픈웨이트(Hugging Face)",
+    "links": [
+      {
+        "label": "공식 발표",
+        "url": "https://river.ai/river-1-base",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51136885",
+        "type": "community"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-grumbo",
     "date": "2027-01-01",
     "publishedAt": "2027-01-01T02:44:21+09:00",
@@ -87,162 +184,6 @@
         "label": "Product Hunt",
         "url": "https://www.producthunt.com/products/lucebox",
         "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2027-01-01-tesla-optimus-gen-3",
-    "date": "2027-01-01",
-    "publishedAt": "2027-01-01T20:55:06+09:00",
-    "vendor": "Tesla",
-    "vendorSlug": "tesla",
-    "title": "옵티머스 3세대 — 원격 조종 없이 자율 주행·축구하는 휴머노이드",
-    "summary": "테슬라가 내장 카메라와 AI 연산만으로 야외에서 축구하고 물체를 운반하는 휴머노이드 로봇 3세대를 공개했습니다.",
-    "highlights": [
-      "원격 조종 없이 내장 카메라와 온보드 AI만으로 완전 자율 동작",
-      "야외 잔디 구장에서 달리며 축구공을 몰고 상대 움직임에 실시간 대응",
-      "작업 실패 상황에도 스스로 복구·대응하는 자율 제어 기술 강화"
-    ],
-    "category": "agent",
-    "tags": [
-      "Tesla",
-      "옵티머스",
-      "휴머노이드",
-      "로보틱스"
-    ],
-    "importance": "major",
-    "pricing": "paid",
-    "pricingNote": "하드웨어 제품",
-    "links": [
-      {
-        "label": "AI타임스 보도",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
-        "type": "article"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-29-aware-remote-sessions",
-    "date": "2026-12-29",
-    "publishedAt": "2026-12-29T17:24:10+09:00",
-    "vendor": "Aware",
-    "vendorSlug": "aware",
-    "title": "Remote for Aware Sessions — 코딩 에이전트 세션 실시간 링크 공유",
-    "summary": "진행 중인 코딩 에이전트 세션을 링크 하나로 팀원이나 다른 기기에 실시간 공유할 수 있는 툴입니다.",
-    "highlights": [
-      "실행 중인 코딩 에이전트 세션을 별도 설정 없이 링크로 즉시 공유",
-      "원격 환경에서도 에이전트 작업 현황을 실시간으로 확인 가능"
-    ],
-    "category": "coding",
-    "tags": [
-      "코딩 에이전트",
-      "세션 공유",
-      "원격 협업"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "Product Hunt 출시",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/aware-10",
-        "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-29-yapshelf-second-brain",
-    "date": "2026-12-29",
-    "publishedAt": "2026-12-29T15:23:27+09:00",
-    "vendor": "YapShelf",
-    "vendorSlug": "yapshelf",
-    "title": "YapShelf — 기존 AI 대화를 세컨드 브레인으로 정리",
-    "summary": "여러 AI 서비스에 흩어져 있던 기존 대화 기록을 모아 검색·활용 가능한 개인 지식 베이스로 바꿔줍니다.",
-    "highlights": [
-      "기존에 나눈 AI 채팅 기록을 자동으로 구조화해 세컨드 브레인 구축",
-      "과거 대화 속 아이디어와 답변을 빠르게 다시 찾아 재활용 가능"
-    ],
-    "category": "tool",
-    "tags": [
-      "세컨드 브레인",
-      "지식 관리",
-      "AI 채팅"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "Product Hunt 출시",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/yapshelf",
-        "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2027-01-01-river-river-1-base",
-    "date": "2027-01-01",
-    "publishedAt": "2027-01-01T03:35:42+09:00",
-    "vendor": "River",
-    "vendorSlug": "river",
-    "title": "River-1-Base — 2.66T 파라미터 오픈웨이트 모델 공개",
-    "summary": "토큰당 52.8B 파라미터만 활성화하고 1M 컨텍스트를 지원하는 초고효율 2.66T 오픈웨이트 파운데이션 모델입니다.",
-    "highlights": [
-      "전체 2.66T 파라미터 중 토큰당 52.8B만 활성화(50배 희소성)",
-      "네이티브 1M 토큰 컨텍스트 윈도우 및 Hugging Face 가중치 공개",
-      "NVIDIA GB300 기반 57% MFU 학습 효율로 2~10배 연산량 모델 상회"
-    ],
-    "category": "model",
-    "tags": [
-      "오픈웨이트",
-      "파운데이션 모델",
-      "1M 컨텍스트",
-      "MoE"
-    ],
-    "importance": "major",
-    "pricing": "opensource",
-    "pricingNote": "오픈웨이트(Hugging Face)",
-    "links": [
-      {
-        "label": "공식 발표",
-        "url": "https://river.ai/river-1-base",
-        "type": "official"
-      },
-      {
-        "label": "HN 토론",
-        "url": "https://news.ycombinator.com/item?id=51136885",
-        "type": "community"
-      }
-    ]
-  },
-  {
-    "id": "2027-01-01-orca-v1-4-329",
-    "date": "2027-01-01",
-    "publishedAt": "2026-12-31T21:06:43+09:00",
-    "vendor": "Orca",
-    "vendorSlug": "orca",
-    "title": "Orca v1.4.329 — 채팅 내 diff 확인 및 모바일 UI 개편",
-    "summary": "에이전트 승인 전 수정 diff를 채팅에서 바로 확인하고 모바일 앱과 리눅스 서버 자동 업데이트를 강화했습니다.",
-    "highlights": [
-      "에이전트 파일 수정 승인 전 채팅 창에서 변경 diff 직접 확인",
-      "iOS 27 스타일의 모바일 앱 UI 개편 및 Linux x64 서버 자동 업데이트 지원",
-      "텔레그램·Feishu/Lark 봇 기능 강화 및 !new·!compact 명령어 지원"
-    ],
-    "category": "agent",
-    "tags": [
-      "Orca",
-      "에이전트",
-      "모바일",
-      "diff"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "GitHub 릴리즈",
-    "links": [
-      {
-        "label": "GitHub 릴리즈",
-        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329",
-        "type": "github"
       }
     ]
   },
@@ -304,6 +245,42 @@
       {
         "label": "GitHub 저장소",
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-orca-v1-4-329",
+    "date": "2027-01-01",
+    "publishedAt": "2026-12-31T21:06:43+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.329 — 채팅 내 diff 확인 및 모바일 UI 개편",
+    "summary": "에이전트 승인 전 수정 diff를 채팅에서 바로 확인하고 모바일 앱과 리눅스 서버 자동 업데이트를 강화했습니다.",
+    "highlights": [
+      "에이전트 파일 수정 승인 전 채팅 창에서 변경 diff 직접 확인",
+      "iOS 27 스타일의 모바일 앱 UI 개편 및 Linux x64 서버 자동 업데이트 지원",
+      "텔레그램·Feishu/Lark 봇 기능 강화 및 !new·!compact 명령어 지원"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "에이전트",
+      "모바일",
+      "diff"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "GitHub 릴리즈",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329",
+        "type": "github"
+      },
+      {
+        "label": "Android v0.0.90",
+        "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.90",
         "type": "github"
       }
     ]
@@ -394,6 +371,64 @@
       {
         "label": "Product Hunt",
         "url": "https://www.producthunt.com/products/meta",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-aware-remote-sessions",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T17:24:10+09:00",
+    "vendor": "Aware",
+    "vendorSlug": "aware",
+    "title": "Remote for Aware Sessions — 코딩 에이전트 세션 실시간 링크 공유",
+    "summary": "진행 중인 코딩 에이전트 세션을 링크 하나로 팀원이나 다른 기기에 실시간 공유할 수 있는 툴입니다.",
+    "highlights": [
+      "실행 중인 코딩 에이전트 세션을 별도 설정 없이 링크로 즉시 공유",
+      "원격 환경에서도 에이전트 작업 현황을 실시간으로 확인 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "코딩 에이전트",
+      "세션 공유",
+      "원격 협업"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/aware-10",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-yapshelf-second-brain",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T15:23:27+09:00",
+    "vendor": "YapShelf",
+    "vendorSlug": "yapshelf",
+    "title": "YapShelf — 기존 AI 대화를 세컨드 브레인으로 정리",
+    "summary": "여러 AI 서비스에 흩어져 있던 기존 대화 기록을 모아 검색·활용 가능한 개인 지식 베이스로 바꿔줍니다.",
+    "highlights": [
+      "기존에 나눈 AI 채팅 기록을 자동으로 구조화해 세컨드 브레인 구축",
+      "과거 대화 속 아이디어와 답변을 빠르게 다시 찾아 재활용 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "세컨드 브레인",
+      "지식 관리",
+      "AI 채팅"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/yapshelf",
         "type": "official"
       }
     ]

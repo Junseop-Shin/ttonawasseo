@@ -1,22 +1,22 @@
 [
   {
-    "id": "2026-12-30-metal-parallel-agents",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-30T05:27:57+09:00",
-    "vendor": "Metal",
-    "vendorSlug": "metal",
-    "title": "Metal — Mac에서 코딩 에이전트를 병렬로 실행하는 도구",
-    "summary": "macOS 환경에서 여러 코딩 에이전트를 동시에 띄워 병렬로 작업을 처리할 수 있는 툴입니다.",
+    "id": "2026-12-31-starvessel",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T23:08:46+09:00",
+    "vendor": "StarVessel",
+    "vendorSlug": "starvessel",
+    "title": "StarVessel — 모델 요청 내역을 투명하게 보여주는 코딩 에이전트",
+    "summary": "각 LLM 요청에 어떤 컨텍스트와 프롬프트가 들어갔는지 한눈에 확인할 수 있는 코딩 에이전트입니다.",
     "highlights": [
-      "Mac 로컬 환경에서 다수의 코딩 에이전트 병렬 실행 지원",
+      "모델 요청마다 전달된 컨텍스트와 프롬프트 구성을 직관적으로 표시",
       "Product Hunt AI 카테고리 신규 출시"
     ],
     "category": "coding",
     "tags": [
-      "Metal",
+      "StarVessel",
       "코딩에이전트",
-      "Mac",
-      "병렬실행"
+      "디버깅",
+      "ProductHunt"
     ],
     "importance": "notable",
     "pricing": "freemium",
@@ -24,37 +24,8 @@
     "links": [
       {
         "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/metal-3",
+        "url": "https://www.producthunt.com/products/starvessel",
         "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-31-0security-ai-agent",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T02:01:50+09:00",
-    "vendor": "0security",
-    "vendorSlug": "0security",
-    "title": "0security — 취약점 찾고 패치하는 오픈소스 AI 에이전트",
-    "summary": "코드베이스의 보안 취약점을 자동으로 탐지하고 수정 패치까지 생성하는 오픈소스 AI 보안 에이전트입니다.",
-    "highlights": [
-      "오픈소스 AI 에이전트 기반 보안 취약점 자동 탐색",
-      "발견된 보안 홀에 대한 수정 패치 자동 제안"
-    ],
-    "category": "security",
-    "tags": [
-      "보안",
-      "오픈소스",
-      "AI 에이전트"
-    ],
-    "importance": "notable",
-    "pricing": "opensource",
-    "pricingNote": "오픈소스",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/0security",
-        "type": "community"
       }
     ]
   },
@@ -89,53 +60,23 @@
     ]
   },
   {
-    "id": "2026-12-31-tencent-hy-hypa",
+    "id": "2026-12-31-skope",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-28T22:25:05+09:00",
-    "vendor": "Tencent",
-    "vendorSlug": "tencent",
-    "title": "Tencent Hy Hypa — 로봇 제어에 맞춘 코딩 에이전트 하네스",
-    "summary": "코딩 에이전트 하네스 구조를 로봇 제어 영역으로 확장해 적용한 텐센트의 신기능입니다.",
+    "publishedAt": "2026-12-31T17:56:40+09:00",
+    "vendor": "Skope",
+    "vendorSlug": "skope",
+    "title": "Skope — AI 에이전트에 디자인 감각을 더해주는 툴",
+    "summary": "AI 에이전트가 더 세련된 UI·디자인 결과물을 만들 수 있도록 디자인 감각과 기준을 제공하는 도구입니다.",
     "highlights": [
-      "코딩 에이전트용 하네스를 로봇 제어 태스크에 맞게 적응",
-      "Product Hunt AI 카테고리 신규 공개"
-    ],
-    "category": "agent",
-    "tags": [
-      "Tencent",
-      "로보틱스",
-      "코딩에이전트",
-      "하네스"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "Product Hunt 공개",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/hunyuan-a13b",
-        "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-31-ideogram-canvas",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-29T18:56:25+09:00",
-    "vendor": "Ideogram",
-    "vendorSlug": "ideogram",
-    "title": "Ideogram Canvas — 이미지·영상·3D용 재사용 AI 워크플로우",
-    "summary": "이미지, 비디오, 3D 생성 작업을 재사용 가능한 AI 워크플로우로 구성할 수 있는 캔버스 도구입니다.",
-    "highlights": [
-      "이미지·영상·3D 생성 파이프라인을 노드형 워크플로우로 저장 및 재사용",
+      "AI 에이전트의 UI·프론트엔드 작업에 일관된 디자인 감각 부여",
       "Product Hunt AI 카테고리 신규 출시"
     ],
-    "category": "media",
+    "category": "design",
     "tags": [
-      "Ideogram",
-      "AI워크플로우",
-      "이미지생성",
-      "3D"
+      "Skope",
+      "디자인",
+      "AI에이전트",
+      "ProductHunt"
     ],
     "importance": "notable",
     "pricing": "freemium",
@@ -143,38 +84,37 @@
     "links": [
       {
         "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/ideogram",
+        "url": "https://www.producthunt.com/products/skope-4",
         "type": "official"
       }
     ]
   },
   {
-    "id": "2026-12-31-tesser",
+    "id": "2026-12-31-0security-ai-agent",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-30T06:38:16+09:00",
-    "vendor": "Tesser",
-    "vendorSlug": "tesser",
-    "title": "Tesser — 코딩 에이전트와 워크트리마다 띄우는 클라우드 머신",
-    "summary": "각 코딩 에이전트와 Git 워크트리별로 독립된 클라우드 개발 환경을 제공하는 도구입니다.",
+    "publishedAt": "2026-12-31T02:01:50+09:00",
+    "vendor": "0security",
+    "vendorSlug": "0security",
+    "title": "0security — 취약점 찾고 패치하는 오픈소스 AI 에이전트",
+    "summary": "코드베이스의 보안 취약점을 자동으로 탐지하고 수정 패치까지 생성하는 오픈소스 AI 보안 에이전트입니다.",
     "highlights": [
-      "코딩 에이전트 및 워크트리 단위로 격리된 클라우드 머신 할당",
-      "Product Hunt AI 카테고리 신규 출시"
+      "오픈소스 AI 에이전트 기반 보안 취약점 자동 탐색",
+      "발견된 보안 홀에 대한 수정 패치 자동 제안"
     ],
-    "category": "coding",
+    "category": "security",
     "tags": [
-      "Tesser",
-      "코딩에이전트",
-      "워크트리",
-      "클라우드"
+      "보안",
+      "오픈소스",
+      "AI 에이전트"
     ],
     "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "Product Hunt 출시",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
     "links": [
       {
         "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/tesser-2",
-        "type": "official"
+        "url": "https://www.producthunt.com/products/0security",
+        "type": "community"
       }
     ]
   },
@@ -205,37 +145,6 @@
       {
         "label": "GitHub",
         "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.89",
-        "type": "github"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-31-orca-v1-4-328",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-30T23:57:45+09:00",
-    "vendor": "Orca",
-    "vendorSlug": "orca",
-    "title": "Orca v1.4.328 — 커스텀 ACP·CLI 에이전트와 모바일 워크스페이스 탭",
-    "summary": "설정에서 커스텀 ACP 및 CLI 에이전트를 바로 설치해 쓸 수 있고, 모바일 홈에 워크스페이스 전용 탭이 추가됐습니다.",
-    "highlights": [
-      "공식 ACP 레지스트리 또는 커스텀 ACP·CLI 에이전트를 채팅·터미널·봇에 바로 연동",
-      "커스텀 ACP 에이전트에서도 서브에이전트(subagents) 실행 현황 표시 지원",
-      "모바일 하단 바에 Workspaces 전용 탭을 추가해 작업 공간 접근성 개선"
-    ],
-    "category": "agent",
-    "tags": [
-      "Orca",
-      "ACP",
-      "커스텀에이전트",
-      "모바일"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "데스크톱·모바일 업데이트",
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328",
         "type": "github"
       }
     ]
@@ -272,97 +181,33 @@
     ]
   },
   {
-    "id": "2026-12-31-workflou",
+    "id": "2026-12-31-orca-v1-4-328",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-30T06:55:23+09:00",
-    "vendor": "workflou",
-    "vendorSlug": "workflou",
-    "title": "workflou — AI가 짠 앱의 구조와 동작을 한눈에 보는 시각화 툴",
-    "summary": "AI 코딩 도구로 만든 애플리케이션이 실제로 어떻게 연결되고 동작하는지 흐름을 파악하게 해주는 도구입니다.",
+    "publishedAt": "2026-12-30T23:57:45+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.328 — 커스텀 ACP·CLI 에이전트와 모바일 워크스페이스 탭",
+    "summary": "설정에서 커스텀 ACP 및 CLI 에이전트를 바로 설치해 쓸 수 있고, 모바일 홈에 워크스페이스 전용 탭이 추가됐습니다.",
     "highlights": [
-      "AI가 생성한 앱 코드의 실행 흐름과 구조를 시각적으로 탐색",
-      "Product Hunt AI 카테고리 신규 출시"
+      "공식 ACP 레지스트리 또는 커스텀 ACP·CLI 에이전트를 채팅·터미널·봇에 바로 연동",
+      "커스텀 ACP 에이전트에서도 서브에이전트(subagents) 실행 현황 표시 지원",
+      "모바일 하단 바에 Workspaces 전용 탭을 추가해 작업 공간 접근성 개선"
     ],
-    "category": "coding",
+    "category": "agent",
     "tags": [
-      "workflou",
-      "코드시각화",
-      "AI코딩",
-      "ProductHunt"
+      "Orca",
+      "ACP",
+      "커스텀에이전트",
+      "모바일"
     ],
     "importance": "notable",
     "pricing": "freemium",
-    "pricingNote": "Product Hunt 출시",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/workflou",
-        "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-31-trapman",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-29T20:30:35+09:00",
-    "vendor": "Trapman",
-    "vendorSlug": "trapman",
-    "title": "Trapman — AI 공격 에이전트를 가두는 무한 허니팟 미로 오픈소스",
-    "summary": "ARTEX 같은 자율 AI 공격 에이전트가 시스템에 침투할 때 무한 미로로 유인해 시간을 끄는 보안 허니팟 도구입니다.",
-    "highlights": [
-      "AI 기반 자동화 공격 에이전트를 탐지하고 끝없는 가짜 경로로 유도",
-      "Show HN에서 160점 이상 호응을 얻은 오픈소스 보안 프로젝트"
-    ],
-    "category": "security",
-    "tags": [
-      "Trapman",
-      "AI보안",
-      "허니팟",
-      "오픈소스"
-    ],
-    "importance": "notable",
-    "pricing": "opensource",
-    "pricingNote": "오픈소스",
+    "pricingNote": "데스크톱·모바일 업데이트",
     "links": [
       {
         "label": "GitHub",
-        "url": "https://github.com/colombo-77/trapman",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328",
         "type": "github"
-      },
-      {
-        "label": "HN 토론",
-        "url": "https://news.ycombinator.com/item?id=51102137",
-        "type": "community"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-31-github-copilot-automations-jetbrains",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-29T16:13:40+09:00",
-    "vendor": "GitHub",
-    "vendorSlug": "github",
-    "title": "GitHub Copilot Automations for JetBrains — 반복 코딩 작업 예약",
-    "summary": "JetBrains IDE 안에서 반복적인 AI 코딩 작업을 스케줄링해 자동으로 실행할 수 있는 기능입니다.",
-    "highlights": [
-      "IntelliJ·WebStorm 등 JetBrains IDE에서 주기적 AI 코딩 태스크 예약 지원",
-      "테스트·리팩토링 등 반복 작업을 백그라운드 자동화로 처리"
-    ],
-    "category": "coding",
-    "tags": [
-      "GitHubCopilot",
-      "JetBrains",
-      "자동화",
-      "코딩에이전트"
-    ],
-    "importance": "notable",
-    "pricing": "paid",
-    "pricingNote": "Copilot 구독",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/github-copilot",
-        "type": "official"
       }
     ]
   },
@@ -398,53 +243,23 @@
     ]
   },
   {
-    "id": "2026-12-30-nuko",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-29T15:38:25+09:00",
-    "vendor": "Nuko",
-    "vendorSlug": "nuko",
-    "title": "Nuko — AI 친화적 브라우저 기반 모션 디자인 툴",
-    "summary": "별도 설치 없이 브라우저에서 AI와 함께 모션 그래픽을 제작할 수 있는 디자인 도구입니다.",
+    "id": "2026-12-31-workflou",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-30T06:55:23+09:00",
+    "vendor": "workflou",
+    "vendorSlug": "workflou",
+    "title": "workflou — AI가 짠 앱의 구조와 동작을 한눈에 보는 시각화 툴",
+    "summary": "AI 코딩 도구로 만든 애플리케이션이 실제로 어떻게 연결되고 동작하는지 흐름을 파악하게 해주는 도구입니다.",
     "highlights": [
-      "브라우저 환경에서 바로 실행되는 AI 친화적 모션 디자인 워크플로우",
+      "AI가 생성한 앱 코드의 실행 흐름과 구조를 시각적으로 탐색",
       "Product Hunt AI 카테고리 신규 출시"
-    ],
-    "category": "design",
-    "tags": [
-      "Nuko",
-      "모션디자인",
-      "AI디자인",
-      "웹툴"
-    ],
-    "importance": "notable",
-    "pricing": "freemium",
-    "pricingNote": "Product Hunt 출시",
-    "links": [
-      {
-        "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/nuko",
-        "type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-30-latte",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-28T23:51:36+09:00",
-    "vendor": "Latte",
-    "vendorSlug": "latte",
-    "title": "Latte — 노트북을 덮어도 계속 돌아가는 Claude Code 작업 큐",
-    "summary": "Claude Code 작업을 대기열에 쌓아두면 노트북을 닫고 자는 동안에도 작업을 이어서 처리해 줍니다.",
-    "highlights": [
-      "여러 Claude Code 코딩 작업을 큐(Queue)로 예약해 순차·자동 실행",
-      "로컬 노트북을 닫아도 중단 없이 에이전트 작업을 진행할 수 있는 워크플로우"
     ],
     "category": "coding",
     "tags": [
-      "Latte",
-      "ClaudeCode",
-      "코딩에이전트",
-      "자동화"
+      "workflou",
+      "코드시각화",
+      "AI코딩",
+      "ProductHunt"
     ],
     "importance": "notable",
     "pricing": "freemium",
@@ -452,29 +267,29 @@
     "links": [
       {
         "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/latte",
+        "url": "https://www.producthunt.com/products/workflou",
         "type": "official"
       }
     ]
   },
   {
-    "id": "2026-12-30-clipstyles",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-28T20:22:24+09:00",
-    "vendor": "ClipStyles",
-    "vendorSlug": "clipstyles",
-    "title": "ClipStyles — Claude와 연동해 릴스 영상을 완성하는 비디오 에디터",
-    "summary": "Claude 에이전트 워크플로우에 맞춰 완성된 숏폼·릴스 영상을 만들어주는 영상 편집 도구입니다.",
+    "id": "2026-12-31-tesser",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-30T06:38:16+09:00",
+    "vendor": "Tesser",
+    "vendorSlug": "tesser",
+    "title": "Tesser — 코딩 에이전트와 워크트리마다 띄우는 클라우드 머신",
+    "summary": "각 코딩 에이전트와 Git 워크트리별로 독립된 클라우드 개발 환경을 제공하는 도구입니다.",
     "highlights": [
-      "Claude와 결합해 숏폼·릴스 포맷의 완성본 영상을 빠르게 생성",
+      "코딩 에이전트 및 워크트리 단위로 격리된 클라우드 머신 할당",
       "Product Hunt AI 카테고리 신규 출시"
     ],
-    "category": "media",
+    "category": "coding",
     "tags": [
-      "ClipStyles",
-      "Claude",
-      "영상편집",
-      "릴스"
+      "Tesser",
+      "코딩에이전트",
+      "워크트리",
+      "클라우드"
     ],
     "importance": "notable",
     "pricing": "freemium",
@@ -482,7 +297,67 @@
     "links": [
       {
         "label": "Product Hunt",
-        "url": "https://www.producthunt.com/products/clipstyles",
+        "url": "https://www.producthunt.com/products/tesser-2",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-opendatalab-mineru",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T06:03:14+09:00",
+    "vendor": "OpenDataLab",
+    "vendorSlug": "opendatalab",
+    "title": "MinerU — PDF·오피스 문서를 LLM용 마크다운으로 변환하는 오픈소스",
+    "summary": "복잡한 PDF와 오피스 문서를 AI 에이전트 워크플로우에 바로 쓸 수 있는 마크다운·JSON으로 바꿔줍니다.",
+    "highlights": [
+      "복잡한 레이아웃의 PDF·오피스 문서를 LLM 친화적인 마크다운/JSON으로 정밀 변환",
+      "GitHub 주간 트렌딩 +2,587★를 기록하며 에이전트 문서 파싱 도구로 주목"
+    ],
+    "category": "agent",
+    "tags": [
+      "MinerU",
+      "PDF파싱",
+      "AI에이전트",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "GitHub 오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/opendatalab/MinerU",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-metal-parallel-agents",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T05:27:57+09:00",
+    "vendor": "Metal",
+    "vendorSlug": "metal",
+    "title": "Metal — Mac에서 코딩 에이전트를 병렬로 실행하는 도구",
+    "summary": "macOS 환경에서 여러 코딩 에이전트를 동시에 띄워 병렬로 작업을 처리할 수 있는 툴입니다.",
+    "highlights": [
+      "Mac 로컬 환경에서 다수의 코딩 에이전트 병렬 실행 지원",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "coding",
+    "tags": [
+      "Metal",
+      "코딩에이전트",
+      "Mac",
+      "병렬실행"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/metal-3",
         "type": "official"
       }
     ]
@@ -548,71 +423,6 @@
     ]
   },
   {
-    "id": "2026-12-30-opendatalab-mineru",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-30T06:03:14+09:00",
-    "vendor": "OpenDataLab",
-    "vendorSlug": "opendatalab",
-    "title": "MinerU — PDF·오피스 문서를 LLM용 마크다운으로 변환하는 오픈소스",
-    "summary": "복잡한 PDF와 오피스 문서를 AI 에이전트 워크플로우에 바로 쓸 수 있는 마크다운·JSON으로 바꿔줍니다.",
-    "highlights": [
-      "복잡한 레이아웃의 PDF·오피스 문서를 LLM 친화적인 마크다운/JSON으로 정밀 변환",
-      "GitHub 주간 트렌딩 +2,587★를 기록하며 에이전트 문서 파싱 도구로 주목"
-    ],
-    "category": "agent",
-    "tags": [
-      "MinerU",
-      "PDF파싱",
-      "AI에이전트",
-      "오픈소스"
-    ],
-    "importance": "notable",
-    "pricing": "opensource",
-    "pricingNote": "GitHub 오픈소스",
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/opendatalab/MinerU",
-        "type": "github"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-30-kanti-tts",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-29T23:34:56+09:00",
-    "vendor": "Kanti AI",
-    "vendorSlug": "kanti-ai",
-    "title": "Kanti TTS — 254KB 초경량 CPU 전용 오픈소스 음성 합성 모델",
-    "summary": "GPU 없이 CPU만으로 동작하는 254KB 크기의 초경량 오픈소스 신경망 TTS 모델입니다.",
-    "highlights": [
-      "모델 용량이 254KB에 불과해 엣지 디바이스나 저사양 CPU 환경에서도 실행 가능",
-      "Show HN에서 공개된 오픈소스 신경망 TTS 모델"
-    ],
-    "category": "media",
-    "tags": [
-      "KantiTTS",
-      "TTS",
-      "초경량모델",
-      "오픈소스"
-    ],
-    "importance": "notable",
-    "pricing": "opensource",
-    "pricingNote": "오픈소스",
-    "links": [
-      {
-        "label": "공식 사이트",
-        "url": "https://kantiai.com/",
-        "type": "official"
-      },
-      {
-        "label": "HN 토론",
-        "url": "https://news.ycombinator.com/item?id=51104266",
-        "type": "community"
-      }
-    ]
-  },
-  {
     "id": "2026-12-30-panniantong-agent-reach",
     "date": "2026-12-30",
     "publishedAt": "2026-12-30T00:04:23+09:00",
@@ -673,6 +483,106 @@
     ]
   },
   {
+    "id": "2026-12-30-kanti-tts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-29T23:34:56+09:00",
+    "vendor": "Kanti AI",
+    "vendorSlug": "kanti-ai",
+    "title": "Kanti TTS — 254KB 초경량 CPU 전용 오픈소스 음성 합성 모델",
+    "summary": "GPU 없이 CPU만으로 동작하는 254KB 크기의 초경량 오픈소스 신경망 TTS 모델입니다.",
+    "highlights": [
+      "모델 용량이 254KB에 불과해 엣지 디바이스나 저사양 CPU 환경에서도 실행 가능",
+      "Show HN에서 공개된 오픈소스 신경망 TTS 모델"
+    ],
+    "category": "media",
+    "tags": [
+      "KantiTTS",
+      "TTS",
+      "초경량모델",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "공식 사이트",
+        "url": "https://kantiai.com/",
+        "type": "official"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51104266",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-trapman",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-29T20:30:35+09:00",
+    "vendor": "Trapman",
+    "vendorSlug": "trapman",
+    "title": "Trapman — AI 공격 에이전트를 가두는 무한 허니팟 미로 오픈소스",
+    "summary": "ARTEX 같은 자율 AI 공격 에이전트가 시스템에 침투할 때 무한 미로로 유인해 시간을 끄는 보안 허니팟 도구입니다.",
+    "highlights": [
+      "AI 기반 자동화 공격 에이전트를 탐지하고 끝없는 가짜 경로로 유도",
+      "Show HN에서 160점 이상 호응을 얻은 오픈소스 보안 프로젝트"
+    ],
+    "category": "security",
+    "tags": [
+      "Trapman",
+      "AI보안",
+      "허니팟",
+      "오픈소스"
+    ],
+    "importance": "notable",
+    "pricing": "opensource",
+    "pricingNote": "오픈소스",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/colombo-77/trapman",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=51102137",
+        "type": "community"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-ideogram-canvas",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-29T18:56:25+09:00",
+    "vendor": "Ideogram",
+    "vendorSlug": "ideogram",
+    "title": "Ideogram Canvas — 이미지·영상·3D용 재사용 AI 워크플로우",
+    "summary": "이미지, 비디오, 3D 생성 작업을 재사용 가능한 AI 워크플로우로 구성할 수 있는 캔버스 도구입니다.",
+    "highlights": [
+      "이미지·영상·3D 생성 파이프라인을 노드형 워크플로우로 저장 및 재사용",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "media",
+    "tags": [
+      "Ideogram",
+      "AI워크플로우",
+      "이미지생성",
+      "3D"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/ideogram",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-openai-codex-ios-preview",
     "date": "2026-12-29",
     "publishedAt": "2026-12-29T18:00:00+09:00",
@@ -699,6 +609,66 @@
         "label": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218955",
         "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-github-copilot-automations-jetbrains",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-29T16:13:40+09:00",
+    "vendor": "GitHub",
+    "vendorSlug": "github",
+    "title": "GitHub Copilot Automations for JetBrains — 반복 코딩 작업 예약",
+    "summary": "JetBrains IDE 안에서 반복적인 AI 코딩 작업을 스케줄링해 자동으로 실행할 수 있는 기능입니다.",
+    "highlights": [
+      "IntelliJ·WebStorm 등 JetBrains IDE에서 주기적 AI 코딩 태스크 예약 지원",
+      "테스트·리팩토링 등 반복 작업을 백그라운드 자동화로 처리"
+    ],
+    "category": "coding",
+    "tags": [
+      "GitHubCopilot",
+      "JetBrains",
+      "자동화",
+      "코딩에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "paid",
+    "pricingNote": "Copilot 구독",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/github-copilot",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-nuko",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-29T15:38:25+09:00",
+    "vendor": "Nuko",
+    "vendorSlug": "nuko",
+    "title": "Nuko — AI 친화적 브라우저 기반 모션 디자인 툴",
+    "summary": "별도 설치 없이 브라우저에서 AI와 함께 모션 그래픽을 제작할 수 있는 디자인 도구입니다.",
+    "highlights": [
+      "브라우저 환경에서 바로 실행되는 AI 친화적 모션 디자인 워크플로우",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "design",
+    "tags": [
+      "Nuko",
+      "모션디자인",
+      "AI디자인",
+      "웹툴"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/nuko",
+        "type": "official"
       }
     ]
   },
@@ -922,6 +892,36 @@
     ]
   },
   {
+    "id": "2026-12-30-latte",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-28T23:51:36+09:00",
+    "vendor": "Latte",
+    "vendorSlug": "latte",
+    "title": "Latte — 노트북을 덮어도 계속 돌아가는 Claude Code 작업 큐",
+    "summary": "Claude Code 작업을 대기열에 쌓아두면 노트북을 닫고 자는 동안에도 작업을 이어서 처리해 줍니다.",
+    "highlights": [
+      "여러 Claude Code 코딩 작업을 큐(Queue)로 예약해 순차·자동 실행",
+      "로컬 노트북을 닫아도 중단 없이 에이전트 작업을 진행할 수 있는 워크플로우"
+    ],
+    "category": "coding",
+    "tags": [
+      "Latte",
+      "ClaudeCode",
+      "코딩에이전트",
+      "자동화"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/latte",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-orca-android-v0-0-86",
     "date": "2026-12-28",
     "publishedAt": "2026-12-28T22:45:30+09:00",
@@ -949,6 +949,66 @@
         "label": "GitHub 릴리즈",
         "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.86",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-tencent-hy-hypa",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-28T22:25:05+09:00",
+    "vendor": "Tencent",
+    "vendorSlug": "tencent",
+    "title": "Tencent Hy Hypa — 로봇 제어에 맞춘 코딩 에이전트 하네스",
+    "summary": "코딩 에이전트 하네스 구조를 로봇 제어 영역으로 확장해 적용한 텐센트의 신기능입니다.",
+    "highlights": [
+      "코딩 에이전트용 하네스를 로봇 제어 태스크에 맞게 적응",
+      "Product Hunt AI 카테고리 신규 공개"
+    ],
+    "category": "agent",
+    "tags": [
+      "Tencent",
+      "로보틱스",
+      "코딩에이전트",
+      "하네스"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 공개",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/hunyuan-a13b",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-clipstyles",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-28T20:22:24+09:00",
+    "vendor": "ClipStyles",
+    "vendorSlug": "clipstyles",
+    "title": "ClipStyles — Claude와 연동해 릴스 영상을 완성하는 비디오 에디터",
+    "summary": "Claude 에이전트 워크플로우에 맞춰 완성된 숏폼·릴스 영상을 만들어주는 영상 편집 도구입니다.",
+    "highlights": [
+      "Claude와 결합해 숏폼·릴스 포맷의 완성본 영상을 빠르게 생성",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "media",
+    "tags": [
+      "ClipStyles",
+      "Claude",
+      "영상편집",
+      "릴스"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/clipstyles",
+        "type": "official"
       }
     ]
   },
