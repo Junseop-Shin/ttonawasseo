@@ -1,5 +1,94 @@
 [
   {
+    "id": "2027-01-01-tesla-optimus-gen-3",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T20:55:06+09:00",
+    "vendor": "Tesla",
+    "vendorSlug": "tesla",
+    "title": "옵티머스 3세대 — 원격 조종 없이 자율 주행·축구하는 휴머노이드",
+    "summary": "테슬라가 내장 카메라와 AI 연산만으로 야외에서 축구하고 물체를 운반하는 휴머노이드 로봇 3세대를 공개했습니다.",
+    "highlights": [
+      "원격 조종 없이 내장 카메라와 온보드 AI만으로 완전 자율 동작",
+      "야외 잔디 구장에서 달리며 축구공을 몰고 상대 움직임에 실시간 대응",
+      "작업 실패 상황에도 스스로 복구·대응하는 자율 제어 기술 강화"
+    ],
+    "category": "agent",
+    "tags": [
+      "Tesla",
+      "옵티머스",
+      "휴머노이드",
+      "로보틱스"
+    ],
+    "importance": "major",
+    "pricing": "paid",
+    "pricingNote": "하드웨어 제품",
+    "links": [
+      {
+        "label": "AI타임스 보도",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-aware-remote-sessions",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T17:24:10+09:00",
+    "vendor": "Aware",
+    "vendorSlug": "aware",
+    "title": "Remote for Aware Sessions — 코딩 에이전트 세션 실시간 링크 공유",
+    "summary": "진행 중인 코딩 에이전트 세션을 링크 하나로 팀원이나 다른 기기에 실시간 공유할 수 있는 툴입니다.",
+    "highlights": [
+      "실행 중인 코딩 에이전트 세션을 별도 설정 없이 링크로 즉시 공유",
+      "원격 환경에서도 에이전트 작업 현황을 실시간으로 확인 가능"
+    ],
+    "category": "coding",
+    "tags": [
+      "코딩 에이전트",
+      "세션 공유",
+      "원격 협업"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/aware-10",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-yapshelf-second-brain",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T15:23:27+09:00",
+    "vendor": "YapShelf",
+    "vendorSlug": "yapshelf",
+    "title": "YapShelf — 기존 AI 대화를 세컨드 브레인으로 정리",
+    "summary": "여러 AI 서비스에 흩어져 있던 기존 대화 기록을 모아 검색·활용 가능한 개인 지식 베이스로 바꿔줍니다.",
+    "highlights": [
+      "기존에 나눈 AI 채팅 기록을 자동으로 구조화해 세컨드 브레인 구축",
+      "과거 대화 속 아이디어와 답변을 빠르게 다시 찾아 재활용 가능"
+    ],
+    "category": "tool",
+    "tags": [
+      "세컨드 브레인",
+      "지식 관리",
+      "AI 채팅"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/yapshelf",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-river-river-1-base",
     "date": "2027-01-01",
     "publishedAt": "2027-01-01T03:35:42+09:00",
