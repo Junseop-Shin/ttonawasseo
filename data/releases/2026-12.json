@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-30-metal-parallel-agents",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T05:27:57+09:00",
+    "vendor": "Metal",
+    "vendorSlug": "metal",
+    "title": "Metal — Mac에서 코딩 에이전트를 병렬로 실행하는 도구",
+    "summary": "macOS 환경에서 여러 코딩 에이전트를 동시에 띄워 병렬로 작업을 처리할 수 있는 툴입니다.",
+    "highlights": [
+      "Mac 로컬 환경에서 다수의 코딩 에이전트 병렬 실행 지원",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "coding",
+    "tags": [
+      "Metal",
+      "코딩에이전트",
+      "Mac",
+      "병렬실행"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/metal-3",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-0security-ai-agent",
     "date": "2026-12-31",
     "publishedAt": "2026-12-31T02:01:50+09:00",

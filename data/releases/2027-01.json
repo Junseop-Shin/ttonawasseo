@@ -1,5 +1,65 @@
 [
   {
+    "id": "2027-01-01-grumbo",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T02:44:21+09:00",
+    "vendor": "Grumbo",
+    "vendorSlug": "grumbo",
+    "title": "Grumbo — 에이전트 작업 완료 시 복귀를 재촉하는 데스크톱 툴",
+    "summary": "AI 에이전트가 작업을 마치면 다시 업무로 돌아오도록 알려주는 유쾌한 데스크톱 알림 도구입니다.",
+    "highlights": [
+      "AI 에이전트 작업 완료 타이밍에 맞춰 사용자 복귀를 유도하는 알림 제공",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "agent",
+    "tags": [
+      "Grumbo",
+      "AI에이전트",
+      "생산성",
+      "ProductHunt"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/grumbo",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-lucebox",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T01:40:55+09:00",
+    "vendor": "Lucebox",
+    "vendorSlug": "lucebox",
+    "title": "Lucebox — 책상 아래 전용 박스에서 돌리는 코딩 에이전트",
+    "summary": "로컬 전용 하드웨어 박스에서 코딩 에이전트를 상시 실행할 수 있게 해주는 개발 도구입니다.",
+    "highlights": [
+      "클라우드 대신 책상 아래 로컬 박스 환경에서 코딩 에이전트 구동",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "coding",
+    "tags": [
+      "Lucebox",
+      "코딩에이전트",
+      "로컬AI",
+      "ProductHunt"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/lucebox",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-tesla-optimus-gen-3",
     "date": "2027-01-01",
     "publishedAt": "2027-01-01T20:55:06+09:00",
