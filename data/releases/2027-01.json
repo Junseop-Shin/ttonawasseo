@@ -62,6 +62,37 @@
     ]
   },
   {
+    "id": "2027-01-01-dotell-ai-canvas",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T08:26:03+09:00",
+    "vendor": "DoTell",
+    "vendorSlug": "dotell",
+    "title": "DoTell — AI가 아이디어를 구조화해 주는 무한 캔버스",
+    "summary": "무한 캔버스 위에서 AI가 흩어진 아이디어를 자동으로 정리하고 시각적으로 매핑해 줍니다.",
+    "highlights": [
+      "끝없이 확장되는 무한 캔버스 환경에서 자유롭게 아이디어 발산",
+      "AI가 입력한 생각들을 분석해 연관 관계와 구조로 자동 매핑",
+      "초기 브레인스토밍부터 기획 정리까지 한 화면에서 빠르게 시각화"
+    ],
+    "category": "tool",
+    "tags": [
+      "아이디어매핑",
+      "무한캔버스",
+      "생산성",
+      "AI툴"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 공개",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/dotell",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-xiaomi-robotics-2",
     "date": "2027-01-01",
     "publishedAt": "2027-01-01T05:38:58+09:00",
