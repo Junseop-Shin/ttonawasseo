@@ -31,6 +31,37 @@
     ]
   },
   {
+    "id": "2027-01-02-orca-v1-4-330",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T19:38:45+09:00",
+    "vendor": "Orca",
+    "vendorSlug": "orca",
+    "title": "Orca v1.4.330 — 브라우저 화면 요소·주석을 에이전트로 바로 전송",
+    "summary": "내장 브라우저에서 라이브 페이지 요소를 선택하거나 스크린샷에 메모를 남겨 에이전트에 즉시 전달하는 기능을 추가했습니다.",
+    "highlights": [
+      "브라우저 탭의 Annotate 기능으로 웹 요소 선택·메모·스크린샷 마킹 지원",
+      "주석 처리한 내용을 기존 또는 새 에이전트로 바로 전송 가능",
+      "검색 단축키 Cmd+K(Ctrl+K) 전환 옵션 제공"
+    ],
+    "category": "agent",
+    "tags": [
+      "Orca",
+      "브라우저",
+      "에이전트",
+      "어노테이션"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "무료 플랜 포함",
+    "links": [
+      {
+        "label": "GitHub 릴리즈",
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.330",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2027-01-02-iclare-mail",
     "date": "2027-01-02",
     "publishedAt": "2027-01-02T12:11:47+09:00",
@@ -88,6 +119,36 @@
       {
         "label": "Product Hunt",
         "url": "https://www.producthunt.com/products/fluid-8",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-lusor-mobile-agent",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T07:18:37+09:00",
+    "vendor": "Lusor",
+    "vendorSlug": "lusor",
+    "title": "Lusor — AI 에이전트가 iOS·안드로이드 실제 앱을 직접 조작",
+    "summary": "AI 에이전트가 아이폰과 안드로이드 스마트폰의 실제 앱을 직접 탐색하고 조작할 수 있게 해주는 도구입니다.",
+    "highlights": [
+      "iPhone 및 Android 환경의 실제 모바일 앱 제어 지원",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "agent",
+    "tags": [
+      "Lusor",
+      "모바일에이전트",
+      "iOS",
+      "Android"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/lusor",
         "type": "official"
       }
     ]

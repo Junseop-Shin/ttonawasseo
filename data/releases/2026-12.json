@@ -121,6 +121,36 @@
     ]
   },
   {
+    "id": "2026-12-31-pastry-mac-design",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T16:16:57+09:00",
+    "vendor": "Pastry",
+    "vendorSlug": "pastry",
+    "title": "Pastry — Claude·Codex·Cursor와 함께 쓰는 Mac 디자인 앱",
+    "summary": "AI 코딩 에이전트(Claude, Codex, Cursor)와 작업 공간을 공유하며 UI를 함께 다듬을 수 있는 Mac용 디자인 앱입니다.",
+    "highlights": [
+      "Claude, Codex, Cursor 등 주요 코딩 에이전트와 디자인 상태 공유",
+      "Product Hunt AI 카테고리 신규 출시"
+    ],
+    "category": "design",
+    "tags": [
+      "Pastry",
+      "Mac",
+      "디자인툴",
+      "코딩에이전트"
+    ],
+    "importance": "notable",
+    "pricing": "freemium",
+    "pricingNote": "Product Hunt 출시",
+    "links": [
+      {
+        "label": "Product Hunt",
+        "url": "https://www.producthunt.com/products/pastry-2",
+        "type": "official"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-kelvin-pcb-design",
     "date": "2026-12-31",
     "publishedAt": "2026-12-31T15:34:19+09:00",
